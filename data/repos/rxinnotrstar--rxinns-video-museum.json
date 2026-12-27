@@ -1,0 +1,79 @@
+{
+  "slug": "rxinnotrstar--rxinns-video-museum",
+  "fullName": "RxinnotRstar/Rxinns-video-museum",
+  "url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
+  "description": "收录某些奇怪的视频。",
+  "homepage": "",
+  "topics": [
+    "bilibili",
+    "collection",
+    "video"
+  ],
+  "language": "JavaScript",
+  "license": {
+    "spdx": null,
+    "name": "",
+    "translateAllowed": false,
+    "reason": "이용 조건(라이선스)이 적혀 있지 않아 설명서 전문을 번역하지 않습니다.",
+    "plain": "이용 조건(라이선스)이 적혀 있지 않습니다. 써도 된다는 허락이 없는 상태입니다. 가져다 쓰거나 고치려면 만든 사람에게 먼저 물어보세요."
+  },
+  "createdAt": "2021-05-20T17:31:25Z",
+  "pushedAt": "2026-12-26T00:30:47Z",
+  "ageDays": 2046,
+  "isFork": false,
+  "parentFullName": null,
+  "ownerType": "User",
+  "ownerLogin": "RxinnotRstar",
+  "repoId": 369288584,
+  "archived": false,
+  "defaultBranch": "main",
+  "starsTotal": 6346,
+  "forks": 391,
+  "readme": {
+    "found": true,
+    "path": "README.md",
+    "bytes": 2486,
+    "sha256": "0da9b75147f2ecb70d7edddcb4d13e1a369f0007d47691c72dd73c112d77098c",
+    "fetchedAt": "2026-12-27T19:35:05+09:00"
+  },
+  "signals": {
+    "kind": "unknown",
+    "hasSkillMd": false,
+    "hasPluginManifest": false,
+    "webDemoUrl": "",
+    "installers": [],
+    "executableFiles": [],
+    "commandBlocks": 0,
+    "pipeToShell": false,
+    "requiresApiKey": false,
+    "mentionsPaidPlan": false,
+    "needsCoding": false
+  },
+  "ease": {
+    "level": "unknown",
+    "ruleIds": [
+      "E5-3"
+    ],
+    "candidateReady": false
+  },
+  "prerequisites": [],
+  "checks": [
+    {
+      "id": "no-license",
+      "text": "이용 조건(라이선스)이 적혀 있지 않습니다."
+    }
+  ],
+  "trending": {
+    "firstSeen": "2026-12-27",
+    "lastSeen": "2026-12-27",
+    "daysSeen": 1,
+    "streak": 1
+  },
+  "status": {
+    "exists": true,
+    "lastCheckedAt": "2026-12-27T11:13:11+09:00",
+    "installGuideHidden": false,
+    "hideReason": ""
+  },
+  "updatedAt": "2026-12-27T19:35:05+09:00"
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "thesysdev--openui",
+  "fullName": "thesysdev/openui",
+  "url": "https://github.com/thesysdev/openui",
+  "description": "The Open Standard for Generative UI",
+  "homepage": "https://www.openui.com",
+  "topics": [
+    "ag-ui",
+    "agent",
+    "agents",
+    "ai",
+    "generative-ui",
+    "javascript",
+    "langchain",
+    "llm",
+    "mastra",
+    "react"
+  ],
+  "language": "TypeScript",
+  "license": {
+    "spdx": "MIT",
+    "name": "MIT License",
+    "translateAllowed": true,
+    "reason": "",
+    "plain": "누구나 자유롭게 쓰고 고치고 나눌 수 있습니다. 나눌 때는 저작권 표시와 이용 조건 글을 함께 넣어야 합니다."
+  },
+  "createdAt": "2024-12-02T10:40:06Z",
+  "pushedAt": "2026-12-26T17:32:56Z",
+  "ageDays": 755,
+  "isFork": false,
+  "parentFullName": null,
+  "ownerType": "Organization",
+  "ownerLogin": "thesysdev",
+  "repoId": 897268988,
+  "archived": false,
+  "defaultBranch": "main",
+  "starsTotal": 26859,
+  "forks": 1751,
+  "readme": {
+    "found": true,
+    "path": "README.md",
+    "bytes": 20195,
+    "sha256": "d3c18194ab46f79aa690ae5a27e6631cdfffc5c0dbfa76a873c52b9c5f4bfb2d",
+    "fetchedAt": "2026-12-27T19:35:05+09:00"
+  },
+  "signals": {
+    "kind": "library",
+    "hasSkillMd": false,
+    "hasPluginManifest": false,
+    "webDemoUrl": "https://www.openui.com/playground",
+    "installers": [],
+    "executableFiles": [],
+    "commandBlocks": 5,
+    "pipeToShell": false,
+    "requiresApiKey": false,
+    "mentionsPaidPlan": false,
+    "needsCoding": false
+  },
+  "ease": {
+    "level": "dev",
+    "ruleIds": [
+      "E4-1"
+    ],
+    "candidateReady": false
+  },
+  "prerequisites": [
+    "terminal",
+    "coding"
+  ],
+  "checks": [],
+  "trending": {
+    "firstSeen": "2026-12-27",
+    "lastSeen": "2026-12-27",
+    "daysSeen": 1,
+    "streak": 1
+  },
+  "status": {
+    "exists": true,
+    "lastCheckedAt": "2026-12-27T11:13:03+09:00",
+    "installGuideHidden": false,
+    "hideReason": ""
+  },
+  "updatedAt": "2026-12-27T19:35:05+09:00"
+}

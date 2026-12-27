@@ -1,0 +1,106 @@
+{
+  "note": "쉬운 정도 다섯 단계. 초록·빨강과 점 개수는 쓰지 않습니다. 한 가지 색의 진하기(tone 4가 가장 진함)와 모양(shape)과 글자로 구분합니다.",
+  "disclaimer": "쉬운 정도일 뿐, 안전 표시가 아닙니다.",
+  "levels": [
+    {
+      "id": "ready",
+      "label": "바로 쓸 수 있어요",
+      "short": "바로 쓸 수 있는 것",
+      "tag": "바로 됨",
+      "meaning": "검은 창 없이, 열쇠(API 키) 없이, 무료 계정으로 핵심 기능이 됩니다.",
+      "tone": 4,
+      "shape": "circle-filled",
+      "requiresOperatorCheck": true
+    },
+    {
+      "id": "prep",
+      "label": "준비물이 있어요",
+      "short": "준비물 있음",
+      "tag": "준비물",
+      "meaning": "검은 창은 필요 없지만 유료 요금제, 열쇠(API 키), 프로그램 설치 중 하나가 필요합니다.",
+      "tone": 3,
+      "shape": "circle-half",
+      "requiresOperatorCheck": false
+    },
+    {
+      "id": "paste",
+      "label": "검은 창에 명령 붙여넣기",
+      "short": "검은 창 필요",
+      "tag": "검은 창",
+      "meaning": "명령을 복사해 검은 창(터미널)에 붙여 넣어야 합니다. 코드를 쓰지는 않습니다.",
+      "tone": 2,
+      "shape": "square",
+      "requiresOperatorCheck": false
+    },
+    {
+      "id": "dev",
+      "label": "개발자용",
+      "short": "개발자용",
+      "tag": "개발자용",
+      "meaning": "프로그램을 만드는 사람이 부품으로 쓰는 것입니다.",
+      "tone": 1,
+      "shape": "brackets",
+      "requiresOperatorCheck": false
+    },
+    {
+      "id": "unknown",
+      "label": "확인 중",
+      "short": "확인 중",
+      "tag": "확인 중",
+      "meaning": "신호가 엇갈리거나 정보가 모자라 아직 정하지 못했습니다.",
+      "tone": 0,
+      "shape": "dashed",
+      "requiresOperatorCheck": false
+    }
+  ],
+  "prerequisites": [
+    {
+      "id": "claude-account",
+      "label": "Claude(ChatGPT 같은 AI) 계정 필요 · 무료 가입 가능"
+    },
+    {
+      "id": "claude-paid",
+      "label": "Claude(ChatGPT 같은 AI) 유료 요금제 필요 · 매달 요금"
+    },
+    {
+      "id": "claude-code",
+      "label": "Claude Code 설치 필요(검은 창에서 쓰는 Claude)"
+    },
+    {
+      "id": "paid-plan",
+      "label": "유료 요금제(다른 서비스)"
+    },
+    {
+      "id": "api-key",
+      "label": "열쇠 발급(API 키)"
+    },
+    {
+      "id": "ai-access",
+      "label": "AI 서비스 연결 필요(로그인 또는 열쇠) · 돈이 들 수 있음"
+    },
+    {
+      "id": "api-key-optional",
+      "label": "일부 기능은 열쇠(API 키) 필요"
+    },
+    {
+      "id": "install-program",
+      "label": "PC에 프로그램 설치"
+    },
+    {
+      "id": "terminal",
+      "label": "검은 창에 명령 붙여넣기"
+    },
+    {
+      "id": "other-account",
+      "label": "다른 서비스 계정 필요"
+    },
+    {
+      "id": "other-account-optional",
+      "label": "일부 기능은 다른 서비스 계정 필요"
+    },
+    {
+      "id": "coding",
+      "label": "코드를 직접 써야 함"
+    }
+  ]
+}

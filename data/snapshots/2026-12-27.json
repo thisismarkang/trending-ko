@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-27",
+  "collectedAt": "2026-12-27T09:52:00+09:00",
+  "source": "https://github.com/trending",
+  "items": [
+    {
+      "rank": 1,
+      "slug": "thysrael--horizon",
+      "fullName": "Thysrael/Horizon",
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python",
+      "starsTotal": 19619,
+      "forks": 2707,
+      "starsToday": 1276
+    },
+    {
+      "rank": 2,
+      "slug": "0x0funky--agent-sprite-forge",
+      "fullName": "0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "language": "Python",
+      "starsTotal": 8048,
+      "forks": 771,
+      "starsToday": 512
+    },
+    {
+      "rank": 3,
+      "slug": "nextlevelbuilder--ui-ux-pro-max-skill",
+      "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "language": "Python",
+      "starsTotal": 173012,
+      "forks": 17954,
+      "starsToday": 1299
+    },
+    {
+      "rank": 4,
+      "slug": "google--or-tools",
+      "fullName": "google/or-tools",
+      "description": "Google's Operations Research tools:",
+      "language": "C++",
+      "starsTotal": 15321,
+      "forks": 2677,
+      "starsToday": 207
+    },
+    {
+      "rank": 5,
+      "slug": "kalil0321--reverse-api-engineer",
+      "fullName": "kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "starsTotal": 12916,
+      "forks": 1188,
+      "starsToday": 1380
+    },
+    {
+      "rank": 6,
+      "slug": "anthropics--claude-code-action",
+      "fullName": "anthropics/claude-code-action",
+      "description": "",
+      "language": "TypeScript",
+      "starsTotal": 11021,
+      "forks": 2421,
+      "starsToday": 253
+    },
+    {
+      "rank": 7,
+      "slug": "thesysdev--openui",
+      "fullName": "thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "starsTotal": 26811,
+      "forks": 1751,
+      "starsToday": 938
+    },
+    {
+      "rank": 8,
+      "slug": "alibaba--open-code-review",
+      "fullName": "alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "language": "Go",
+      "starsTotal": 61896,
+      "forks": 4796,
+      "starsToday": 433
+    },
+    {
+      "rank": 9,
+      "slug": "google-gemini--demolab",
+      "fullName": "google-gemini/demolab",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "language": "JavaScript",
+      "starsTotal": 10788,
+      "forks": 666,
+      "starsToday": 740
+    },
+    {
+      "rank": 10,
+      "slug": "future-agi--future-agi",
+      "fullName": "future-agi/future-agi",
+      "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+      "language": "Python",
+      "starsTotal": 6485,
+      "forks": 800,
+      "starsToday": 906
+    },
+    {
+      "rank": 11,
+      "slug": "sergebulaev--linkedin-skills",
+      "fullName": "sergebulaev/linkedin-skills",
+      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "language": "Python",
+      "starsTotal": 7284,
+      "forks": 1119,
+      "starsToday": 71
+    },
+    {
+      "rank": 12,
+      "slug": "meta--astryx",
+      "fullName": "meta/astryx",
+      "description": "An open source design system that's fully customizable and agent ready",
+      "language": "TypeScript",
+      "starsTotal": 37839,
+      "forks": 2871,
+      "starsToday": 183
+    },
+    {
+      "rank": 13,
+      "slug": "rxinnotrstar--rxinns-video-museum",
+      "fullName": "RxinnotRstar/Rxinns-video-museum",
+      "description": "收录某些奇怪的视频。",
+      "language": "JavaScript",
+      "starsTotal": 6326,
+      "forks": 389,
+      "starsToday": 930
+    },
+    {
+      "rank": 14,
+      "slug": "opendatalab--mineru",
+      "fullName": "opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "language": "Python",
+      "starsTotal": 86330,
+      "forks": 7067,
+      "starsToday": 71
+    },
+    {
+      "rank": 15,
+      "slug": "agegr--pi-web",
+      "fullName": "agegr/pi-web",
+      "description": "Web UI for the pi coding agent",
+      "language": "TypeScript",
+      "starsTotal": 9304,
+      "forks": 1418,
+      "starsToday": 157
+    }
+  ]
+}

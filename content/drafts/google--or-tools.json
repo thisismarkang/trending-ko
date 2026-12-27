@@ -1,0 +1,43 @@
+{
+  "slug": "google--or-tools",
+  "fullName": "google/or-tools",
+  "koName": "경로·배정 최적 조합 계산 부품",
+  "what": "개발자가 배송 경로나 짐 나눠 싣기처럼 경우의 수가 많은 문제를 푸는 프로그램을 만들 때 쓰는 부품입니다.",
+  "example": {
+    "taskId": "",
+    "before": "",
+    "after": "",
+    "hurdle": ""
+  },
+  "tasks": [],
+  "overview": {
+    "what": "Google이 공개한 계산 부품 묶음입니다. 차량 경로 정하기, 상자에 물건 나눠 담기 같은 문제를 푸는 방법이 들어 있습니다.",
+    "who": "개발자가 최적의 조합을 계산하는 프로그램을 만들 때 쓰는 부품입니다. 코드 없이 쓰는 화면은 설명서에 나오지 않습니다.",
+    "prep": "코드를 직접 써야 합니다. Python, C++, C#, Java 같은 개발 언어에서 불러 씁니다."
+  },
+  "useCases": [],
+  "cautions": [
+    "코드를 직접 써야 쓸 수 있습니다.",
+    "설명서는 영어로 되어 있습니다."
+  ],
+  "howto": null,
+  "translation": null,
+  "operatorNote": "",
+  "ai": {
+    "model": "manual",
+    "generatedAt": "2026-12-27T12:29:26+09:00",
+    "provider": "file"
+  },
+  "review": {
+    "status": "draft",
+    "approvedAt": null,
+    "checked": {
+      "what": false,
+      "who": false,
+      "caution": false
+    },
+    "easeConfirmed": false,
+    "copyButtonAllowed": false,
+    "videoUrl": ""
+  }
+}

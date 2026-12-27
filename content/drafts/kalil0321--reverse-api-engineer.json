@@ -1,0 +1,45 @@
+{
+  "slug": "kalil0321--reverse-api-engineer",
+  "fullName": "kalil0321/reverse-api-engineer",
+  "koName": "웹사이트 자료 가져오기 코드 생성기",
+  "what": "웹사이트가 주고받는 통신을 기록해, 그 자료를 가져오는 프로그램 코드를 AI(인공지능)가 써 줍니다.",
+  "example": {
+    "taskId": "",
+    "before": "",
+    "after": "",
+    "hurdle": ""
+  },
+  "tasks": [],
+  "overview": {
+    "what": "사이트 주소와 목표를 주면 브라우저로 방문하며 통신을 기록합니다. AI(인공지능) 모델이 이를 읽고 Python 등의 코드를 만듭니다.",
+    "who": "개발자가 웹사이트에서 자료를 가져오는 프로그램을 만들 때 쓰는 도구입니다.",
+    "prep": "검은 창에 명령을 넣어 설치합니다. AI 모델은 열쇠(API 키)나 이미 쓰는 AI 서비스의 로그인으로 연결합니다. 만들어진 코드를 다루려면 개발 지식이 필요합니다."
+  },
+  "useCases": [],
+  "cautions": [
+    "자료를 가져오려는 사이트의 이용 약관이 자동 수집을 막고 있을 수 있습니다. 허락 없이 모으면 문제가 될 수 있습니다.",
+    "기록에는 방문한 사이트의 쿠키와 인증값이 담기므로, 로그인한 상태라면 파일 관리에 주의해야 합니다.",
+    "설명서는 만들어진 코드를 실행하기 전에 살펴보라고 적고 있습니다. 자동 접속을 막는 사이트에서는 기록이 막힐 수 있습니다.",
+    "Intel 칩을 쓰는 Mac과 32비트 Windows는 지원하지 않습니다."
+  ],
+  "howto": null,
+  "translation": null,
+  "operatorNote": "",
+  "ai": {
+    "model": "manual",
+    "generatedAt": "2026-12-27T12:29:26+09:00",
+    "provider": "file"
+  },
+  "review": {
+    "status": "draft",
+    "approvedAt": null,
+    "checked": {
+      "what": false,
+      "who": false,
+      "caution": false
+    },
+    "easeConfirmed": false,
+    "copyButtonAllowed": false,
+    "videoUrl": ""
+  }
+}

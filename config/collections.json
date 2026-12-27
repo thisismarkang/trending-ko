@@ -1,0 +1,10 @@
+{
+  "note": "상황별 모음. match는 프로그램이 자동으로 거르는 조건입니다. 승인된 항목이 minApproved개 이상이고 intro(운영자가 쓴 소개글)가 있을 때만 검색에 엽니다.",
+  "minApproved": 5,
+  "collections": [
+    { "id": "no-terminal", "label": "검은 창 없이 쓰는 것", "match": { "ease": ["ready", "prep"] }, "intro": "" },
+    { "id": "free-account", "label": "돈 내지 않고 되는 것", "match": { "ease": ["ready"] }, "intro": "" },
+    { "id": "meeting-docs", "label": "회의록·문서 정리", "match": { "tasks": ["meeting-notes", "doc-writing", "doc-summary", "pdf-convert"] }, "intro": "" },
+    { "id": "excel", "label": "엑셀 정리", "match": { "tasks": ["spreadsheet", "data-analysis"] }, "intro": "" }
+  ]
+}

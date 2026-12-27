@@ -1,0 +1,16 @@
+{
+  "note": "직무 칩. 적힌 순서로 보입니다. 'all'은 전체 보기입니다. intro 는 직무 화면(/job/<id>/) 위에 실리는 소개글이며 운영자가 직접 씁니다. 비어 있으면 그 직무 화면은 검색에 열지 않습니다.",
+  "jobs": [
+    { "id": "all", "label": "전체" },
+    { "id": "office", "label": "사무·문서", "intro": "" },
+    { "id": "hr", "label": "인사·총무", "intro": "" },
+    { "id": "data", "label": "엑셀·데이터", "intro": "" },
+    { "id": "marketing", "label": "마케팅·홍보", "intro": "" },
+    { "id": "sales", "label": "영업·고객응대", "intro": "" },
+    { "id": "planning", "label": "기획", "intro": "" },
+    { "id": "design", "label": "디자인·콘텐츠", "intro": "" },
+    { "id": "edu", "label": "교육", "intro": "" },
+    { "id": "solo", "label": "자영업·1인 사업", "intro": "" },
+    { "id": "study", "label": "취업 준비·공부", "intro": "" }
+  ]
+}

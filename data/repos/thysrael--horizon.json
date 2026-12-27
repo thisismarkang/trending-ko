@@ -1,0 +1,83 @@
+{
+  "slug": "thysrael--horizon",
+  "fullName": "Thysrael/Horizon",
+  "url": "https://github.com/Thysrael/Horizon",
+  "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+  "homepage": "https://www.horizon1123.top",
+  "topics": [
+    "aggregator",
+    "feishu-bot",
+    "llm",
+    "mcp",
+    "news",
+    "openclaw",
+    "personal-assistant",
+    "python",
+    "webhook"
+  ],
+  "language": "Python",
+  "license": {
+    "spdx": "MIT",
+    "name": "MIT License",
+    "translateAllowed": true,
+    "reason": "",
+    "plain": "누구나 자유롭게 쓰고 고치고 나눌 수 있습니다. 나눌 때는 저작권 표시와 이용 조건 글을 함께 넣어야 합니다."
+  },
+  "createdAt": "2026-02-20T08:22:45Z",
+  "pushedAt": "2026-12-27T01:52:40Z",
+  "ageDays": 310,
+  "isFork": false,
+  "parentFullName": null,
+  "ownerType": "User",
+  "ownerLogin": "Thysrael",
+  "repoId": 1162410458,
+  "archived": false,
+  "defaultBranch": "main",
+  "starsTotal": 19689,
+  "forks": 2716,
+  "readme": {
+    "found": true,
+    "path": "README.md",
+    "bytes": 26790,
+    "sha256": "b9e3f0d4674afc66e981c50a485767748217a458ff0198667bf52b925e8bc47c",
+    "fetchedAt": "2026-12-27T19:35:05+09:00"
+  },
+  "signals": {
+    "kind": "cli",
+    "hasSkillMd": true,
+    "hasPluginManifest": false,
+    "webDemoUrl": "https://thysrael.github.io/Horizon/",
+    "installers": [],
+    "executableFiles": [],
+    "commandBlocks": 7,
+    "pipeToShell": false,
+    "requiresApiKey": false,
+    "mentionsPaidPlan": false,
+    "needsCoding": false
+  },
+  "ease": {
+    "level": "paste",
+    "ruleIds": [
+      "E3-4"
+    ],
+    "candidateReady": false
+  },
+  "prerequisites": [
+    "ai-access",
+    "terminal"
+  ],
+  "checks": [],
+  "trending": {
+    "firstSeen": "2026-12-27",
+    "lastSeen": "2026-12-27",
+    "daysSeen": 1,
+    "streak": 1
+  },
+  "status": {
+    "exists": true,
+    "lastCheckedAt": "2026-12-27T11:12:55+09:00",
+    "installGuideHidden": false,
+    "hideReason": ""
+  },
+  "updatedAt": "2026-12-27T19:35:05+09:00"
+}

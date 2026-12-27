@@ -1,0 +1,19 @@
+{
+  "name": "오늘의 일도구",
+  "nameIsProvisional": true,
+  "tagline": "오늘 뜬 도구, 내 일에 쓸 수 있을까?",
+  "description": "전 세계 개발자가 공개한 프로그램과 AI 도구 가운데 오늘 관심이 많이 몰린 것을 모아, 무엇에 쓰고 무엇이 필요한지 쉬운 한국어로 적어 둡니다.",
+  "url": "http://localhost:4321",
+  "lang": "ko",
+  "unofficialNotice": "이 사이트는 GitHub나 Anthropic, 정부·공공기관과 관계없는 비공식 개인 사이트입니다.",
+  "operatorName": "kangseunggu",
+  "contactEmail": "kangseunggu.ai@gmail.com",
+  "feedbackFormUrl": "",
+  "launched": false,
+  "ads": { "enabled": false, "publisherId": "" },
+  "verification": { "google": "", "naver": "" },
+  "youtubeChannelUrl": "",
+  "repoUrl": "",
+  "voices": { "enabled": false, "turnstileSiteKey": "" },
+  "limits": { "rankTop": 20, "draftsPerDay": 25 }
+}

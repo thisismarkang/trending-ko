@@ -1,0 +1,120 @@
+{
+  "slug": "nextlevelbuilder--ui-ux-pro-max-skill",
+  "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
+  "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+  "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+  "homepage": "https://www.uupm.cc/",
+  "topics": [
+    "ai-skills",
+    "antigravity",
+    "claude",
+    "claude-code",
+    "codex",
+    "command-line",
+    "copilot",
+    "cursor-ai",
+    "html5",
+    "kiro",
+    "landing-page",
+    "mobile-ui",
+    "qoder",
+    "react",
+    "tailwindcss",
+    "trae",
+    "ui-design",
+    "uikit",
+    "windsurf-ai"
+  ],
+  "language": "Python",
+  "license": {
+    "spdx": "MIT",
+    "name": "MIT License",
+    "translateAllowed": true,
+    "reason": "",
+    "plain": "누구나 자유롭게 쓰고 고치고 나눌 수 있습니다. 나눌 때는 저작권 표시와 이용 조건 글을 함께 넣어야 합니다."
+  },
+  "createdAt": "2025-11-30T11:36:31Z",
+  "pushedAt": "2026-12-26T16:07:47Z",
+  "ageDays": 392,
+  "isFork": false,
+  "parentFullName": null,
+  "ownerType": "Organization",
+  "ownerLogin": "nextlevelbuilder",
+  "repoId": 1106996539,
+  "archived": false,
+  "defaultBranch": "main",
+  "starsTotal": 173057,
+  "forks": 17956,
+  "readme": {
+    "found": true,
+    "path": "README.md",
+    "bytes": 46619,
+    "sha256": "638658e826974078e54d98bf80257bc3eddecb4df6cf9bd76e215de6aebf35a3",
+    "fetchedAt": "2026-12-27T19:35:05+09:00"
+  },
+  "signals": {
+    "kind": "claude-skill",
+    "hasSkillMd": true,
+    "hasPluginManifest": true,
+    "webDemoUrl": "",
+    "installers": [],
+    "executableFiles": [
+      "cli/assets/skills/design-system/scripts/fetch-background.py",
+      "cli/assets/skills/design-system/scripts/generate-slide.py",
+      "cli/assets/skills/design-system/scripts/html-token-validator.py",
+      "cli/assets/skills/design-system/scripts/search-slides.py",
+      "cli/assets/skills/design-system/scripts/slide-token-validator.py",
+      "cli/assets/skills/design-system/scripts/slide_search_core.py",
+      "cli/assets/skills/ui-styling/scripts/shadcn_add.py",
+      "cli/assets/skills/ui-styling/scripts/tailwind_config_gen.py",
+      ".claude/skills/design-system/scripts/fetch-background.py",
+      ".claude/skills/design-system/scripts/generate-slide.py",
+      ".claude/skills/design-system/scripts/html-token-validator.py",
+      ".claude/skills/design-system/scripts/search-slides.py",
+      ".claude/skills/design-system/scripts/slide-token-validator.py",
+      ".claude/skills/design-system/scripts/slide_search_core.py",
+      ".claude/skills/ui-styling/scripts/shadcn_add.py",
+      ".claude/skills/ui-styling/scripts/tailwind_config_gen.py",
+      ".claude/skills/ui-ux-pro-max/scripts/core.py",
+      ".claude/skills/ui-ux-pro-max/scripts/design_system.py",
+      ".claude/skills/ui-ux-pro-max/scripts/preview.py",
+      ".claude/skills/ui-ux-pro-max/scripts/reasoning_contract.py"
+    ],
+    "commandBlocks": 24,
+    "pipeToShell": false,
+    "requiresApiKey": false,
+    "mentionsPaidPlan": false,
+    "needsCoding": false
+  },
+  "ease": {
+    "level": "paste",
+    "ruleIds": [
+      "E3-2"
+    ],
+    "candidateReady": false
+  },
+  "prerequisites": [
+    "claude-paid",
+    "claude-code",
+    "terminal"
+  ],
+  "checks": [
+    {
+      "id": "executables",
+      "text": "이 스킬에는 스크립트(실행되는 파일) 20개 이상이 들어 있어, 쓰는 동안 Claude가 그 파일을 실행할 수 있습니다."
+    }
+  ],
+  "trending": {
+    "firstSeen": "2026-12-27",
+    "lastSeen": "2026-12-27",
+    "daysSeen": 1,
+    "streak": 1
+  },
+  "status": {
+    "exists": true,
+    "lastCheckedAt": "2026-12-27T11:12:57+09:00",
+    "installGuideHidden": false,
+    "hideReason": ""
+  },
+  "updatedAt": "2026-12-27T19:35:05+09:00"
+}

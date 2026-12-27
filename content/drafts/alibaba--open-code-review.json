@@ -1,0 +1,43 @@
+{
+  "slug": "alibaba--open-code-review",
+  "fullName": "alibaba/open-code-review",
+  "koName": "AI 코드 검토 도구",
+  "what": "개발자가 바꾼 코드를 AI(인공지능)가 읽고, 문제가 보이는 줄에 검토 의견을 달아 줍니다.",
+  "example": {
+    "taskId": "",
+    "before": "",
+    "after": "",
+    "hurdle": ""
+  },
+  "tasks": [],
+  "overview": {
+    "what": "검은 창에서 실행하는 코드 검토 도구입니다. 바뀐 파일을 골라 AI 모델에게 보내고 줄 단위 의견을 만듭니다.",
+    "who": "코드를 작성하고 검토하는 개발자와 개발팀에게 맞습니다.",
+    "prep": "기본 방식은 AI 모델의 열쇠(API 키) 설정이 필요합니다. 이미 쓰는 코딩 AI에게 검토를 맡기는 방식은 따로 열쇠가 없어도 됩니다. 검은 창과 Git(코드 변경 기록 도구)을 씁니다."
+  },
+  "useCases": [],
+  "cautions": [
+    "바뀐 파일의 내용이 설정한 AI 모델로 전송됩니다.",
+    "연결한 AI 모델에 따라 사용 비용이 들 수 있습니다."
+  ],
+  "howto": null,
+  "translation": null,
+  "operatorNote": "",
+  "ai": {
+    "model": "manual",
+    "generatedAt": "2026-12-27T12:29:26+09:00",
+    "provider": "file"
+  },
+  "review": {
+    "status": "draft",
+    "approvedAt": null,
+    "checked": {
+      "what": false,
+      "who": false,
+      "caution": false
+    },
+    "easeConfirmed": false,
+    "copyButtonAllowed": false,
+    "videoUrl": ""
+  }
+}

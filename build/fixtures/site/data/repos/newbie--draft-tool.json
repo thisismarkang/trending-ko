@@ -1,0 +1,72 @@
+{
+  "slug": "newbie--draft-tool",
+  "fullName": "newbie/draft-tool",
+  "url": "https://github.com/newbie/draft-tool",
+  "description": "Summarize long documents from your terminal.",
+  "homepage": "",
+  "topics": [],
+  "language": "Python",
+  "license": {
+    "spdx": "MIT",
+    "name": "MIT License",
+    "translateAllowed": true,
+    "reason": "",
+    "plain": "누구나 자유롭게 쓰고 고치고 나눌 수 있습니다. 만든 사람 표시만 남기면 됩니다."
+  },
+  "createdAt": "2026-04-14T16:35:45Z",
+  "pushedAt": "2026-12-23T18:12:59Z",
+  "ageDays": 257,
+  "isFork": false,
+  "parentFullName": null,
+  "ownerType": "User",
+  "ownerLogin": "newbie",
+  "repoId": 1,
+  "archived": false,
+  "defaultBranch": "main",
+  "starsTotal": 900,
+  "forks": 10,
+  "readme": {
+    "found": true,
+    "path": "README.md",
+    "bytes": 1000,
+    "sha256": "x",
+    "fetchedAt": "2026-12-27T05:42:10+09:00"
+  },
+  "signals": {
+    "kind": "cli",
+    "hasSkillMd": false,
+    "hasPluginManifest": false,
+    "webDemoUrl": "",
+    "installers": [],
+    "executableFiles": [],
+    "commandBlocks": 0,
+    "pipeToShell": false,
+    "requiresApiKey": false,
+    "mentionsPaidPlan": false,
+    "needsCoding": false
+  },
+  "ease": {
+    "level": "paste",
+    "ruleIds": [
+      "E3-1"
+    ],
+    "candidateReady": false
+  },
+  "prerequisites": [
+    "terminal"
+  ],
+  "checks": [],
+  "trending": {
+    "firstSeen": "2026-12-27",
+    "lastSeen": "2026-12-27",
+    "daysSeen": 1,
+    "streak": 1
+  },
+  "status": {
+    "exists": true,
+    "lastCheckedAt": "2026-12-27T05:42:10+09:00",
+    "installGuideHidden": false,
+    "hideReason": ""
+  },
+  "updatedAt": "2026-12-27T05:42:10+09:00"
+}

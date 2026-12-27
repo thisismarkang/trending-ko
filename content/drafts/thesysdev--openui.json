@@ -1,0 +1,43 @@
+{
+  "slug": "thesysdev--openui",
+  "fullName": "thesysdev/openui",
+  "koName": "AI 답변을 화면으로 그리는 부품",
+  "what": "개발자가 AI(인공지능)의 답을 글 대신 표, 그래프, 입력 양식으로 보여 주는 앱을 만들 때 쓰는 부품입니다.",
+  "example": {
+    "taskId": "",
+    "before": "",
+    "after": "",
+    "hurdle": ""
+  },
+  "tasks": [],
+  "overview": {
+    "what": "AI 모델이 짧은 전용 언어로 답하면 이를 화면 요소로 바꿔 그립니다. Slack, Telegram 같은 대화 앱의 카드 메시지로도 보여 줍니다.",
+    "who": "AI 대화 화면이나 도우미 기능이 있는 앱을 만드는 개발자에게 맞습니다.",
+    "prep": "검은 창에 명령을 넣어 시작하고, 코드를 직접 써야 합니다."
+  },
+  "useCases": [],
+  "cautions": [
+    "완성된 앱이 아니라 앱을 만드는 재료이므로 개발 지식이 필요합니다.",
+    "설명서에 따르면 이 프로젝트에는 연관된 가상화폐나 코인이 없습니다."
+  ],
+  "howto": null,
+  "translation": null,
+  "operatorNote": "",
+  "ai": {
+    "model": "manual",
+    "generatedAt": "2026-12-27T12:21:58+09:00",
+    "provider": "file"
+  },
+  "review": {
+    "status": "draft",
+    "approvedAt": null,
+    "checked": {
+      "what": false,
+      "who": false,
+      "caution": false
+    },
+    "easeConfirmed": false,
+    "copyButtonAllowed": false,
+    "videoUrl": ""
+  }
+}

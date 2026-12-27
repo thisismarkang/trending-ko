@@ -1,0 +1,44 @@
+{
+  "note": "주제로 넓히기(수집의 --expand)가 쓰는 설정입니다. 뜻은 docs/계약.md 2.9절에 있습니다. perDay 는 하루에 더하는 수이자 넓힌 저장소의 초안을 하루에 쓰는 수입니다. seedRepos 에 적은 저장소를 먼저 더하고, 다 쓰면 topics 로 검색합니다. 주제를 빼려면 topics 에서 그 낱말만 지우면 됩니다. Trending 에 나온 저장소에는 이 설정을 쓰지 않습니다.",
+  "perDay": 3,
+  "perTopic": 50,
+  "minStars": 1000,
+  "topics": ["hwp", "pdf", "spreadsheet", "presentation", "speech-to-text", "translation", "note-taking", "project-management", "whiteboard", "marketing", "crm", "video-editor", "resume"],
+  "filters": {
+    "pushedWithinDays": 365,
+    "requireLicense": true,
+    "maxPerTopicPerDay": 1,
+    "excludeWords": ["awesome", "library", "sdk", "framework", "component", "parser", "interview", "ebook", "downloader", "deepfake", "face swap", "captcha", "emulator"],
+    "excludeRepos": ["poteto/hiring-without-whiteboards", "justjavac/free-programming-books-zh_CN", "feder-cr/Jobs_Applier_AI_Agent", "haizlin/fe-interview"]
+  },
+  "topicRules": {
+    "hwp": { "label": "한글(HWP) 문서", "jobs": ["office", "hr"], "minStars": 40 },
+    "pdf": { "label": "PDF 편집·전자서명", "jobs": ["office", "hr"] },
+    "spreadsheet": { "label": "엑셀·표 정리", "jobs": ["data", "office"] },
+    "presentation": { "label": "발표 자료", "jobs": ["planning", "edu"] },
+    "speech-to-text": { "label": "회의록·받아쓰기", "jobs": ["office", "planning"] },
+    "translation": { "label": "번역", "jobs": ["office", "study"] },
+    "note-taking": { "label": "메모·자료 정리", "jobs": ["planning", "study"] },
+    "project-management": { "label": "일정·할 일 관리", "jobs": ["planning", "hr"] },
+    "whiteboard": { "label": "화이트보드·그림 설명", "jobs": ["planning", "edu", "design"] },
+    "marketing": { "label": "마케팅·홍보", "jobs": ["marketing", "solo"], "minStars": 500 },
+    "crm": { "label": "고객 관리", "jobs": ["sales", "solo"], "minStars": 500 },
+    "video-editor": { "label": "영상 편집·화면 녹화", "jobs": ["design", "marketing", "edu"] },
+    "resume": { "label": "이력서·자기소개", "jobs": ["study"] }
+  },
+  "seedRepos": {
+    "hwp": ["edwardkim/rhwp", "postmelee/alhangeul-macos", "kwakseongjae/auto-hwp", "KnifeLemon/Filee"],
+    "pdf": ["Stirling-Tools/Stirling-PDF", "alam00000/bentopdf", "sumatrapdfreader/sumatrapdf", "docusealco/docuseal"],
+    "spreadsheet": ["ONLYOFFICE/DesktopEditors", "gristlabs/grist-core", "genspark-ai/genoffice"],
+    "presentation": ["presenton/presenton", "pipipi-pikachu/PPTist", "hugohe3/ppt-master"],
+    "speech-to-text": ["Zackriya-Solutions/meetily", "cjpais/Handy", "OpenWhispr/openwhispr"],
+    "translation": ["fishjar/kiss-translator", "PDFMathTranslate/PDFMathTranslate"],
+    "note-taking": ["laurent22/joplin", "streetwriters/notesnook", "AppFlowy-IO/AppFlowy"],
+    "project-management": ["makeplane/plane", "Leantime/leantime"],
+    "whiteboard": ["excalidraw/excalidraw", "jgraph/drawio", "plait-board/drawnix"],
+    "marketing": ["coreyhaines31/marketingskills", "leaperone/MultiPost-Extension", "matomo-org/matomo"],
+    "crm": ["twentyhq/twenty", "espocrm/espocrm"],
+    "video-editor": ["mifi/lossless-cut", "mltframework/shotcut", "getopenscreen/openscreen"],
+    "resume": ["srbhr/Resume-Matcher", "rendercv/rendercv"]
+  }
+}

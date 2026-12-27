@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-26",
+  "collectedAt": "2026-12-26T06:12:00+09:00",
+  "source": "https://github.com/trending",
+  "items": [
+    {
+      "rank": 1,
+      "slug": "oldie--yesterday-only",
+      "fullName": "Oldie/yesterday-only",
+      "description": "Was trending yesterday only.",
+      "language": "Go",
+      "starsTotal": 4100,
+      "forks": 120,
+      "starsToday": 300
+    },
+    {
+      "rank": 2,
+      "slug": "acme--sheet-helper",
+      "fullName": "Acme/sheet-helper",
+      "description": "Spreadsheet cleanup skills.",
+      "language": "Python",
+      "starsTotal": 8800,
+      "forks": 410,
+      "starsToday": 520
+    }
+  ]
+}

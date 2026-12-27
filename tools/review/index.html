@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="review-token" content="{{TOKEN}}">
+<title>검수실</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/review.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <strong class="brand-name">검수실</strong>
+    <span id="site-name" class="brand-site"></span>
+    <span class="tag">이 PC에서만 열립니다</span>
+  </div>
+  <nav class="tabs" role="tablist" aria-label="검수실 화면 고르기">
+    <button type="button" role="tab" class="tab" id="tab-drafts" data-tab="drafts" aria-selected="true" aria-controls="view-drafts">초안</button>
+    <button type="button" role="tab" class="tab" id="tab-approved" data-tab="approved" aria-selected="false" aria-controls="view-approved">승인된 글</button>
+    <button type="button" role="tab" class="tab" id="tab-share" data-tab="share" aria-selected="false" aria-controls="view-share">오늘 공유 묶음</button>
+    <button type="button" role="tab" class="tab" id="tab-voices" data-tab="voices" aria-selected="false" aria-controls="view-voices">의견</button>
+  </nav>
+  <div class="preview-box">
+    <span id="preview-status" class="preview-status" aria-live="polite"></span>
+    <button type="button" id="preview-rebuild" class="btn btn-small">미리보기 다시 만들기</button>
+  </div>
+</header>
+
+<div id="notice" class="notice" role="status" aria-live="polite" hidden></div>
+
+<main>
+  <section id="view-drafts" class="view view-split" role="tabpanel" aria-labelledby="tab-drafts">
+    <aside class="list-pane" aria-label="초안 목록">
+      <p id="summary-line" class="summary-line">불러오는 중입니다.</p>
+      <p id="summary-sub" class="summary-sub"></p>
+      <ol id="draft-list" class="draft-list"></ol>
+    </aside>
+    <div id="draft-detail" class="detail-pane">
+      <p class="empty">왼쪽에서 초안을 골라 주세요.</p>
+    </div>
+  </section>
+
+  <section id="view-approved" class="view view-single" role="tabpanel" aria-labelledby="tab-approved" hidden></section>
+
+  <section id="view-share" class="view view-single" role="tabpanel" aria-labelledby="tab-share" hidden></section>
+
+  <section id="view-voices" class="view view-single" role="tabpanel" aria-labelledby="tab-voices" hidden></section>
+</main>
+
+<noscript><p class="empty">이 화면은 스크립트가 켜져 있어야 움직입니다.</p></noscript>
+<script src="/review.js" defer></script>
+</body>
+</html>

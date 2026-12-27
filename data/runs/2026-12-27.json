@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-27",
+  "steps": [
+    {
+      "name": "collect",
+      "startedAt": "2026-12-27T19:35:05+09:00",
+      "endedAt": "2026-12-27T19:35:05+09:00",
+      "ok": true,
+      "summary": "15개 수집(2026-12-27 스냅샷이 이미 있어 Trending을 다시 받지 않음). 저장소 정보 15개, 개발자 관심(별) 이력 0개(이미 있음 15개), 전체 파일 목록 15개, 배포 파일 15개를 채웠습니다. 이용 조건 원문 0개를 새로 적었습니다(그대로 13개). API 호출 0번.",
+      "apiCalls": 0,
+      "error": ""
+    },
+    {
+      "name": "rank",
+      "startedAt": "2026-12-27T19:35:05+09:00",
+      "endedAt": "2026-12-27T19:35:05+09:00",
+      "ok": true,
+      "summary": "순위 계산을 마쳤습니다. 2026-12-27 순위: 오늘 15개, 이번 주 15개, 이번 달 15개, 분기 15개, 반기 15개, 올해 15개 · 추적 저장소 15개",
+      "apiCalls": 0,
+      "error": ""
+    },
+    {
+      "name": "collect-offline",
+      "startedAt": "2026-12-27T13:42:11+09:00",
+      "endedAt": "2026-12-27T13:42:11+09:00",
+      "ok": true,
+      "summary": "15개를 받아 둔 것만으로 다시 만들었습니다(2026-12-27 스냅샷이 이미 있어 Trending을 다시 받지 않음, --offline 이라 인터넷에 나가지 않음). 저장소 정보 15개, 전체 파일 목록 15개, 배포 파일 13개를 받아 둔 것에서 읽어 다시 판정했습니다. 받아 둔 것이 없어 빈 목록으로 판정한 것: 전체 파일 목록 0개, 배포 파일 2개. 개발자 관심(별) 이력은 그대로 두었습니다. 이용 조건 원문 0개를 새로 적었습니다(그대로 12개). 전문이나 NOTICE를 받지 못해 적지 못한 저장소 1개(future-agi--future-agi). 번역문은 싣지 않습니다. API 호출 0번.",
+      "apiCalls": 0,
+      "error": ""
+    },
+    {
+      "name": "draft",
+      "startedAt": "2026-12-27T12:19:41+09:00",
+      "endedAt": "2026-12-27T12:19:41+09:00",
+      "ok": true,
+      "summary": "초안 0개 씀, 15개 답 기다림 (file 방식)",
+      "apiCalls": 0,
+      "error": ""
+    },
+    {
+      "name": "draft",
+      "startedAt": "2026-12-27T12:20:15+09:00",
+      "endedAt": "2026-12-27T12:20:15+09:00",
+      "ok": true,
+      "summary": "초안 0개 씀, 5개 답 기다림 (file 방식)",
+      "apiCalls": 0,
+      "error": ""
+    },
+    {
+      "name": "draft",
+      "startedAt": "2026-12-27T12:21:16+09:00",
+      "endedAt": "2026-12-27T12:21:16+09:00",
+      "ok": true,
+      "summary": "초안 0개 씀, 3개 답 기다림 (file 방식)",
+      "apiCalls": 0,
+      "error": ""
+    },
+    {
+      "name": "draft",
+      "startedAt": "2026-12-27T12:21:16+09:00",
+      "endedAt": "2026-12-27T12:21:16+09:00",
+      "ok": true,
+      "summary": "초안 0개 씀, 2개 답 기다림 (file 방식)",
+      "apiCalls": 0,
+      "error": ""
+    },
+    {
+      "name": "draft",
+      "startedAt": "2026-12-27T12:21:16+09:00",
+      "endedAt": "2026-12-27T12:21:17+09:00",
+      "ok": true,
+      "summary": "초안 0개 씀, 8개 답 기다림 (file 방식)",
+      "apiCalls": 0,
+      "error": ""
+    },
+    {
+      "name": "draft",
+      "startedAt": "2026-12-27T12:21:17+09:00",
+      "endedAt": "2026-12-27T12:21:17+09:00",
+      "ok": true,
+      "summary": "초안 0개 씀, 2개 답 기다림 (file 방식)",
+      "apiCalls": 0,
+      "error": ""
+    },
+    {
+      "name": "draft",
+      "startedAt": "2026-12-27T12:21:27+09:00",
+      "endedAt": "2026-12-27T12:21:28+09:00",
+      "ok": true,
+      "summary": "초안 0개 씀, 8개 답 기다림 (file 방식)",
+      "apiCalls": 0,
+      "error": ""
+    },
+    {
+      "name": "draft",
+      "startedAt": "2026-12-27T12:21:58+09:00",
+      "endedAt": "2026-12-27T12:21:58+09:00",
+      "ok": true,
+      "summary": "초안 8개 씀 (file 방식)",
+      "apiCalls": 0,
+      "error": ""
+    },
+    {
+      "name": "draft",
+      "startedAt": "2026-12-27T12:22:34+09:00",
+      "endedAt": "2026-12-27T12:22:34+09:00",
+      "ok": true,
+      "summary": "초안 0개 씀, 2개 답 기다림 (file 방식)",
+      "apiCalls": 0,
+      "error": ""
+    },
+    {
+      "name": "draft",
+      "startedAt": "2026-12-27T12:22:54+09:00",
+      "endedAt": "2026-12-27T12:22:54+09:00",
+      "ok": true,
+      "summary": "초안 2개 씀 (file 방식)",
+      "apiCalls": 0,
+      "error": ""
+    },
+    {
+      "name": "draft",
+      "startedAt": "2026-12-27T12:23:03+09:00",
+      "endedAt": "2026-12-27T12:23:03+09:00",
+      "ok": true,
+      "summary": "초안 0개 씀, 3개 답 기다림 (file 방식)",
+      "apiCalls": 0,
+      "error": ""
+    },
+    {
+      "name": "draft",
+      "startedAt": "2026-12-27T12:23:34+09:00",
+      "endedAt": "2026-12-27T12:23:34+09:00",
+      "ok": true,
+      "summary": "초안 3개 씀 (file 방식)",
+      "apiCalls": 0,
+      "error": ""
+    },
+    {
+      "name": "draft",
+      "startedAt": "2026-12-27T12:23:45+09:00",
+      "endedAt": "2026-12-27T12:23:46+09:00",
+      "ok": true,
+      "summary": "초안 0개 씀, 2개 답 기다림 (file 방식)",
+      "apiCalls": 0,
+      "error": ""
+    },
+    {
+      "name": "draft",
+      "startedAt": "2026-12-27T12:23:46+09:00",
+      "endedAt": "2026-12-27T12:23:46+09:00",
+      "ok": true,
+      "summary": "초안 1개 씀 (file 방식)",
+      "apiCalls": 0,
+      "error": ""
+    },
+    {
+      "name": "draft",
+      "startedAt": "2026-12-27T12:24:17+09:00",
+      "endedAt": "2026-12-27T12:24:17+09:00",
+      "ok": true,
+      "summary": "초안 2개 씀 (file 방식)",
+      "apiCalls": 0,
+      "error": ""
+    },
+    {
+      "name": "draft",
+      "startedAt": "2026-12-27T12:29:26+09:00",
+      "endedAt": "2026-12-27T12:29:26+09:00",
+      "ok": true,
+      "summary": "초안 7개 씀 (file 방식)",
+      "apiCalls": 0,
+      "error": ""
+    },
+    {
+      "name": "draft",
+      "startedAt": "2026-12-27T12:29:26+09:00",
+      "endedAt": "2026-12-27T12:29:27+09:00",
+      "ok": true,
+      "summary": "초안 4개 씀, 1개 답 기다림 (file 방식)",
+      "apiCalls": 0,
+      "error": ""
+    },
+    {
+      "name": "draft",
+      "startedAt": "2026-12-27T12:29:45+09:00",
+      "endedAt": "2026-12-27T12:29:45+09:00",
+      "ok": true,
+      "summary": "초안 1개 씀 (file 방식)",
+      "apiCalls": 0,
+      "error": ""
+    }
+  ]
+}

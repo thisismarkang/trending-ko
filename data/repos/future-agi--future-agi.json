@@ -1,0 +1,96 @@
+{
+  "slug": "future-agi--future-agi",
+  "fullName": "future-agi/future-agi",
+  "url": "https://github.com/future-agi/future-agi",
+  "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+  "homepage": "https://futureagi.com",
+  "topics": [
+    "agent-evaluation",
+    "ai-agents",
+    "ai-evals",
+    "ai-gateway",
+    "ai-observability",
+    "evals",
+    "evaluation-framework",
+    "guardrails",
+    "hallucination-detection",
+    "llm-evaluation",
+    "llm-observability",
+    "llm-tracing",
+    "llmops",
+    "model-evaluation",
+    "observability",
+    "opentelemetry",
+    "rag-evaluation",
+    "simulation",
+    "telemetry",
+    "tracing"
+  ],
+  "language": "Python",
+  "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache License 2.0",
+    "translateAllowed": true,
+    "reason": "",
+    "plain": "누구나 자유롭게 쓰고 고치고 나눌 수 있습니다. 나눌 때는 이용 조건 글과 저작권 표시, 알림 글(NOTICE 파일이 있을 때)을 함께 넣고, 고쳤으면 고쳤다고 밝혀야 합니다."
+  },
+  "createdAt": "2026-04-23T14:11:31Z",
+  "pushedAt": "2026-12-27T02:13:03Z",
+  "ageDays": 248,
+  "isFork": false,
+  "parentFullName": null,
+  "ownerType": "Organization",
+  "ownerLogin": "future-agi",
+  "repoId": 1219087723,
+  "archived": false,
+  "defaultBranch": "main",
+  "starsTotal": 6515,
+  "forks": 802,
+  "readme": {
+    "found": true,
+    "path": "README.md",
+    "bytes": 37493,
+    "sha256": "b4b5cd757aef51c2a3aab5d6851d31478a79ac864528f46086913a91827882e7",
+    "fetchedAt": "2026-12-27T19:35:05+09:00"
+  },
+  "signals": {
+    "kind": "library",
+    "hasSkillMd": true,
+    "hasPluginManifest": false,
+    "webDemoUrl": "https://futureagi.com",
+    "installers": [],
+    "executableFiles": [],
+    "commandBlocks": 14,
+    "pipeToShell": false,
+    "requiresApiKey": true,
+    "mentionsPaidPlan": true,
+    "needsCoding": true
+  },
+  "ease": {
+    "level": "dev",
+    "ruleIds": [
+      "E4-1"
+    ],
+    "candidateReady": false
+  },
+  "prerequisites": [
+    "api-key",
+    "terminal",
+    "other-account-optional",
+    "coding"
+  ],
+  "checks": [],
+  "trending": {
+    "firstSeen": "2026-12-27",
+    "lastSeen": "2026-12-27",
+    "daysSeen": 1,
+    "streak": 1
+  },
+  "status": {
+    "exists": true,
+    "lastCheckedAt": "2026-12-27T11:13:07+09:00",
+    "installGuideHidden": false,
+    "hideReason": ""
+  },
+  "updatedAt": "2026-12-27T19:35:05+09:00"
+}

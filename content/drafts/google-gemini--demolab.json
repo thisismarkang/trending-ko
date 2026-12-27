@@ -1,0 +1,91 @@
+{
+  "slug": "google-gemini--demolab",
+  "fullName": "google-gemini/demolab",
+  "koName": "AI 코딩 도우미용 작업 요령 묶음",
+  "what": "Claude Code 같은 AI 코딩 도우미에게 자료 조사와 웹 화면 만드는 요령을 알려 주는 안내서(스킬) 묶음입니다.",
+  "example": {
+    "taskId": "web-research",
+    "before": "지금은 자료를 하나씩 찾아 읽고 출처를 적어 가며 조사 보고서를 씁니다",
+    "after": "주제 하나로 출처를 밝힌 보고서를 받아 봅니다. AI 여럿이 나눠 찾고 원출처를 확인합니다",
+    "hurdle": "설명서의 평가 결과는 Gemini 4로 잰 것이라, Claude에서는 결과가 다를 수 있습니다"
+  },
+  "tasks": [
+    {
+      "id": "web-research",
+      "quote": "Conduct deep, multi-agent research on complex topics by spawning parallel subagents that independently search, verify primary sources, and synthesize cited reports."
+    },
+    {
+      "id": "design-ui",
+      "quote": "Design and build polished websites and web apps tailored to the brief."
+    }
+  ],
+  "overview": {
+    "what": "Gemini 팀이 만든 스킬(AI에게 주는 작업 안내서) 4개입니다. 자료 조사, 웹사이트 디자인, 움직이는 웹 화면, 도표와 삽화 만들기를 다룹니다.",
+    "who": "Claude Code 같은 AI 코딩 도우미를 쓰면서 조사 보고서나 웹 화면을 만들어 보려는 분에게 맞습니다.",
+    "prep": "Claude에서 쓰려면 유료 요금제가 필요하고, 검은 창에 명령을 붙여넣어 설치합니다. 일부 스킬은 Gemini Nano Banana 3라는 이미지 모델도 씁니다."
+  },
+  "useCases": [
+    {
+      "taskId": "web-research",
+      "text": "시장이나 업계를 조사할 때 주제를 주고, 출처가 적힌 보고서를 받아 내용을 확인한 뒤 씁니다."
+    },
+    {
+      "taskId": "design-ui",
+      "text": "행사나 서비스를 알리는 웹 화면이 필요할 때 원하는 내용을 말하고, 배치·색·글꼴·문구가 담긴 화면을 받아 봅니다."
+    }
+  ],
+  "cautions": [
+    "설명서의 평가 결과는 Gemini 4 모델로 잰 것입니다. Claude에서 쓴 결과는 적혀 있지 않습니다.",
+    "이미지를 만드는 스킬은 Gemini Nano Banana 3를 쓰는데, 연결 방법이나 비용은 설명서에 적혀 있지 않습니다.",
+    "설명서에는 Google이 정식으로 지원하는 제품이 아니라고 적혀 있습니다."
+  ],
+  "howto": {
+    "minutes": 10,
+    "device": "pc",
+    "steps": [
+      {
+        "text": "Claude 유료 요금제로 Claude Code를 엽니다. 아직 없으면 먼저 설치해야 하며, 그 방법은 이 설명서에 없습니다.",
+        "find": "",
+        "copy": ""
+      },
+      {
+        "text": "입력 칸에 아래 명령을 붙여넣어 스킬 묶음이 있는 곳을 등록합니다.",
+        "find": "",
+        "copy": "/plugin marketplace add google-gemini/demolab"
+      },
+      {
+        "text": "이어서 아래 명령을 붙여넣어 묶음을 설치합니다.",
+        "find": "",
+        "copy": "/plugin install demolab@demolab"
+      }
+    ],
+    "done": "두 명령이 오류 글 없이 끝나면 됩니다. 설치를 확인하는 방법은 설명서에 따로 적혀 있지 않습니다.",
+    "troubles": [],
+    "remove": ""
+  },
+  "translation": {
+    "mode": "full",
+    "markdown": "# Gemini DemoLab\n\nGemini 팀이 만든 창작, 화면 제작(프런트엔드), 실험용 에이전트 스킬 모음입니다.\n\n## 소개\n\n[스킬](https://agentskills.io/)은 코딩 에이전트(코드를 대신 짜는 AI)에게, 작업에 필요한 바로 그때\n다시 쓸 수 있는 작업 요령, 디자인 방향, 작업 순서 안내를 주는 가볍고 공개된\n방법입니다. 모든 지시문을 불필요하게 늘리지 않아도 됩니다.\n\n이 저장소에는 눈에 띄는 앱, 웹 화면, 직접 조작하는 시연물을 디자인하고 만들기 위해\nGemini 팀이 만들고 시험한 스킬이 담겨 있습니다.\n\n## 이 저장소의 스킬\n\n| 스킬 | 설명 |\n| :--- | :--- |\n| [`deep-research`](skills/deep-research) | 여러 하위 에이전트를 동시에 띄워, 각자 따로 검색하고 원출처를 확인한 뒤 출처를 밝힌 보고서로 종합하게 하는 방식으로, 복잡한 주제를 깊이 있게 조사합니다. |\n| [`gemini-frontend-design`](skills/gemini-frontend-design) | 요청 내용에 맞춘 완성도 있는 웹사이트와 웹 앱을 디자인하고 만듭니다. 웹 화면을 새로 만들거나 다시 디자인할 때 첫 화면 구성, 배치, 색, 글꼴, 맞춤 이미지, 문구, 움직임을 다룹니다. |\n| [`nano-banana-parallax`](skills/nano-banana-parallax) | Gemini Nano Banana 3의 기본 투명 배경 기능, Node.js와 sharp를 이용한 RGBA(색과 투명도) 처리 과정, Playwright의 화면 점 대비 품질 점검을 이용해, 화면을 내리면 움직이는 4K 다층 2.5D 시차 효과 이야기형 웹사이트를 만듭니다. |\n| [`research-visuals`](skills/research-visuals) | `deep-research` 스킬의 짝이 되는 스킬로, 확인을 거친 근거를 군더더기를 덜어 낸 그래프, 도해, 기기 내부 단면도, 잡지풍 또는 과학 삽화, 지도로 바꿉니다. HTML/SVG(웹 화면·그림 형식)와 Gemini Nano Banana 3를 쓰며, 표는 기본 표 형식 그대로 둡니다. |\n\n### 성능\n\n- **`deep-research`**: 하위 에이전트를 동시에 지휘해 복잡한 주제를 조사하고, 원출처를\n  확인하고, 출처를 밝힌 보고서로 종합합니다. Gemini 4 모델로 수백 번의\n  블라인드 평가를 한 결과, 평가자는 90%가 넘는 경우에 이 스킬로 만든\n  결과물을 더 좋아했습니다.\n- **`gemini-frontend-design`**: 모델마다 고유한 디자인 버릇이 있습니다. 이 스킬은 화면 디자인에서\n  Gemini 4 모델의 능력을 잘 끌어내도록 작성했습니다. 평가 결과, 사용자는\n  스킬 없이 만든 화면 디자인보다 이 스킬로 만든 디자인을 67%의 경우에,\n  인기 있는 다른 업체의 화면 디자인 스킬과 비교해서는 75%의 경우에 더\n  좋아했습니다.\n- **`nano-banana-parallax`**: 이미지 투명 배경을 기본으로 지원하는 첫 Nano Banana 모델인\n  Gemini Nano Banana 3에 맞춰 만들었습니다. 배치의 일관성, 가려지지 않는\n  피사체, WCAG(웹 접근성 지침) 대비, Playwright 자동 품질 점검을 폭넓게\n  시험했습니다. 기본으로는 사진이 이끄는 이야기형 사이트에 집중합니다. 필요하면\n  에이전트에게 결제 흐름 같은 추가 화면을 만들어 달라고 요청하세요.\n- **`research-visuals`**: `deep-research` 스킬의 짝이 되는 스킬로, 단독으로 열리는 HTML/SVG 그림을\n  Gemini Nano Banana 3(이름표를 붙인 기기·해부 도해를 위한 기본 투명 배경\n  오려내기 포함)와 함께 씁니다. Gemini 4 모델로 한 40개 주제의 블라인드\n  다중 형식 AI 평가에서, `deep-research` 스킬과 `research-visuals` 스킬을 함께 쓴 쪽이 Mermaid(글로\n  그리는 도표) 도표를 그려 넣은 `deep-research` 단독보다 방향을 정한 비교 80건 중\n  78건에서 앞섰습니다(순서를 바꾼 쌍에서 38승 0패 2무, 승률 97.5%). 또 이전의\n  57줄짜리 버전과는 같은 주제 39개에서 54승 17패 7무(순서를 바꾼 쌍에서\n  24승 6패 9무)로 앞섰고, DeepSearchQA 일부 문항 정확도는 5/5(100%)를\n  유지했으며, 글만 달라고 분명히 적은 요청에는 시각 자료를 0개 만들었습니다.\n\n## 설치\n\n원하는 AI 코딩 도우미와 꾸러미 관리 도구에서 스킬을 하나씩 설치하거나\nDemoLab 플러그인 전체를 설치할 수 있습니다.\n\n### [Vercel skills 명령줄 도구(CLI)](https://skills.sh) 사용\n\n```sh\n# Install a specific skill (recommended)\nnpx skills add google-gemini/demolab --skill deep-research\nnpx skills add google-gemini/demolab --skill gemini-frontend-design\nnpx skills add google-gemini/demolab --skill nano-banana-parallax\nnpx skills add google-gemini/demolab --skill research-visuals\n\n# Interactively browse and install skills\nnpx skills add google-gemini/demolab --list\n```\n\n### [Context7 skills 명령줄 도구(CLI)](https://context7.com) 사용\n\n```sh\n# Install a specific skill (recommended)\nnpx ctx7 skills install /google-gemini/demolab deep-research\nnpx ctx7 skills install /google-gemini/demolab gemini-frontend-design\nnpx ctx7 skills install /google-gemini/demolab nano-banana-parallax\nnpx ctx7 skills install /google-gemini/demolab research-visuals\n\n# Interactively browse and install skills\nnpx ctx7 skills install /google-gemini/demolab\n```\n\n### Antigravity\n\nAGY 명령줄 도구(CLI)로 설치합니다.\n\n```sh\nagy plugin install https://github.com/google-gemini/demolab\n```\n\n### Claude Code\n\n```sh\n# Register the marketplace\n/plugin marketplace add google-gemini/demolab\n\n# Install the plugin\n/plugin install demolab@demolab\n```\n\n### Cursor\n\n편집기 명령으로 설치합니다.\n\n```text\n/add-plugin google-gemini/demolab\n```\n\n### OpenAI Codex\n\n```sh\n# Add the marketplace source\ncodex plugin marketplace add https://github.com/google-gemini/demolab\n\n# Install the plugin\ncodex plugin add demolab@demolab\n```\n\n## 더 알아보기\n\nGemini API(프로그램 연결 창구), Live API, 공식 개발 도구 모음(SDK)을 다루는 스킬을 찾으시나요?\n[google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)와\n[코딩 에이전트 설정 안내](https://aistudio.google.com/docs/coding-agents.md)를 확인하세요.\n\n## 이용 허가(라이선스)\n\n이 저장소는 [Apache 2.0 라이선스](LICENSE)에 따라 이용이 허가됩니다.\n\n## 알림\n\n이것은 Google이 공식 지원하는 제품이 아닙니다. 이 프로젝트는\n[Google 공개 소스 소프트웨어 취약점 보상\n프로그램](https://bughunters.google.com/open-source-security)의 대상이 아닙니다.\n",
+    "sourceSha256": "b10170d0bbe815d85f8158351f1425973cd14c9e0da1daf552f5d9cbcb2c022b",
+    "truncated": false,
+    "translatedAt": "2026-12-27T12:29:45+09:00"
+  },
+  "operatorNote": "",
+  "ai": {
+    "model": "manual",
+    "generatedAt": "2026-12-27T12:29:45+09:00",
+    "provider": "file"
+  },
+  "review": {
+    "status": "draft",
+    "approvedAt": null,
+    "checked": {
+      "what": false,
+      "who": false,
+      "caution": false
+    },
+    "easeConfirmed": false,
+    "copyButtonAllowed": false,
+    "videoUrl": ""
+  }
+}

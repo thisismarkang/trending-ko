@@ -1,0 +1,91 @@
+# 매일 수집: 한국 시간 05:40쯤 GitHub Trending 을 한 번 읽어 기록하고, 사이트를 새로 만들어 올립니다.
+#   수집·순위·감시·의견 숫자 → data/ 올리기 → 시험·검사·배포 → 알림
+# 어느 단계든 실패하면 그 뒤를 하지 않습니다. 사이트는 어제 모습 그대로 남습니다.
+# 예약 시각은 GitHub 사정에 따라 늦어질 수 있습니다(정각에 몰리므로 40분으로 잡았습니다).
+name: 매일 수집
+
+on:
+  schedule:
+    - cron: '40 5 * * *'
+      timezone: 'Asia/Seoul'
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: daily
+
+jobs:
+  collect:
+    name: 수집과 순위 계산
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: write
+    # main 에 올리는 작업(collect, settle, propose)은 한 번에 하나씩, 온 순서대로 돕니다. 기다리는 것을 취소하지 않습니다.
+    concurrency:
+      group: main-write
+      queue: max
+    outputs:
+      watch: ${{ steps.watch.outcome }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '26'
+      - name: 꾸러미 설치
+        run: npm ci --ignore-scripts --no-audit --no-fund
+      # --expand: Trending 을 모두 받은 뒤, 업무 주제의 저장소를 하루 몇 개 더합니다(config/topics.json, 계약 2.9). 순위에는 섞지 않습니다.
+      - name: Trending 수집과 순위 계산
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node pipeline/daily.mjs --expand
+      # 감시가 실패해도 오늘 기록과 배포는 그대로 합니다. 실패했다는 사실은 끝 작업이 알립니다.
+      - name: 공개한 저장소 감시
+        id: watch
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node pipeline/ops/watch.mjs
+      # 의견 기능이 꺼져 있으면(config/site.json 의 voices.enabled) 아무것도 하지 않습니다. 실패하면 어제 숫자를 그대로 둡니다.
+      - name: 의견 숫자 모으기
+        continue-on-error: true
+        run: node pipeline/voices/pull.mjs
+      - name: 기록 올리기
+        run: node pipeline/ops/commit.mjs --message="매일 기록" --paths=data
+
+  deploy:
+    name: 시험·검사·배포
+    needs: collect
+    permissions:
+      contents: read
+    uses: ./.github/workflows/publish.yml
+    secrets:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+
+  report:
+    name: 알림과 생존 신호
+    needs: [collect, deploy]
+    if: ${{ always() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '26'
+      - name: 결과 알리기
+        env:
+          RESULTS: ${{ toJSON(needs) }}
+          GITHUB_TOKEN: ${{ github.token }}
+          HEALTHCHECK_URL: ${{ secrets.HEALTHCHECK_URL }}
+        run: node pipeline/ops/report.mjs --kind=daily --ping

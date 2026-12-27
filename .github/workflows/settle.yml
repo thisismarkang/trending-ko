@@ -1,0 +1,93 @@
+# 검수 결과 반영: 승인 요청을 합쳤을 때, PC에서 고친 것을 main 에 올렸을 때, 그리고 매일 06:30(한국 시간)에 돕니다.
+#   확인 상자를 읽어 승인·되돌림·버림 처리 → 올리기 → 승인 요청 정리와 안내 댓글 → 시험·검사·배포 → 알림
+#
+# 무엇이 이 파일을 깨우나(2026-12-27 공식 문서에서 확인)
+#   - 운영자가 승인 요청을 합치면 main 이 바뀌므로 push 로 깨어납니다. 도는 중에 더 오면 하나만 기다립니다.
+#   - 합치지 않고 닫은 것(버림)은 main 을 바꾸지 않아 이 파일을 깨우지 않습니다. 매일 한 번 도는 예약이 받아 적습니다.
+#     닫히는 순간 깨우는 pull_request_target 은 GitHub 가 2026-12-02 부터 공개 저장소에서 기본으로 막아 쓰지 않습니다.
+#   - 자동 실행의 열쇠(GITHUB_TOKEN)로 한 커밋은 다른 자동 실행을 깨우지 않습니다. 그래서 끝없이 돌지 않고,
+#     배포도 깨우기를 기대하지 않고 아래에서 직접 부릅니다.
+name: 검수 결과 반영
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '30 6 * * *'
+      timezone: 'Asia/Seoul'
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: settle
+
+jobs:
+  settle:
+    name: 승인·버림 반영
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+      pull-requests: write
+      issues: read
+    concurrency:
+      group: main-write
+      queue: max
+    outputs:
+      prs: ${{ steps.prs.outcome }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '26'
+      - name: 꾸러미 설치
+        run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: 검수 결과 반영
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node pipeline/ops/settle.mjs --notes="$RUNNER_TEMP/notes.json"
+      - name: 결과 올리기
+        run: node pipeline/ops/commit.mjs --message="검수 결과 반영" --paths=data,content/drafts,content/tools,content/rejected
+      # 승인 요청을 여닫다 실패해도 승인된 글의 배포는 그대로 합니다. 실패했다는 사실은 끝 작업이 알립니다.
+      - name: 승인 요청 맞추기
+        id: prs
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node pipeline/ops/prs.mjs --notes="$RUNNER_TEMP/notes.json"
+
+  deploy:
+    name: 시험·검사·배포
+    needs: settle
+    permissions:
+      contents: read
+    uses: ./.github/workflows/publish.yml
+    secrets:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+
+  report:
+    name: 알림
+    needs: [settle, deploy]
+    if: ${{ always() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '26'
+      - name: 결과 알리기
+        env:
+          RESULTS: ${{ toJSON(needs) }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node pipeline/ops/report.mjs --kind=publish

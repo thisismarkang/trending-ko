@@ -1,0 +1,47 @@
+{
+  "slug": "newbie--draft-tool",
+  "fullName": "newbie/draft-tool",
+  "koName": "긴 문서 요약기 초안표식ZZZ",
+  "what": "긴 문서를 짧게 줄여 줍니다 초안표식ZZZ.",
+  "example": {
+    "taskId": "doc-summary",
+    "before": "긴 보고서를 처음부터 끝까지 읽습니다",
+    "after": "핵심만 간추린 글을 먼저 봅니다",
+    "hurdle": "검은 창에 명령을 붙여 넣어야 합니다"
+  },
+  "tasks": [
+    {
+      "id": "doc-summary",
+      "quote": "Summarize long documents."
+    }
+  ],
+  "overview": {
+    "what": "긴 문서를 짧게 줄여 줍니다 초안표식ZZZ.",
+    "who": "표를 자주 다루는 분께 맞습니다.",
+    "prep": "Claude 계정이 있으면 됩니다."
+  },
+  "useCases": [],
+  "cautions": [
+    "결과는 꼭 한 번 읽어 보고 쓰세요."
+  ],
+  "howto": null,
+  "translation": null,
+  "operatorNote": "",
+  "ai": {
+    "model": "fixture",
+    "generatedAt": "2026-12-27T06:00:00+09:00",
+    "provider": "file"
+  },
+  "review": {
+    "status": "draft",
+    "approvedAt": null,
+    "checked": {
+      "what": false,
+      "who": false,
+      "caution": false
+    },
+    "easeConfirmed": false,
+    "copyButtonAllowed": false,
+    "videoUrl": ""
+  }
+}

@@ -1,0 +1,877 @@
+{
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T19:35:05+09:00",
+  "trackedCount": 15,
+  "periods": {
+    "today": {
+      "label": "오늘",
+      "from": "2026-12-27",
+      "to": "2026-12-27",
+      "basis": "trending",
+      "coverage": "full",
+      "note": "",
+      "items": [
+        {
+          "rank": 1,
+          "slug": "thysrael--horizon",
+          "gain": 1276,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 2,
+          "slug": "0x0funky--agent-sprite-forge",
+          "gain": 512,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 3,
+          "slug": "nextlevelbuilder--ui-ux-pro-max-skill",
+          "gain": 1299,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 4,
+          "slug": "google--or-tools",
+          "gain": 207,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 5,
+          "slug": "kalil0321--reverse-api-engineer",
+          "gain": 1380,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 6,
+          "slug": "anthropics--claude-code-action",
+          "gain": 253,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 7,
+          "slug": "thesysdev--openui",
+          "gain": 938,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 8,
+          "slug": "alibaba--open-code-review",
+          "gain": 433,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 9,
+          "slug": "google-gemini--demolab",
+          "gain": 740,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 10,
+          "slug": "future-agi--future-agi",
+          "gain": 906,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 11,
+          "slug": "sergebulaev--linkedin-skills",
+          "gain": 71,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 12,
+          "slug": "meta--astryx",
+          "gain": 183,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 13,
+          "slug": "rxinnotrstar--rxinns-video-museum",
+          "gain": 930,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 14,
+          "slug": "opendatalab--mineru",
+          "gain": 71,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 15,
+          "slug": "agegr--pi-web",
+          "gain": 157,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        }
+      ]
+    },
+    "week": {
+      "label": "이번 주",
+      "from": "2026-12-20",
+      "to": "2026-12-27",
+      "basis": "star-gain",
+      "coverage": "full",
+      "note": "개발자 관심(별) 이력의 날짜는 세계 표준시(UTC) 기준이라, 한국 날짜와 최대 하루 차이가 날 수 있습니다.",
+      "items": [
+        {
+          "rank": 1,
+          "slug": "nextlevelbuilder--ui-ux-pro-max-skill",
+          "gain": 7418,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 2,
+          "slug": "kalil0321--reverse-api-engineer",
+          "gain": 6794,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 3,
+          "slug": "rxinnotrstar--rxinns-video-museum",
+          "gain": 6297,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 4,
+          "slug": "thysrael--horizon",
+          "gain": 3652,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 5,
+          "slug": "future-agi--future-agi",
+          "gain": 3010,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 6,
+          "slug": "google-gemini--demolab",
+          "gain": 2720,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 7,
+          "slug": "alibaba--open-code-review",
+          "gain": 2313,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 8,
+          "slug": "thesysdev--openui",
+          "gain": 2309,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 9,
+          "slug": "0x0funky--agent-sprite-forge",
+          "gain": 1186,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 10,
+          "slug": "meta--astryx",
+          "gain": 1139,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 11,
+          "slug": "opendatalab--mineru",
+          "gain": 969,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 12,
+          "slug": "google--or-tools",
+          "gain": 668,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 13,
+          "slug": "anthropics--claude-code-action",
+          "gain": 658,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 14,
+          "slug": "sergebulaev--linkedin-skills",
+          "gain": 632,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 15,
+          "slug": "agegr--pi-web",
+          "gain": 574,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        }
+      ]
+    },
+    "month": {
+      "label": "이번 달",
+      "from": "2026-11-27",
+      "to": "2026-12-27",
+      "basis": "star-gain",
+      "coverage": "full",
+      "note": "개발자 관심(별) 이력의 날짜는 세계 표준시(UTC) 기준이라, 한국 날짜와 최대 하루 차이가 날 수 있습니다.",
+      "items": [
+        {
+          "rank": 1,
+          "slug": "nextlevelbuilder--ui-ux-pro-max-skill",
+          "gain": 18866,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 2,
+          "slug": "thesysdev--openui",
+          "gain": 11403,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 3,
+          "slug": "google-gemini--demolab",
+          "gain": 10263,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 4,
+          "slug": "kalil0321--reverse-api-engineer",
+          "gain": 8604,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 5,
+          "slug": "rxinnotrstar--rxinns-video-museum",
+          "gain": 6298,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 6,
+          "slug": "alibaba--open-code-review",
+          "gain": 5463,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 7,
+          "slug": "meta--astryx",
+          "gain": 4614,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 8,
+          "slug": "thysrael--horizon",
+          "gain": 4613,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 9,
+          "slug": "future-agi--future-agi",
+          "gain": 4223,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 10,
+          "slug": "opendatalab--mineru",
+          "gain": 2154,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 11,
+          "slug": "0x0funky--agent-sprite-forge",
+          "gain": 2086,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 12,
+          "slug": "sergebulaev--linkedin-skills",
+          "gain": 1091,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 13,
+          "slug": "anthropics--claude-code-action",
+          "gain": 970,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 14,
+          "slug": "agegr--pi-web",
+          "gain": 956,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 15,
+          "slug": "google--or-tools",
+          "gain": 914,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        }
+      ]
+    },
+    "quarter": {
+      "label": "분기",
+      "from": "2026-09-28",
+      "to": "2026-12-27",
+      "basis": "star-gain",
+      "coverage": "full",
+      "note": "개발자 관심(별) 이력의 날짜는 세계 표준시(UTC) 기준이라, 한국 날짜와 최대 하루 차이가 날 수 있습니다.",
+      "items": [
+        {
+          "rank": 1,
+          "slug": "nextlevelbuilder--ui-ux-pro-max-skill",
+          "gain": 43540,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 2,
+          "slug": "meta--astryx",
+          "gain": 24607,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 3,
+          "slug": "alibaba--open-code-review",
+          "gain": 20572,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 4,
+          "slug": "thesysdev--openui",
+          "gain": 17115,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 5,
+          "slug": "kalil0321--reverse-api-engineer",
+          "gain": 11796,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 6,
+          "slug": "google-gemini--demolab",
+          "gain": 10788,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 7,
+          "slug": "thysrael--horizon",
+          "gain": 10318,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 8,
+          "slug": "rxinnotrstar--rxinns-video-museum",
+          "gain": 6302,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 9,
+          "slug": "opendatalab--mineru",
+          "gain": 6193,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 10,
+          "slug": "future-agi--future-agi",
+          "gain": 4454,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 11,
+          "slug": "0x0funky--agent-sprite-forge",
+          "gain": 3914,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 12,
+          "slug": "sergebulaev--linkedin-skills",
+          "gain": 3738,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 13,
+          "slug": "agegr--pi-web",
+          "gain": 2612,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 14,
+          "slug": "anthropics--claude-code-action",
+          "gain": 1906,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 15,
+          "slug": "google--or-tools",
+          "gain": 1272,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        }
+      ]
+    },
+    "half": {
+      "label": "반기",
+      "from": "2026-06-30",
+      "to": "2026-12-27",
+      "basis": "star-gain",
+      "coverage": "full",
+      "note": "개발자 관심(별) 이력의 날짜는 세계 표준시(UTC) 기준이라, 한국 날짜와 최대 하루 차이가 날 수 있습니다.",
+      "items": [
+        {
+          "rank": 1,
+          "slug": "nextlevelbuilder--ui-ux-pro-max-skill",
+          "gain": 76756,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 2,
+          "slug": "alibaba--open-code-review",
+          "gain": 52564,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 3,
+          "slug": "meta--astryx",
+          "gain": 36579,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 4,
+          "slug": "thesysdev--openui",
+          "gain": 19514,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 5,
+          "slug": "opendatalab--mineru",
+          "gain": 14951,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 6,
+          "slug": "thysrael--horizon",
+          "gain": 12250,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 7,
+          "slug": "kalil0321--reverse-api-engineer",
+          "gain": 12161,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 8,
+          "slug": "google-gemini--demolab",
+          "gain": 10788,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 9,
+          "slug": "agegr--pi-web",
+          "gain": 8401,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 10,
+          "slug": "sergebulaev--linkedin-skills",
+          "gain": 7069,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 11,
+          "slug": "rxinnotrstar--rxinns-video-museum",
+          "gain": 6304,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 12,
+          "slug": "future-agi--future-agi",
+          "gain": 5289,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 13,
+          "slug": "0x0funky--agent-sprite-forge",
+          "gain": 5066,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 14,
+          "slug": "anthropics--claude-code-action",
+          "gain": 2966,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 15,
+          "slug": "google--or-tools",
+          "gain": 1713,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        }
+      ]
+    },
+    "year": {
+      "label": "올해",
+      "from": "2025-12-27",
+      "to": "2026-12-27",
+      "basis": "star-gain",
+      "coverage": "full",
+      "note": "개발자 관심(별) 이력의 날짜는 세계 표준시(UTC) 기준이라, 한국 날짜와 최대 하루 차이가 날 수 있습니다.",
+      "items": [
+        {
+          "rank": 1,
+          "slug": "nextlevelbuilder--ui-ux-pro-max-skill",
+          "gain": 171025,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 2,
+          "slug": "alibaba--open-code-review",
+          "gain": 61896,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 3,
+          "slug": "meta--astryx",
+          "gain": 37839,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 4,
+          "slug": "opendatalab--mineru",
+          "gain": 36557,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 5,
+          "slug": "thesysdev--openui",
+          "gain": 26666,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 6,
+          "slug": "thysrael--horizon",
+          "gain": 19619,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 7,
+          "slug": "kalil0321--reverse-api-engineer",
+          "gain": 12867,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 8,
+          "slug": "google-gemini--demolab",
+          "gain": 10788,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 9,
+          "slug": "agegr--pi-web",
+          "gain": 9304,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 10,
+          "slug": "0x0funky--agent-sprite-forge",
+          "gain": 8048,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 11,
+          "slug": "sergebulaev--linkedin-skills",
+          "gain": 7284,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 12,
+          "slug": "anthropics--claude-code-action",
+          "gain": 6708,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 13,
+          "slug": "future-agi--future-agi",
+          "gain": 6485,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 14,
+          "slug": "rxinnotrstar--rxinns-video-museum",
+          "gain": 6309,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 15,
+          "slug": "google--or-tools",
+          "gain": 2579,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        }
+      ]
+    }
+  }
+}

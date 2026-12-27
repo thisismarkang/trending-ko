@@ -1,0 +1,35 @@
+# 이 저장소는 공개입니다. 여기 적힌 것은 올라가지 않습니다.
+
+# 만들어지거나 받아 둔 것
+node_modules/
+dist/
+.cache/
+video/out/
+video/raw/
+*.log
+.DS_Store
+Thumbs.db
+
+# 열쇠(비밀값)가 든 파일이 실수로 올라가지 않게 합니다.
+# 마지막 그물일 뿐입니다. 열쇠는 GitHub 의 Secrets 탭에만 넣습니다(docs/처음설정.md).
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+.npmrc
+.wrangler/
+*.key
+*.pem
+*.p12
+*.pfx
+*secret*
+*Secret*
+*credential*
+*열쇠*
+*비밀*
+# 메모장 파일. 저장소에 올리는 .txt 는 지금 없습니다. 필요해지면 아래에 그 파일 하나만 "!폴더/이름.txt" 로 더합니다.
+*.txt
+
+# 저장소 이름에 secret 같은 낱말이 든 기록과 글은 올라가야 합니다(예: data/repos/owner--secret-tool.json).
+!/data/**/*.json
+!/content/**/*.json

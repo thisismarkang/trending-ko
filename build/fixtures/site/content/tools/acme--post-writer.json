@@ -1,0 +1,47 @@
+{
+  "slug": "acme--post-writer",
+  "fullName": "Acme/post-writer",
+  "koName": "홍보 글 초안 도우미 <img src=x onerror=alert(\"xss-koname\")>",
+  "what": "주제를 주면 홍보 글 초안을 써 줍니다.",
+  "example": {
+    "taskId": "sns-post",
+    "before": "글감을 정하고 초안을 직접 씁니다",
+    "after": "주제만 주면 초안과 고칠 점을 받아 봅니다",
+    "hurdle": "Claude 유료 요금제가 있어야 합니다"
+  },
+  "tasks": [
+    {
+      "id": "sns-post",
+      "quote": "Write posts."
+    }
+  ],
+  "overview": {
+    "what": "주제를 주면 홍보 글 초안을 써 줍니다.",
+    "who": "표를 자주 다루는 분께 맞습니다.",
+    "prep": "Claude 계정이 있으면 됩니다."
+  },
+  "useCases": [],
+  "cautions": [
+    "결과는 꼭 한 번 읽어 보고 쓰세요."
+  ],
+  "howto": null,
+  "translation": null,
+  "operatorNote": "",
+  "ai": {
+    "model": "fixture",
+    "generatedAt": "2026-12-27T06:00:00+09:00",
+    "provider": "file"
+  },
+  "review": {
+    "status": "approved",
+    "approvedAt": "2026-12-26T21:00:00+09:00",
+    "checked": {
+      "what": true,
+      "who": true,
+      "caution": true
+    },
+    "easeConfirmed": false,
+    "copyButtonAllowed": false,
+    "videoUrl": ""
+  }
+}

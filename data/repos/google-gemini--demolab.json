@@ -1,0 +1,83 @@
+{
+  "slug": "google-gemini--demolab",
+  "fullName": "google-gemini/demolab",
+  "url": "https://github.com/google-gemini/demolab",
+  "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+  "homepage": "",
+  "topics": [],
+  "language": "JavaScript",
+  "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache License 2.0",
+    "translateAllowed": true,
+    "reason": "",
+    "plain": "누구나 자유롭게 쓰고 고치고 나눌 수 있습니다. 나눌 때는 이용 조건 글과 저작권 표시, 알림 글(NOTICE 파일이 있을 때)을 함께 넣고, 고쳤으면 고쳤다고 밝혀야 합니다."
+  },
+  "createdAt": "2026-10-20T10:05:59Z",
+  "pushedAt": "2026-12-24T15:00:21Z",
+  "ageDays": 68,
+  "isFork": false,
+  "parentFullName": null,
+  "ownerType": "Organization",
+  "ownerLogin": "google-gemini",
+  "repoId": 1426842914,
+  "archived": false,
+  "defaultBranch": "main",
+  "starsTotal": 10808,
+  "forks": 666,
+  "readme": {
+    "found": true,
+    "path": "README.md",
+    "bytes": 5452,
+    "sha256": "b10170d0bbe815d85f8158351f1425973cd14c9e0da1daf552f5d9cbcb2c022b",
+    "fetchedAt": "2026-12-27T19:35:05+09:00"
+  },
+  "signals": {
+    "kind": "claude-skill",
+    "hasSkillMd": true,
+    "hasPluginManifest": true,
+    "webDemoUrl": "",
+    "installers": [],
+    "executableFiles": [
+      "skills/nano-banana-parallax/scripts/layer_pipeline.mjs",
+      "skills/nano-banana-parallax/scripts/qa_capture.mjs",
+      "skills/research-visuals/scripts/nb3.py"
+    ],
+    "commandBlocks": 5,
+    "pipeToShell": false,
+    "requiresApiKey": false,
+    "mentionsPaidPlan": false,
+    "needsCoding": false
+  },
+  "ease": {
+    "level": "paste",
+    "ruleIds": [
+      "E3-2"
+    ],
+    "candidateReady": false
+  },
+  "prerequisites": [
+    "claude-paid",
+    "claude-code",
+    "terminal"
+  ],
+  "checks": [
+    {
+      "id": "executables",
+      "text": "이 스킬에는 스크립트(실행되는 파일) 3개가 들어 있어, 쓰는 동안 Claude가 그 파일을 실행할 수 있습니다."
+    }
+  ],
+  "trending": {
+    "firstSeen": "2026-12-27",
+    "lastSeen": "2026-12-27",
+    "daysSeen": 1,
+    "streak": 1
+  },
+  "status": {
+    "exists": true,
+    "lastCheckedAt": "2026-12-27T11:13:06+09:00",
+    "installGuideHidden": false,
+    "hideReason": ""
+  },
+  "updatedAt": "2026-12-27T19:35:05+09:00"
+}

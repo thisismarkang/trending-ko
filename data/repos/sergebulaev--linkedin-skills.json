@@ -1,0 +1,113 @@
+{
+  "slug": "sergebulaev--linkedin-skills",
+  "fullName": "sergebulaev/linkedin-skills",
+  "url": "https://github.com/sergebulaev/linkedin-skills",
+  "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+  "homepage": "https://cccrafts.ai",
+  "topics": [
+    "agent-skill",
+    "agent-skills",
+    "ai-agents",
+    "ai-content",
+    "ai-marketing",
+    "anthropic",
+    "awesome-claude",
+    "claude-code",
+    "claude-skills",
+    "content-creation",
+    "content-engineering",
+    "linkedin",
+    "linkedin-automation",
+    "linkedin-engineering",
+    "llm-tools",
+    "openclaw-skill",
+    "personal-branding",
+    "prompt-engineering",
+    "skill-md",
+    "social-media-automation"
+  ],
+  "language": "Python",
+  "license": {
+    "spdx": "MIT",
+    "name": "MIT License",
+    "translateAllowed": true,
+    "reason": "",
+    "plain": "누구나 자유롭게 쓰고 고치고 나눌 수 있습니다. 나눌 때는 저작권 표시와 이용 조건 글을 함께 넣어야 합니다."
+  },
+  "createdAt": "2026-04-14T16:35:45Z",
+  "pushedAt": "2026-12-23T18:12:59Z",
+  "ageDays": 256,
+  "isFork": false,
+  "parentFullName": null,
+  "ownerType": "User",
+  "ownerLogin": "sergebulaev",
+  "repoId": 1210670063,
+  "archived": false,
+  "defaultBranch": "main",
+  "starsTotal": 7322,
+  "forks": 1121,
+  "readme": {
+    "found": true,
+    "path": "README.md",
+    "bytes": 33155,
+    "sha256": "2a87b70f744affe20fdb2dbf064a6e53cad55dc0821360aecdffd71170787d52",
+    "fetchedAt": "2026-12-27T19:35:05+09:00"
+  },
+  "signals": {
+    "kind": "claude-skill",
+    "hasSkillMd": true,
+    "hasPluginManifest": true,
+    "webDemoUrl": "",
+    "installers": [],
+    "executableFiles": [
+      "skills/linkedin-humanizer/scripts/test_detectors.py",
+      ".codex-marketplace/linkedin-skills/scripts/check_actor_inputs.py",
+      ".codex-marketplace/linkedin-skills/scripts/check_config.py",
+      ".codex-marketplace/linkedin-skills/scripts/check_frontmatter.py",
+      ".codex-marketplace/linkedin-skills/scripts/check_no_secrets.py",
+      ".codex-marketplace/linkedin-skills/scripts/judge.py",
+      ".codex-marketplace/linkedin-skills/scripts/memory.py",
+      ".codex-marketplace/linkedin-skills/scripts/post_comment.py",
+      ".codex-marketplace/linkedin-skills/scripts/schedule_post.py",
+      ".codex-marketplace/linkedin-skills/scripts/selftest.py",
+      ".codex-marketplace/linkedin-skills/scripts/voice_stats.py",
+      ".codex-marketplace/linkedin-skills/skills/linkedin-humanizer/scripts/test_detectors.py"
+    ],
+    "commandBlocks": 22,
+    "pipeToShell": false,
+    "requiresApiKey": false,
+    "mentionsPaidPlan": true,
+    "needsCoding": false
+  },
+  "ease": {
+    "level": "prep",
+    "ruleIds": [
+      "E2-1"
+    ],
+    "candidateReady": false
+  },
+  "prerequisites": [
+    "claude-paid",
+    "api-key-optional",
+    "other-account-optional"
+  ],
+  "checks": [
+    {
+      "id": "executables",
+      "text": "이 스킬에는 스크립트(실행되는 파일) 12개가 들어 있어, 쓰는 동안 Claude가 그 파일을 실행할 수 있습니다."
+    }
+  ],
+  "trending": {
+    "firstSeen": "2026-12-27",
+    "lastSeen": "2026-12-27",
+    "daysSeen": 1,
+    "streak": 1
+  },
+  "status": {
+    "exists": true,
+    "lastCheckedAt": "2026-12-27T11:13:08+09:00",
+    "installGuideHidden": false,
+    "hideReason": ""
+  },
+  "updatedAt": "2026-12-27T19:35:05+09:00"
+}

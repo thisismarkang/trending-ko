@@ -1,0 +1,82 @@
+{
+  "slug": "acme--post-writer",
+  "fullName": "Acme/post-writer",
+  "url": "https://github.com/Acme/post-writer",
+  "description": "Write posts <script>alert(\"xss-repo\")</script> & more",
+  "homepage": "",
+  "topics": [],
+  "language": "TypeScript",
+  "license": {
+    "spdx": "MIT",
+    "name": "MIT License",
+    "translateAllowed": true,
+    "reason": "",
+    "plain": "누구나 자유롭게 쓰고 고치고 나눌 수 있습니다. 만든 사람 표시만 남기면 됩니다."
+  },
+  "createdAt": "2026-04-14T16:35:45Z",
+  "pushedAt": "2026-12-23T18:12:59Z",
+  "ageDays": 257,
+  "isFork": false,
+  "parentFullName": null,
+  "ownerType": "User",
+  "ownerLogin": "Acme",
+  "repoId": 1,
+  "archived": false,
+  "defaultBranch": "main",
+  "starsTotal": 3200,
+  "forks": 10,
+  "readme": {
+    "found": true,
+    "path": "README.md",
+    "bytes": 1000,
+    "sha256": "x",
+    "fetchedAt": "2026-12-27T05:42:10+09:00"
+  },
+  "signals": {
+    "kind": "claude-skill",
+    "hasSkillMd": false,
+    "hasPluginManifest": false,
+    "webDemoUrl": "",
+    "installers": [],
+    "executableFiles": [],
+    "commandBlocks": 0,
+    "pipeToShell": false,
+    "requiresApiKey": false,
+    "mentionsPaidPlan": false,
+    "needsCoding": false
+  },
+  "ease": {
+    "level": "prep",
+    "ruleIds": [
+      "E2-2"
+    ],
+    "candidateReady": true
+  },
+  "prerequisites": [
+    "paid-plan",
+    "not-a-real-prereq"
+  ],
+  "checks": [
+    {
+      "id": "fork",
+      "text": "다른 저장소의 복사본입니다."
+    },
+    {
+      "id": "executables",
+      "text": "실행 파일이 들어 있습니다."
+    }
+  ],
+  "trending": {
+    "firstSeen": "2026-12-27",
+    "lastSeen": "2026-12-27",
+    "daysSeen": 1,
+    "streak": 1
+  },
+  "status": {
+    "exists": true,
+    "lastCheckedAt": "2026-12-27T05:42:10+09:00",
+    "installGuideHidden": false,
+    "hideReason": ""
+  },
+  "updatedAt": "2026-12-27T05:42:10+09:00"
+}

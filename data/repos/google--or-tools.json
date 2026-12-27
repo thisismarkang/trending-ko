@@ -1,0 +1,78 @@
+{
+  "slug": "google--or-tools",
+  "fullName": "google/or-tools",
+  "url": "https://github.com/google/or-tools",
+  "description": "Google's Operations Research tools:",
+  "homepage": "https://developers.google.com/optimization/",
+  "topics": [
+    "combinatorial-optimization",
+    "linear-programming",
+    "operations-research",
+    "optimization",
+    "or-tools"
+  ],
+  "language": "C++",
+  "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache License 2.0",
+    "translateAllowed": true,
+    "reason": "",
+    "plain": "누구나 자유롭게 쓰고 고치고 나눌 수 있습니다. 나눌 때는 이용 조건 글과 저작권 표시, 알림 글(NOTICE 파일이 있을 때)을 함께 넣고, 고쳤으면 고쳤다고 밝혀야 합니다."
+  },
+  "createdAt": "2015-02-21T01:25:35Z",
+  "pushedAt": "2026-12-24T13:55:36Z",
+  "ageDays": 4327,
+  "isFork": false,
+  "parentFullName": null,
+  "ownerType": "Organization",
+  "ownerLogin": "google",
+  "repoId": 31102092,
+  "archived": false,
+  "defaultBranch": "main",
+  "starsTotal": 15357,
+  "forks": 2683,
+  "readme": {
+    "found": true,
+    "path": "README.md",
+    "bytes": 5902,
+    "sha256": "6bafeb347989b71c5f6e7ede39579ed5cce6828337bfb348e89cbcb342d6b664",
+    "fetchedAt": "2026-12-27T19:35:05+09:00"
+  },
+  "signals": {
+    "kind": "library",
+    "hasSkillMd": false,
+    "hasPluginManifest": false,
+    "webDemoUrl": "",
+    "installers": [],
+    "executableFiles": [],
+    "commandBlocks": 0,
+    "pipeToShell": false,
+    "requiresApiKey": false,
+    "mentionsPaidPlan": false,
+    "needsCoding": false
+  },
+  "ease": {
+    "level": "dev",
+    "ruleIds": [
+      "E4-1"
+    ],
+    "candidateReady": false
+  },
+  "prerequisites": [
+    "coding"
+  ],
+  "checks": [],
+  "trending": {
+    "firstSeen": "2026-12-27",
+    "lastSeen": "2026-12-27",
+    "daysSeen": 1,
+    "streak": 1
+  },
+  "status": {
+    "exists": true,
+    "lastCheckedAt": "2026-12-27T11:12:59+09:00",
+    "installGuideHidden": false,
+    "hideReason": ""
+  },
+  "updatedAt": "2026-12-27T19:35:05+09:00"
+}

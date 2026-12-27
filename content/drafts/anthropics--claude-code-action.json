@@ -1,0 +1,43 @@
+{
+  "slug": "anthropics--claude-code-action",
+  "fullName": "anthropics/claude-code-action",
+  "koName": "GitHub 코드 작업용 Claude 도우미",
+  "what": "개발자가 GitHub(코드를 모아 두는 곳)에서 Claude를 부르면 질문에 답하고 코드를 고쳐 주는 도구입니다.",
+  "example": {
+    "taskId": "",
+    "before": "",
+    "after": "",
+    "hurdle": ""
+  },
+  "tasks": [],
+  "overview": {
+    "what": "GitHub의 변경 제안과 문제 게시글에서 Claude가 코드를 검토하고, 질문에 답하고, 간단한 수정을 합니다.",
+    "who": "GitHub에서 코드를 관리하는 개발자와 개발팀이 작업 자동화를 만들 때 쓰는 도구입니다.",
+    "prep": "GitHub 저장소와 열쇠(API 키) 같은 인증 수단이 필요합니다. 코드와 설정을 직접 다뤄야 합니다."
+  },
+  "useCases": [],
+  "cautions": [
+    "설명서의 빠른 설치 방법은 저장소 관리자 권한이 있어야 합니다.",
+    "AI(인공지능) 모델을 호출하므로 인증 수단을 미리 준비해야 합니다."
+  ],
+  "howto": null,
+  "translation": null,
+  "operatorNote": "",
+  "ai": {
+    "model": "manual",
+    "generatedAt": "2026-12-27T12:29:26+09:00",
+    "provider": "file"
+  },
+  "review": {
+    "status": "draft",
+    "approvedAt": null,
+    "checked": {
+      "what": false,
+      "who": false,
+      "caution": false
+    },
+    "easeConfirmed": false,
+    "copyButtonAllowed": false,
+    "videoUrl": ""
+  }
+}

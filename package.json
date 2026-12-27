@@ -1,0 +1,26 @@
+{
+  "name": "trending-ko",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "GitHub Trending을 비개발자 눈높이의 한국어로 풀어 주는 정적 사이트와 매일 수집 프로그램",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "daily": "node pipeline/daily.mjs",
+    "collect": "node pipeline/collect/run.mjs",
+    "rank": "node pipeline/rank/run.mjs",
+    "draft": "node pipeline/draft/run.mjs",
+    "validate": "node pipeline/draft/validate-run.mjs",
+    "build": "node build/build.mjs",
+    "build:preview": "node build/build.mjs --drafts",
+    "preview": "node tools/preview.mjs",
+    "review": "node tools/review/server.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "marked": "18.4.4",
+    "node-html-parser": "9.0.23",
+    "sanitize-html": "2.19.0"
+  }
+}

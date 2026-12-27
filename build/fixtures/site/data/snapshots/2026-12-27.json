@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-27",
+  "collectedAt": "2026-12-27T05:41:12+09:00",
+  "source": "https://github.com/trending",
+  "items": [
+    {
+      "rank": 1,
+      "slug": "acme--sheet-helper",
+      "fullName": "Acme/sheet-helper",
+      "description": "Spreadsheet cleanup skills.",
+      "language": "Python",
+      "starsTotal": 9400,
+      "forks": 430,
+      "starsToday": 1280
+    },
+    {
+      "rank": 2,
+      "slug": "acme--post-writer",
+      "fullName": "Acme/post-writer",
+      "description": "Write posts <script>alert(\"xss-snapshot\")</script> & more",
+      "language": "TypeScript",
+      "starsTotal": 3200,
+      "forks": 90,
+      "starsToday": 640
+    },
+    {
+      "rank": 3,
+      "slug": "devcorp--core-lib",
+      "fullName": "DevCorp/core-lib",
+      "description": "A low-level parsing library. <script>alert(\"xss-core\")</script>",
+      "language": "Rust",
+      "starsTotal": 51000,
+      "forks": 2200,
+      "starsToday": 210
+    },
+    {
+      "rank": 4,
+      "slug": "newbie--draft-tool",
+      "fullName": "newbie/draft-tool",
+      "description": "Summarize long documents from your terminal.",
+      "language": "Python",
+      "starsTotal": 900,
+      "forks": 12,
+      "starsToday": 400
+    },
+    {
+      "rank": 5,
+      "slug": "ghost--no-facts",
+      "fullName": "ghost/no-facts",
+      "description": "\"><img src=x onerror=alert(\"xss-ghost\")>",
+      "language": "",
+      "starsTotal": null,
+      "forks": null,
+      "starsToday": null
+    },
+    {
+      "rank": 6,
+      "slug": "Bad Slug!",
+      "fullName": "not a repo name",
+      "description": "must be skipped",
+      "language": "",
+      "starsTotal": 1,
+      "forks": 1,
+      "starsToday": 1
+    }
+  ]
+}

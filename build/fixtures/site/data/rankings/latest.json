@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T05:50:00+09:00",
+  "trackedCount": 6,
+  "periods": {
+    "today": {
+      "label": "오늘",
+      "from": "2026-12-27",
+      "to": "2026-12-27",
+      "basis": "trending",
+      "coverage": "full",
+      "note": "",
+      "items": [
+        {
+          "rank": 1,
+          "slug": "acme--sheet-helper",
+          "gain": 1280,
+          "prevRank": 2,
+          "move": "up",
+          "moveBy": 1,
+          "streakDays": 3
+        },
+        {
+          "rank": 2,
+          "slug": "acme--post-writer",
+          "gain": 640,
+          "prevRank": null,
+          "move": "new",
+          "moveBy": 0,
+          "streakDays": 1
+        }
+      ]
+    },
+    "week": {
+      "label": "이번 주",
+      "from": "2026-12-21",
+      "to": "2026-12-27",
+      "basis": "star-gain",
+      "coverage": "partial",
+      "note": "12월 26일부터의 기록으로 계산했습니다",
+      "items": [
+        {
+          "rank": 1,
+          "slug": "acme--sheet-helper",
+          "gain": 1800,
+          "prevRank": 2,
+          "move": "up",
+          "moveBy": 1,
+          "streakDays": 3
+        },
+        {
+          "rank": 2,
+          "slug": "acme--post-writer",
+          "gain": 640,
+          "prevRank": null,
+          "move": "new",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 3,
+          "slug": "devcorp--core-lib",
+          "gain": 210,
+          "prevRank": 2,
+          "move": "down",
+          "moveBy": 1,
+          "streakDays": 1
+        },
+        {
+          "rank": 4,
+          "slug": "nobody--nothing",
+          "gain": 5,
+          "prevRank": null,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 1
+        }
+      ]
+    },
+    "month": {
+      "label": "이번 달",
+      "from": "2026-12-27",
+      "to": "2026-12-27",
+      "basis": "star-gain",
+      "coverage": "none",
+      "note": "",
+      "items": []
+    },
+    "quarter": {
+      "label": "분기",
+      "from": "2026-12-27",
+      "to": "2026-12-27",
+      "basis": "star-gain",
+      "coverage": "none",
+      "note": "",
+      "items": []
+    },
+    "half": {
+      "label": "반기",
+      "from": "2026-12-27",
+      "to": "2026-12-27",
+      "basis": "star-gain",
+      "coverage": "none",
+      "note": "",
+      "items": []
+    },
+    "year": {
+      "label": "올해",
+      "from": "2026-12-27",
+      "to": "2026-12-27",
+      "basis": "star-gain",
+      "coverage": "none",
+      "note": "",
+      "items": []
+    }
+  }
+}

@@ -1,0 +1,54 @@
+# 의견 저장소 준비: 의견을 담을 표를 Cloudflare 의 저장소(D1)에 만듭니다. 손으로 누를 때만 돕니다.
+#   저장소가 설정에 적혀 있는지 보기 → 비밀값이 있는지 보기 → migrations/ 의 파일을 이름 순서로 적용하기
+#
+# 언제 누르나: 의견 기능을 처음 켤 때 한 번(docs/처음설정.md 의 "나중에: 의견 기능 켜기"), 그리고 migrations/ 에 새 파일이 생겼을 때.
+# 이미 적용한 파일은 건너뛰므로 여러 번 눌러도 됩니다. 남아 있는 의견을 지우지 않습니다.
+# 매일 배포에 붙이지 않은 까닭: 이 일에는 저장소 쓰기 권한이 하나 더 필요합니다. 권한에 문제가 생겨도 매일 배포는 멈추지 않게 따로 둡니다.
+name: 의견 저장소 준비
+
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: voices-db
+
+jobs:
+  migrate:
+    name: 표 만들기
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '26'
+      - name: 저장소가 설정에 적혀 있는지 보기
+        run: |
+          if ! grep -q '"database_name": "trending-ko-voices"' wrangler.jsonc; then
+            echo "::error::wrangler.jsonc 에 의견 저장소가 아직 없습니다. docs/처음설정.md 의 '나중에: 의견 기능 켜기'를 먼저 해 주세요."
+            exit 1
+          fi
+      - name: Cloudflare 비밀값이 있는지 보기
+        env:
+          READY: ${{ secrets.CLOUDFLARE_API_TOKEN != '' && secrets.CLOUDFLARE_ACCOUNT_ID != '' }}
+        run: |
+          if [ "$READY" != "true" ]; then
+            echo "::error::Cloudflare 비밀값이 없습니다. 넣는 법은 docs/처음설정.md 에 있습니다."
+            exit 1
+          fi
+      - name: 표 만들기
+        # Cloudflare 열쇠를 넘기는 바깥 동작이라, 옮겨질 수 있는 꼬리표(v4) 대신 커밋 번호로 고정합니다(publish.yml 과 같은 판).
+        # 953926a… 는 wrangler-action v4.1.3 입니다(2026-12-27 공식 배포 목록에서 확인). 판을 올릴 때는 커밋 번호와 이 줄을 함께 고칩니다.
+        uses: cloudflare/wrangler-action@953926a2e2182532811c01a25e53647d93bf07c0
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          wranglerVersion: '4.177.0'
+          command: d1 migrations apply trending-ko-voices --remote

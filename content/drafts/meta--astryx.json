@@ -1,0 +1,43 @@
+{
+  "slug": "meta--astryx",
+  "fullName": "meta/astryx",
+  "koName": "웹 화면 디자인 부품 모음",
+  "what": "개발자가 웹 화면을 만들 때 쓰는 버튼 같은 화면 부품과 디자인 테마 모음입니다.",
+  "example": {
+    "taskId": "",
+    "before": "",
+    "after": "",
+    "hurdle": ""
+  },
+  "tasks": [],
+  "overview": {
+    "what": "150개가 넘는 화면 부품, 색과 모양을 바꾸는 테마, 어두운 화면 모드, 바로 쓰는 틀이 들어 있습니다.",
+    "who": "React라는 개발 도구로 웹 화면을 만드는 개발자에게 맞습니다. AI(인공지능) 도우미와 함께 만드는 경우도 고려했습니다.",
+    "prep": "React 19 이상이 필요합니다. 검은 창에 명령을 넣어 설치하고 코드를 직접 써야 합니다."
+  },
+  "useCases": [],
+  "cautions": [
+    "설명서에 현재 베타(시험판) 단계라고 적혀 있습니다.",
+    "설명서는 영어로 되어 있습니다."
+  ],
+  "howto": null,
+  "translation": null,
+  "operatorNote": "",
+  "ai": {
+    "model": "manual",
+    "generatedAt": "2026-12-27T12:21:58+09:00",
+    "provider": "file"
+  },
+  "review": {
+    "status": "draft",
+    "approvedAt": null,
+    "checked": {
+      "what": false,
+      "who": false,
+      "caution": false
+    },
+    "easeConfirmed": false,
+    "copyButtonAllowed": false,
+    "videoUrl": ""
+  }
+}

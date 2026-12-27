@@ -1,0 +1,17 @@
+{
+  "updatedAt": "2026-12-27T08:00:00+09:00",
+  "items": [
+    {
+      "slug": "acme--sheet-helper",
+      "reason": "표를 올리기만 하면 되어 처음 써 보기에 쉽습니다."
+    },
+    {
+      "slug": "nobody--nothing",
+      "reason": "없는 저장소는 건너뜁니다."
+    },
+    {
+      "slug": "devcorp--core-lib",
+      "reason": "<i>이유</i>에 태그가 있어도 글자로만 나옵니다."
+    }
+  ]
+}

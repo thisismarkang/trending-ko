@@ -1,0 +1,73 @@
+/* 안내·정책·판정 규칙 화면의 꾸밈(base.css 다음에 읽습니다).
+   - 색은 base.css 의 색 변수만 씁니다. 새 색을 더하지 않습니다.
+   - 긴 글은 base.css 의 .prose 를 그대로 쓰고, 여기서는 이 화면들에만 있는 상자를 꾸밉니다. */
+
+/* ---------- 글 화면 ---------- */
+
+.doc { padding-bottom: 28px; }
+
+/* 제목 아래 한 줄: "운영자 확인 전 초안 · 마지막으로 고친 날" */
+.doc-meta { display: flex; flex-wrap: wrap; align-items: center; column-gap: 10px; row-gap: 4px; }
+
+.doc-body > :first-child { margin-top: 0; }
+.doc-body h2 { scroll-margin-top: 12px; }
+.doc-body li > p { margin: 0; }
+.doc-body .kv, .doc-body .ease-explain, .doc-body .empty { margin-top: 12px; }
+.doc-body .kv a { overflow-wrap: anywhere; }
+
+/* 판정 규칙 화면의 머리 글 */
+.doc-intro { padding-bottom: 28px; }
+
+/* 화면 아래 "함께 보기", "이어서 읽기" 목록 */
+.doc-links__label { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; font-size: 16px; font-weight: 500; line-height: 1.4; }
+.doc-links__label small { font-size: 13px; font-weight: 400; color: var(--ink-soft); }
+.doc-links .chev { color: var(--ink-soft); }
+
+/* ---------- 처음이세요? 묶음 화면: 누르면 펼쳐지는 글 ---------- */
+
+.guide-list { display: flex; flex-direction: column; gap: 8px; }
+.guide-item { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); scroll-margin-top: 12px; }
+.guide-item > summary {
+  list-style: none; cursor: pointer; min-height: 56px; padding: 12px 14px;
+  display: grid; grid-template-columns: 24px minmax(0, 1fr) 18px; column-gap: 12px; row-gap: 2px; align-items: center;
+  border-radius: var(--radius);
+}
+.guide-item > summary::-webkit-details-marker { display: none; }
+.guide-item > summary:hover { background: var(--bg); }
+.guide-item__num { grid-column: 1; grid-row: 1 / span 2; align-self: start; font-size: 17px; font-weight: 700; line-height: 1.4; text-align: center; color: var(--accent); }
+.guide-item__title { grid-column: 2; font-size: 16px; line-height: 1.4; font-weight: 700; }
+.guide-item__desc { grid-column: 2; font-size: 14px; line-height: 1.5; color: var(--ink-soft); }
+.guide-item > summary .chev { grid-column: 3; grid-row: 1 / span 2; transform: rotate(90deg); color: var(--ink-soft); }
+.guide-item[open] > summary .chev { transform: rotate(-90deg); }
+.guide-item[open] > summary { border-bottom: 1px solid var(--line-soft); border-bottom-left-radius: 0; border-bottom-right-radius: 0; }
+.guide-item__body { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 12px; }
+.guide-item__body .prose { font-size: 15px; line-height: 1.7; }
+.guide-item__body .prose h3 { font-size: 16px; }
+.guide-item__body .kv, .guide-item__body .ease-explain { background: var(--bg); border-color: var(--line-soft); }
+
+/* ---------- 쉬운 정도 다섯 단계 풀이 ---------- */
+
+.ease-explain { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 4px 16px; }
+.ease-explain__row {
+  padding: 12px 0; border-bottom: 1px solid var(--line-soft);
+  display: flex; flex-direction: column; align-items: flex-start; gap: 6px; font-size: 15px; line-height: 1.6;
+}
+.ease-explain__row:last-child { border-bottom: 0; }
+.prose .ease-explain__row > * + * { margin-top: 0; }
+
+/* ---------- 판정 규칙 목록 ---------- */
+
+.rule-group { display: flex; flex-direction: column; gap: 8px; }
+.rule-group + .rule-group { margin-top: 8px; }
+.rule-group__title { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 16px; font-weight: 700; line-height: 1.4; }
+.rule-group__count { font-size: 13px; font-weight: 500; color: var(--ink-soft); }
+.rule-list > .rule { padding: 12px 14px; display: flex; align-items: flex-start; gap: 12px; font-size: 15px; line-height: 1.65; scroll-margin-top: 12px; }
+.rule__id { flex: none; min-width: 42px; padding-top: 1px; font-family: var(--mono); font-size: 14px; font-weight: 700; color: var(--accent-deep); }
+.rule__text { flex: 1; min-width: 0; }
+.rule:target { background: var(--accent-soft); }
+
+/* 준비물 딱지 풀이 표 */
+.kv dt .tag { font-size: 13px; font-weight: 700; color: var(--ink); }
+.kv dt + dd { margin-top: 4px; }
+
+/* 움직임 줄이기 설정을 따릅니다(base.css 가 transition 을 끕니다). 여기서는 움직임을 쓰지 않습니다. */

@@ -1,0 +1,54 @@
+{
+  "slug": "opendatalab--mineru",
+  "fullName": "opendatalab/MinerU",
+  "koName": "PDF·스캔 문서 글 변환기",
+  "what": "PDF, 스캔 이미지, Word 같은 오피스 문서를 AI가 읽기 좋은 글과 정리된 자료로 바꿔 줍니다.",
+  "example": {
+    "taskId": "pdf-convert",
+    "before": "지금은 PDF나 스캔 문서의 글과 표를 보면서 손으로 옮겨 적습니다",
+    "after": "문서에서 글, 표, 수식, 그림을 뽑아 편집할 수 있는 글 형태로 받습니다",
+    "hurdle": "설치 없이 웹에서 써 볼 수 있지만, 문서가 바깥 서비스로 올라갑니다. 회사 문서는 사내 규정을 먼저 확인해야 합니다"
+  },
+  "tasks": [
+    {
+      "id": "pdf-convert",
+      "quote": "Turn complex PDFs, images, and office documents into **AI-ready Markdown and structured data**."
+    }
+  ],
+  "overview": {
+    "what": "PDF와 스캔 문서, 오피스 문서를 읽어 마크다운이라는 글 형식이나 정리된 자료로 바꾸는 도구입니다.",
+    "who": "스캔 문서나 PDF 내용을 옮겨 써야 하는 분, AI 도우미에게 긴 문서를 읽히려는 분에게 맞습니다.",
+    "prep": "설치 없이 인터넷 브라우저에서 써 보는 웹 화면이 있습니다. 내 컴퓨터에 설치하려면 Python과 검은 창 사용이 필요합니다."
+  },
+  "useCases": [
+    {
+      "taskId": "pdf-convert",
+      "text": "스캔한 보고서를 올려 표와 수식까지 글로 뽑은 뒤, 원본과 견주어 확인하고 다시 씁니다."
+    }
+  ],
+  "cautions": [
+    "이용 조건은 Apache 2.0에 조건을 더한 자체 라이선스이므로, 업무에 쓰기 전에 조건을 직접 읽어 보아야 합니다.",
+    "웹 화면에 올린 문서는 내 컴퓨터 밖의 서비스로 전달되므로, 올려도 되는 문서인지 먼저 확인해야 합니다.",
+    "내 컴퓨터에서 처음 쓸 때는 필요한 모델 파일을 내려받습니다."
+  ],
+  "howto": null,
+  "translation": null,
+  "operatorNote": "",
+  "ai": {
+    "model": "manual",
+    "generatedAt": "2026-12-27T12:29:26+09:00",
+    "provider": "file"
+  },
+  "review": {
+    "status": "draft",
+    "approvedAt": null,
+    "checked": {
+      "what": false,
+      "who": false,
+      "caution": false
+    },
+    "easeConfirmed": false,
+    "copyButtonAllowed": false,
+    "videoUrl": ""
+  }
+}

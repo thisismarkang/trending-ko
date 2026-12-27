@@ -1,0 +1,73 @@
+{
+  "slug": "meta--astryx",
+  "fullName": "meta/astryx",
+  "url": "https://github.com/meta/astryx",
+  "description": "An open source design system that's fully customizable and agent ready",
+  "homepage": "http://astryx.atmeta.com",
+  "topics": [],
+  "language": "TypeScript",
+  "license": {
+    "spdx": "MIT",
+    "name": "MIT License",
+    "translateAllowed": true,
+    "reason": "",
+    "plain": "누구나 자유롭게 쓰고 고치고 나눌 수 있습니다. 나눌 때는 저작권 표시와 이용 조건 글을 함께 넣어야 합니다."
+  },
+  "createdAt": "2026-01-09T16:20:32Z",
+  "pushedAt": "2026-12-27T01:34:20Z",
+  "ageDays": 351,
+  "isFork": false,
+  "parentFullName": null,
+  "ownerType": "Organization",
+  "ownerLogin": "meta",
+  "repoId": 1131202426,
+  "archived": false,
+  "defaultBranch": "main",
+  "starsTotal": 37856,
+  "forks": 2871,
+  "readme": {
+    "found": true,
+    "path": "README.md",
+    "bytes": 9690,
+    "sha256": "59a069b902b7462aeb260c3b81c042a3eddad7bb38b79e6969a782e356d3ad9f",
+    "fetchedAt": "2026-12-27T19:35:05+09:00"
+  },
+  "signals": {
+    "kind": "library",
+    "hasSkillMd": true,
+    "hasPluginManifest": true,
+    "webDemoUrl": "http://astryx.atmeta.com",
+    "installers": [],
+    "executableFiles": [],
+    "commandBlocks": 7,
+    "pipeToShell": false,
+    "requiresApiKey": false,
+    "mentionsPaidPlan": false,
+    "needsCoding": false
+  },
+  "ease": {
+    "level": "dev",
+    "ruleIds": [
+      "E4-1"
+    ],
+    "candidateReady": false
+  },
+  "prerequisites": [
+    "terminal",
+    "coding"
+  ],
+  "checks": [],
+  "trending": {
+    "firstSeen": "2026-12-27",
+    "lastSeen": "2026-12-27",
+    "daysSeen": 1,
+    "streak": 1
+  },
+  "status": {
+    "exists": true,
+    "lastCheckedAt": "2026-12-27T11:13:10+09:00",
+    "installGuideHidden": false,
+    "hideReason": ""
+  },
+  "updatedAt": "2026-12-27T19:35:05+09:00"
+}

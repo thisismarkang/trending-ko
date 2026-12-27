@@ -1,0 +1,78 @@
+/* 도구 화면의 "써 보신 분들의 이야기" 구역. 색은 base.css 의 변수만 씁니다.
+   누를 수 있는 것은 높이 44px 이상이고, 좁은 휴대폰(360px)에서도 옆으로 넘치지 않게 합니다. */
+
+.voices { min-width: 0; }
+.voices .btn { max-width: 100%; }
+.voices__ask { font-size: 16px; font-weight: 700; }
+
+/* 누르기 세 개. 누른 것은 진한 색과 "눌렀음" 글자로 알립니다. */
+.voices-react { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.voices-react__btn {
+  min-height: 64px; min-width: 0; padding: 8px 6px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
+  background: var(--card); color: var(--ink); border: 1.5px solid var(--line-strong); border-radius: var(--radius-s);
+  font-size: 14px; line-height: 1.35; text-align: center; cursor: pointer;
+}
+.voices-react__btn:hover { border-color: var(--ink); }
+.voices-react__btn[aria-pressed='true'] { background: var(--accent); color: #FFFFFF; border-color: var(--accent); font-weight: 700; }
+.voices-react__btn[disabled] { cursor: default; color: var(--ink-soft); }
+.voices-react__btn b { font-size: 15px; }
+.voices-react__on { font-size: 12px; }
+
+/* 올린 글 */
+.voices-list { background: var(--card); border-top: 2px solid var(--ink); border-bottom: 1px solid var(--line); }
+.voice { padding: 12px 14px; border-bottom: 1px solid var(--line-soft); display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.voice:last-child { border-bottom: 0; }
+.voice__head { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; font-size: 14px; color: var(--ink-soft); }
+.voice__kind { padding: 0 6px; border-radius: 3px; background: var(--accent-soft); color: var(--accent-deep); font-size: 13px; line-height: 20px; font-weight: 700; }
+.voice__nick { color: var(--ink); font-weight: 700; }
+.voice__date { font-size: 13px; }
+.voice__body { font-size: 15px; line-height: 1.65; white-space: pre-line; overflow-wrap: anywhere; }
+.voice__warn { font-size: 13px; font-weight: 700; color: var(--ink-soft); }
+.voice__reply { padding: 8px 12px; background: var(--bg); border-left: 3px solid var(--accent); font-size: 14px; line-height: 1.6; white-space: pre-line; overflow-wrap: anywhere; }
+.voice__reply b { display: block; font-size: 13px; color: var(--accent-deep); }
+.voice__foot { display: flex; flex-wrap: wrap; gap: 0 4px; margin: -4px 0 -6px -8px; }
+.voice__act { min-height: var(--tap); min-width: var(--tap); padding: 0 8px; border: 0; background: transparent; font-size: 14px; color: var(--ink-soft); text-decoration: underline; text-underline-offset: 3px; }
+.voice__act:hover { color: var(--accent); }
+.voice__panel { padding: 10px 12px; background: var(--bg); border-radius: var(--radius-s); display: flex; flex-direction: column; gap: 8px; font-size: 14px; }
+.voice__whys { display: flex; flex-wrap: wrap; gap: 8px; }
+.voice__whys .btn { padding: 0 12px; font-size: 14px; }
+.voice__erase { display: flex; flex-wrap: wrap; gap: 8px; }
+.voice__erase input { flex: 1 1 180px; width: auto; }
+.voice--held { color: var(--ink-soft); font-size: 14px; }
+
+/* 이 기기에서 쓴 글 */
+.voices-mine { display: flex; flex-direction: column; gap: 8px; }
+.voices-mine h3 { font-size: 16px; }
+.voices-mine .voices-list { border-top: 1px dashed var(--line-strong); border-bottom: 1px dashed var(--line-strong); }
+
+/* 글 쓰는 칸 */
+.voices-form { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+.voices-form fieldset { margin: 0; padding: 0; border: 0; min-width: 0; }
+.voices-form legend, .voices-form__label { display: block; padding: 0; margin-bottom: 6px; font-size: 14px; font-weight: 700; }
+.voices-form__label small { font-weight: 400; font-size: 13px; color: var(--ink-soft); }
+.voices-kinds { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.voices-kind { min-height: var(--tap); padding: 4px 10px; display: flex; align-items: center; gap: 8px; border: 1px solid var(--line-strong); border-radius: var(--radius-s); font-size: 15px; cursor: pointer; }
+.voices-kind input { flex: none; width: 20px; height: 20px; margin: 0; accent-color: var(--accent); }
+.voices input[type='text'], .voices textarea {
+  display: block; width: 100%; min-width: 0; min-height: var(--tap); padding: 10px 12px;
+  background: var(--card); color: var(--ink); border: 1px solid var(--line-strong); border-radius: var(--radius-s); font-size: 16px; line-height: 1.5;
+}
+.voices textarea { min-height: 128px; resize: vertical; }
+.voices input::placeholder, .voices textarea::placeholder { color: var(--ink-soft); opacity: 1; }
+.voices-form__count { margin-top: 4px; font-size: 13px; color: var(--ink-soft); text-align: right; }
+.voices-form__agree { min-height: var(--tap); display: flex; align-items: center; gap: 10px; font-size: 15px; cursor: pointer; }
+.voices-form__agree input { flex: none; width: 22px; height: 22px; margin: 0; accent-color: var(--accent); }
+.voices-form__agree a { color: var(--accent-deep); text-decoration: underline; text-underline-offset: 3px; }
+.voices-form__human { max-width: 100%; overflow-x: auto; }
+.voices-form__human:empty { display: none; }
+.voices-form__error { font-size: 14px; font-weight: 700; }
+.voices-form__error::before { content: '확인해 주세요: '; color: var(--accent-deep); }
+/* 사람 눈에는 보이지 않는 칸. 프로그램이 채우면 그 글은 저장하지 않습니다. */
+.voices-form__extra { position: absolute; left: -9999px; top: auto; width: 1px; height: 1px; overflow: hidden; }
+
+.voices-done { display: flex; flex-direction: column; gap: 10px; }
+.voices-done__key { padding: 10px 12px; background: var(--bg); border: 1px dashed var(--line-strong); border-radius: var(--radius-s); font-family: var(--mono); font-size: 17px; font-weight: 700; text-align: center; letter-spacing: 1px; user-select: all; }
+
+@media (min-width: 600px) {
+  .voices-kinds { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}

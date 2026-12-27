@@ -1,0 +1,128 @@
+/* 상세 화면(/tool/<slug>/)만 쓰는 꾸밈.
+   - 색은 base.css 의 변수만 씁니다(새 색을 더하지 않습니다. 초록·빨강 없음).
+   - 누를 수 있는 것은 높이 44px 이상(.btn 을 그대로 씁니다). */
+
+/* ---------- 맨 위: 딱지, 이름, 원래 이름 ---------- */
+
+.tool-head { gap: 10px; }
+.tool-head__badges { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.tool-head__orig { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 14px; color: var(--ink-soft); }
+.tool-head__what { font-size: 16px; line-height: 1.6; }
+.tool-head__where { font-size: 15px; line-height: 1.6; font-weight: 700; }
+.tool-head__stats { font-size: 14px; line-height: 1.6; color: var(--ink-soft); }
+.tool-head__actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.tool-head__actions > .btn { flex: 1 1 140px; }
+.tool-head__actions > .btn-primary { flex-basis: 100%; }
+.tool-head__status { font-size: 13px; line-height: 1.6; color: var(--ink-soft); }
+
+/* 미리보기에서만 보이는 "검수 전 초안" 표시 */
+.draft-notice { margin-top: 16px; border-style: dashed; border-color: var(--ink); font-weight: 500; }
+.draft-notice .tag { margin-right: 4px; }
+
+.tool-gone { margin-bottom: 20px; border-color: var(--line-strong); }
+
+/* 개발자용 안내 */
+.tool-dev { display: flex; flex-direction: column; gap: 10px; font-size: 15px; line-height: 1.6; }
+.tool-dev__title { font-size: 17px; line-height: 1.4; font-weight: 700; }
+.tool-dev__actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.tool-dev__actions > .btn { flex: 1 1 200px; }
+.tool-dev .share__url { color: var(--accent-deep); }
+
+/* ---------- 한눈에 보기, 원문 설명 ---------- */
+
+.tool-prep__tags { margin-top: 6px; }
+
+.tool-orig { display: flex; flex-direction: column; gap: 6px; }
+.tool-orig__label { font-size: 13px; font-weight: 700; color: var(--ink-soft); }
+.tool-orig .orig-text { font-size: 15px; line-height: 1.6; }
+
+/* ---------- 이걸로 이런 일을 합니다 ---------- */
+
+.tool-uses { display: flex; flex-direction: column; gap: 12px; }
+.tool-uses h3 { font-size: 14px; font-weight: 700; margin-bottom: 4px; }
+.tool-cautions { font-size: 15px; line-height: 1.6; }
+.operator-note { background: var(--accent-soft); color: var(--accent-deep); border-radius: var(--radius-s); padding: 10px 12px; font-size: 15px; line-height: 1.6; }
+.operator-note p { white-space: pre-line; }
+
+.bullets { list-style: disc; padding-left: 20px; display: flex; flex-direction: column; gap: 4px; }
+
+/* ---------- 쓰기 전에 확인 ---------- */
+
+.tool-facts dt { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.tool-facts dt .tag-mini { font-weight: 700; color: var(--ink); border-color: var(--ink); }
+.tool-facts dd { margin-top: 2px; }
+
+/* ---------- 따라 하기 ---------- */
+
+.howto-box { display: flex; flex-direction: column; gap: 10px; }
+.howto-box__title { font-size: 16px; font-weight: 700; }
+.howto-box .share__url { color: var(--accent-deep); }
+.howto-box__link { min-height: var(--tap); display: inline-flex; align-items: center; }
+.howto-none { display: flex; flex-direction: column; gap: 10px; font-size: 15px; line-height: 1.6; }
+.howto-send > summary { border-color: var(--accent); color: var(--accent-deep); font-weight: 700; }
+
+.howto-nocopy, .howto-hidden { line-height: 1.6; }
+
+.howto-step { display: flex; flex-direction: column; gap: 8px; }
+.howto-step__text { font-size: 16px; line-height: 1.6; }
+.howto-step__find { font-size: 14px; color: var(--ink-soft); }
+.howto-step__find b {
+  display: inline-block; margin-left: 4px; padding: 1px 8px;
+  border: 1px solid var(--line-strong); border-radius: 6px; background: var(--bg); color: var(--ink);
+}
+.howto-step__copy { display: flex; }
+
+.howto-done {
+  background: var(--card); border: 1.5px solid var(--accent); border-radius: var(--radius);
+  padding: 12px 16px; font-size: 15px; line-height: 1.6;
+}
+
+.howto-help { display: flex; flex-direction: column; gap: 6px; font-size: 15px; line-height: 1.6; }
+.howto-help h3 { font-size: 15px; font-weight: 700; }
+.howto-help h3 + ul + h3, .howto-help ul + h3 { margin-top: 8px; }
+
+.howto-feedback { display: flex; flex-direction: column; gap: 8px; }
+
+/* ---------- 영상 ---------- */
+
+.video { display: flex; flex-direction: column; gap: 10px; }
+.video__frame { position: relative; width: 100%; aspect-ratio: 16 / 9; background: var(--ink); border-radius: var(--radius-s); overflow: hidden; }
+.video__frame iframe { position: absolute; left: 0; top: 0; width: 100%; height: 100%; border: 0; }
+
+/* ---------- 설명서 한국어로 읽기 ---------- */
+
+.readme-box { display: flex; flex-direction: column; gap: 10px; font-size: 15px; line-height: 1.6; }
+.readme-meta { font-size: 13px; }
+.readme-omitted { display: flex; flex-direction: column; gap: 6px; }
+
+/* 접는 상자: 원문의 저작권과 이용 조건 */
+.license-doc > summary { list-style: none; cursor: pointer; }
+.license-doc > summary::-webkit-details-marker { display: none; }
+.license-doc[open] > summary { border-color: var(--ink); }
+.license-doc__body { display: flex; flex-direction: column; gap: 10px; margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line-soft); }
+.license-doc__body h3 { font-size: 15px; font-weight: 700; }
+.license-doc__body a { color: var(--accent-deep); text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
+.license-doc__copyright { list-style: none; margin: 0; padding: 0; font-size: 14px; }
+.license-doc__text {
+  margin: 0; padding: 12px; background: var(--bg); border: 1px solid var(--line-soft); border-radius: var(--radius-s);
+  font-family: var(--mono); font-size: 12px; line-height: 1.6; white-space: pre-wrap; overflow-wrap: anywhere;
+}
+
+/* 한국어로 옮긴 설명서. 제목은 두 단계씩 내려서 넣습니다(h1 → h3). */
+.readme-text .prose h3 { font-size: 19px; line-height: 1.4; margin-top: 28px; }
+.readme-text .prose h4 { font-size: 17px; line-height: 1.4; margin-top: 22px; }
+.readme-text .prose h5, .readme-text .prose h6 { font-size: 16px; line-height: 1.4; margin-top: 18px; }
+.readme-text .prose > :first-child { margin-top: 0; }
+.readme-text .prose pre { background: var(--bg); }
+
+/* ---------- PC ---------- */
+
+@media (min-width: 600px) {
+  .tool-head__actions > .btn, .tool-head__actions > .btn-primary { flex: 0 1 auto; }
+  .tool-dev__actions > .btn { flex: 0 1 auto; }
+  .howto-step__copy .btn { min-width: 160px; }
+}
+
+/* 실행되는 파일 이름: 비개발자에게는 개수만, 궁금하면 펼쳐 봅니다. */
+.tool-files > summary { display: inline-flex; align-items: center; min-height: var(--tap); color: var(--accent); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.tool-files > .orig-text { display: block; font-size: 14px; overflow-wrap: anywhere; }

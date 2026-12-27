@@ -1,0 +1,74 @@
+{
+  "slug": "agegr--pi-web",
+  "fullName": "agegr/pi-web",
+  "url": "https://github.com/agegr/pi-web",
+  "description": "Web UI for the pi coding agent",
+  "homepage": "https://agegr.github.io/pi-web/",
+  "topics": [],
+  "language": "TypeScript",
+  "license": {
+    "spdx": "MIT",
+    "name": "MIT License",
+    "translateAllowed": true,
+    "reason": "",
+    "plain": "누구나 자유롭게 쓰고 고치고 나눌 수 있습니다. 나눌 때는 저작권 표시와 이용 조건 글을 함께 넣어야 합니다."
+  },
+  "createdAt": "2026-03-22T13:46:04Z",
+  "pushedAt": "2026-12-26T18:03:21Z",
+  "ageDays": 280,
+  "isFork": false,
+  "parentFullName": null,
+  "ownerType": "User",
+  "ownerLogin": "agegr",
+  "repoId": 1188718672,
+  "archived": false,
+  "defaultBranch": "main",
+  "starsTotal": 9327,
+  "forks": 1419,
+  "readme": {
+    "found": true,
+    "path": "README.md",
+    "bytes": 9000,
+    "sha256": "c8c651d0efcadf49d3c42fb7da127968f5770df8f2ad3d35f5569729a8b7060b",
+    "fetchedAt": "2026-12-27T19:35:05+09:00"
+  },
+  "signals": {
+    "kind": "library",
+    "hasSkillMd": false,
+    "hasPluginManifest": false,
+    "webDemoUrl": "",
+    "installers": [],
+    "executableFiles": [],
+    "commandBlocks": 13,
+    "pipeToShell": false,
+    "requiresApiKey": false,
+    "mentionsPaidPlan": false,
+    "needsCoding": false
+  },
+  "ease": {
+    "level": "dev",
+    "ruleIds": [
+      "E4-1"
+    ],
+    "candidateReady": false
+  },
+  "prerequisites": [
+    "ai-access",
+    "terminal",
+    "coding"
+  ],
+  "checks": [],
+  "trending": {
+    "firstSeen": "2026-12-27",
+    "lastSeen": "2026-12-27",
+    "daysSeen": 1,
+    "streak": 1
+  },
+  "status": {
+    "exists": true,
+    "lastCheckedAt": "2026-12-27T11:13:15+09:00",
+    "installGuideHidden": false,
+    "hideReason": ""
+  },
+  "updatedAt": "2026-12-27T19:35:05+09:00"
+}

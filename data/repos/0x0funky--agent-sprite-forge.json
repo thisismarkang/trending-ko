@@ -1,0 +1,111 @@
+{
+  "slug": "0x0funky--agent-sprite-forge",
+  "fullName": "0x0funky/agent-sprite-forge",
+  "url": "https://github.com/0x0funky/agent-sprite-forge",
+  "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+  "homepage": "",
+  "topics": [
+    "agent-skills",
+    "antigravity",
+    "claude-code",
+    "codex",
+    "gemini",
+    "grok",
+    "grok-build",
+    "pixel-art",
+    "sprite-generator"
+  ],
+  "language": "Python",
+  "license": {
+    "spdx": "MIT",
+    "name": "MIT License",
+    "translateAllowed": true,
+    "reason": "",
+    "plain": "누구나 자유롭게 쓰고 고치고 나눌 수 있습니다. 나눌 때는 저작권 표시와 이용 조건 글을 함께 넣어야 합니다."
+  },
+  "createdAt": "2026-04-23T20:52:52Z",
+  "pushedAt": "2026-12-26T01:12:57Z",
+  "ageDays": 247,
+  "isFork": false,
+  "parentFullName": null,
+  "ownerType": "User",
+  "ownerLogin": "0x0funky",
+  "repoId": 1219400421,
+  "archived": false,
+  "defaultBranch": "main",
+  "starsTotal": 8079,
+  "forks": 771,
+  "readme": {
+    "found": true,
+    "path": "README.md",
+    "bytes": 87458,
+    "sha256": "f2cc19bcf65af3573ff5e0c8c8aace8c8f50fa5d5554739a4b3e4ed8b8248f14",
+    "fetchedAt": "2026-12-27T19:35:05+09:00"
+  },
+  "signals": {
+    "kind": "claude-skill",
+    "hasSkillMd": true,
+    "hasPluginManifest": true,
+    "webDemoUrl": "",
+    "installers": [],
+    "executableFiles": [
+      "skills/codeart2d/scripts/ambient_bake.py",
+      "skills/codeart2d/scripts/autotile_build.py",
+      "skills/codeart2d/scripts/codeart_core.py",
+      "skills/codeart2d/scripts/forge_core.py",
+      "skills/codeart2d/scripts/forge_nav.py",
+      "skills/codeart2d/scripts/forge_schema.py",
+      "skills/codeart2d/scripts/fx_build.py",
+      "skills/codeart2d/scripts/fx_verify.mjs",
+      "skills/codeart2d/scripts/layout_build.py",
+      "skills/codeart2d/scripts/parallax_build.py",
+      "skills/codeart2d/scripts/pixel_qa.py",
+      "skills/codeart2d/scripts/render_pixelspec.py",
+      "skills/codeart2d/scripts/rig_animate.py",
+      "skills/codeart2d/scripts/svg_render.py",
+      "skills/generate2dmap/scripts/build_motion_mask.py",
+      "skills/generate2dmap/scripts/build_scene_preview.py",
+      "skills/generate2dmap/scripts/compose_layered_preview.py",
+      "skills/generate2dmap/scripts/conform_background.py",
+      "skills/generate2dmap/scripts/edit_locality_check.py",
+      "skills/generate2dmap/scripts/export_godot.py"
+    ],
+    "commandBlocks": 14,
+    "pipeToShell": false,
+    "requiresApiKey": false,
+    "mentionsPaidPlan": false,
+    "needsCoding": false
+  },
+  "ease": {
+    "level": "paste",
+    "ruleIds": [
+      "E3-2"
+    ],
+    "candidateReady": false
+  },
+  "prerequisites": [
+    "claude-paid",
+    "claude-code",
+    "ai-access",
+    "terminal"
+  ],
+  "checks": [
+    {
+      "id": "executables",
+      "text": "이 스킬에는 스크립트(실행되는 파일) 20개 이상이 들어 있어, 쓰는 동안 Claude가 그 파일을 실행할 수 있습니다."
+    }
+  ],
+  "trending": {
+    "firstSeen": "2026-12-27",
+    "lastSeen": "2026-12-27",
+    "daysSeen": 1,
+    "streak": 1
+  },
+  "status": {
+    "exists": true,
+    "lastCheckedAt": "2026-12-27T11:12:56+09:00",
+    "installGuideHidden": false,
+    "hideReason": ""
+  },
+  "updatedAt": "2026-12-27T19:35:05+09:00"
+}

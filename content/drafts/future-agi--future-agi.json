@@ -1,0 +1,44 @@
+{
+  "slug": "future-agi--future-agi",
+  "fullName": "future-agi/future-agi",
+  "koName": "AI 도우미 점검·개선 도구",
+  "what": "개발자가 만든 AI(인공지능) 도우미의 작동 과정을 기록하고 평가해 고칠 점을 찾는 도구입니다.",
+  "example": {
+    "taskId": "",
+    "before": "",
+    "after": "",
+    "hurdle": ""
+  },
+  "tasks": [],
+  "overview": {
+    "what": "AI 도우미의 실행 기록을 남기고, 결과를 채점하고, 가상의 사용자로 시험합니다. 온라인 서비스나 내 컴퓨터에서 씁니다.",
+    "who": "AI 도우미를 직접 만들어 운영하는 개발자와 개발팀에게 맞습니다.",
+    "prep": "무료 온라인 계정을 만들거나, 내 컴퓨터에 Docker라는 실행 도구로 설치합니다. 열쇠(API 키)를 발급받아 직접 만든 AI 프로그램에 연결해야 합니다."
+  },
+  "useCases": [],
+  "cautions": [
+    "직접 설치하면 관리자와 직원 계정의 이메일 주소가 만든 회사로 전송되도록 처음부터 켜져 있습니다. 설치할 때 끌 수 있습니다.",
+    "직접 설치하면 오류 묶어 보기, 자동 개선 같은 일부 기능은 기업용 이용권(Enterprise)이 있어야 쓸 수 있습니다.",
+    "직접 설치하면 약 800MB를 내려받고, 처음 준비에 보통 10분에서 15분, 낮은 사양에서는 최대 20분이 걸립니다."
+  ],
+  "howto": null,
+  "translation": null,
+  "operatorNote": "",
+  "ai": {
+    "model": "manual",
+    "generatedAt": "2026-12-27T12:29:26+09:00",
+    "provider": "file"
+  },
+  "review": {
+    "status": "draft",
+    "approvedAt": null,
+    "checked": {
+      "what": false,
+      "who": false,
+      "caution": false
+    },
+    "easeConfirmed": false,
+    "copyButtonAllowed": false,
+    "videoUrl": ""
+  }
+}
