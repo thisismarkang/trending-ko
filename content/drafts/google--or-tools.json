@@ -2,6 +2,7 @@
   "slug": "google--or-tools",
   "fullName": "google/or-tools",
   "koName": "경로·배정 최적 조합 계산 부품",
+  "headline": "배송 경로와 짐 나눠 싣기를 계산할 때 쓰는 부품입니다",
   "what": "개발자가 배송 경로나 짐 나눠 싣기처럼 경우의 수가 많은 문제를 푸는 프로그램을 만들 때 쓰는 부품입니다.",
   "example": {
     "taskId": "",

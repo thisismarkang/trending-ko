@@ -9,6 +9,7 @@
   },
   "explain": {
     "koName": "발표자료 자동 제작 도구",
+    "headline": "",
     "what": "개요를 넣으면 발표 슬라이드를 만들어 줍니다.",
     "example": {
       "taskId": "slides",

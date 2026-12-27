@@ -36,12 +36,12 @@ export function dropVoices(text) {
     .replace(/<link[^>]+voices\.css[^>]*>\s*/g, '');
 }
 
-/** 화면 한 장의 href·src 를 상대 주소로 바꾸고, 필요 없는 줄(rss, canonical, 공유용 meta)을 뺍니다. */
+/** 화면 한 장의 href·src·action 을 상대 주소로 바꾸고, 필요 없는 줄(rss, canonical, 공유용 meta)을 뺍니다. */
 export function rewriteHtml(text, from, base = '') {
   return text
     .replace(/<link[^>]+(?:rel="canonical"|application\/rss\+xml)[^>]*>\s*/g, '')
     .replace(/<meta property="og:url"[^>]*>\s*/g, '')
-    .replace(/\b(href|src)="([^"]*)"/g, (all, attr, url) => `${attr}="${relativize(url, from, base)}"`);
+    .replace(/\b(href|src|action)="([^"]*)"/g, (all, attr, url) => `${attr}="${relativize(url, from, base)}"`);
 }
 
 function walk(dir, prefix = '') {

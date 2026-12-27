@@ -10,6 +10,7 @@
   },
   "explain": {
     "koName": "월 지출 정리판",
+    "headline": "",
     "what": "한 달 지출을 표로 적고 그래프로 보여 줍니다.",
     "example": {
       "taskId": "bookkeeping",

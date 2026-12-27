@@ -9,6 +9,7 @@ import { easeBadge, easeTag } from './ease.mjs';
 import { chevron, exampleBlock, prereqTags } from './common.mjs';
 import { signed, compactNum, dotDate, num } from './format.mjs';
 import { shareButtons } from './share.mjs';
+import { toolArt } from './art.mjs';
 
 /** 걸러 보기에 쓰는 속성들(app.js 가 읽습니다). 카드와 줄이 같은 속성을 씁니다. */
 export function itemAttrs(tool) {
@@ -98,9 +99,9 @@ export function toolCard(tool, { ctx = currentCtx(), jobId = '', headingLevel = 
   const stats = statsLine(tool, { ctx });
 
   // 제목은 링크로 만들지 않습니다(한 줄짜리 글자는 누르기에 너무 낮습니다). 누르는 곳은 아래 [자세히 보기]입니다.
-  const title = c?.koName
-    ? html`<${h} class="tool-card__title">${c.koName}</${h}><p class="tool-card__orig">${tool.fullName}</p>`
-    : html`<${h} class="tool-card__title">${tool.fullName}</${h}>`;
+  // 목록과 같은 제목(쓰임새 한 줄)을 쓰고, 이름은 그 아래에 작게 적습니다.
+  const names = [c?.koName, tool.fullName].filter((x) => x && x !== tool.headline).join(' · ');
+  const title = html`<${h} class="tool-card__title">${tool.headline}</${h}>${names ? html`<p class="tool-card__orig">${names}</p>` : ''}`;
 
   const body = c
     ? html`${c.what ? html`<p class="tool-card__what">${c.what}</p>` : ''}${pickExample(tool, jobId, ctx)}`
@@ -129,38 +130,76 @@ function voiceCount(tool) {
   return html`<span class="tool-row__voices"><span aria-hidden="true">[${num(n)}]</span><span class="sr-only">의견 ${num(n)}개</span></span>`;
 }
 
+/** 제목 앞 말머리의 글자. 첫 일감이 주로 쓰이는 직무의 짧은 이름, 직무가 없는 개발자용은 '개발'. 그 밖에는 빈 글자 */
+export function rowCategory(tool, { ctx = currentCtx() } = {}) {
+  const { taskById, jobById } = ctx.config;
+  const main = (tool.taskIds || []).map((id) => taskById[id]?.jobs?.[0]).find((id) => jobById[id]);
+  const job = jobById[main || tool.jobs[0]];
+  if (job) return job.short || job.label;
+  return tool.ease === 'dev' ? '개발' : '';
+}
+
 /**
  * 도구 한 줄(목록용). <ul class="list"> 또는 <ol class="list"> 안에 넣습니다.
- * 커뮤니티 게시판처럼 순위 | 말머리 | 제목과 설명 | 직무 | 숫자 순서로 놓입니다(휴대폰에서는 세 줄).
+ * 커뮤니티 게시판처럼 순위 | 작은 그림 | [말머리] 제목 [의견 수] 원래 이름 | 쉬운 정도 | 숫자 순서로 한 줄에 놓입니다.
+ * 휴대폰에서는 제목(세 줄까지) 아래에 쉬운 정도, 숫자, 의견 수가 옵니다. 의견 수와 초안 표시는 제목 글과 따로 두어, 제목이 길어 잘려도 늘 보입니다.
+ * 제목은 쓰임새 한 줄(headline). 없으면 한국어 이름, 그것도 없으면 원래 이름과 원문 설명.
  * toolRow(tool, { ctx, rank, stat })
  * - rank: 앞에 보일 순위. 안 주면 오늘 순위, 그것도 없으면 안 나옴. false 를 주면 숨김.
  * - stat: 오른쪽 숫자 글자(글자 또는 html`...`). 안 주면 "오늘 별 +1,280".
- * - note: 이름 아래 한 줄을 바꿔 쓸 때(예: 운영자가 고른 이유). 안 주면 한국어 한 줄, 그것도 없으면 원문 설명.
- * - job: 직무 자리에 다른 글자(예: 업무 주제)를 적을 때. 안 주면 첫 번째 직무
+ * - job: 말머리에 다른 글자(예: 업무 주제)를 적을 때. 안 주면 rowCategory
  * - move: 순위 변동 표시(rankMove 의 결과)
- * - item: false 면 걸러 보기와 개수 세기에서 빼는 줄(목록 맨 위에 한 번 더 보여 주는 것)
+ * - item: false 면 걸러 보기와 개수 세기에서 빼는 줄(위쪽 목록에 이미 있거나 거르기와 상관없는 것)
+ * - search: true 면 찾기 화면에서 쓸 낱말들을 붙입니다.
  * - className: 줄에 더 붙일 이름
  */
-export function toolRow(tool, { ctx = currentCtx(), rank, stat, note, job, move = '', item = true, className = '' } = {}) {
+export function toolRow(tool, { ctx = currentCtx(), rank, stat, job, move = '', item = true, search = false, className = '' } = {}) {
   const c = tool.content;
   const shownRank = rank === false ? null : (rank ?? tool.today?.rank ?? null);
   const statText =
     stat !== undefined ? stat : tool.today && typeof tool.today.starsToday === 'number' ? html`<span class="tool-row__stat-label">오늘 별 </span>${signed(tool.today.starsToday)}` : '';
-  const line = note || c?.what || '';
-  const jobText = job ?? (ctx.config.jobById[tool.jobs[0]]?.label || '');
-  return html`<li class="row tool-row${tool.isDraft ? ' is-draft' : ''}${className ? ` ${className}` : ''}"${item ? itemAttrs(tool) : ''}><a class="tool-row__link" href="${tool.path}">${
-    shownRank !== null ? html`<span class="tool-row__rank">${shownRank}</span>` : ''
-  }${easeTag(tool.ease, { ctx })}<span class="tool-row__title"><span class="tool-row__head"><span class="tool-row__name">${tool.name}</span>${voiceCount(tool)}${
-    tool.isDraft ? html`<span class="tag tag-draft">초안</span>` : ''
-  }</span>${c?.koName ? html`<span class="tool-row__orig">${tool.fullName}</span>` : ''}</span>${
-    line
-      ? html`<span class="tool-row__desc">${line}</span>`
-      : tool.description
-        ? html`<span class="tool-row__desc orig-text">${tool.description}</span>`
-        : ''
-  }${jobText ? html`<span class="tool-row__job">${jobText}</span>` : ''}${String(statText) ? html`<span class="tool-row__stat">${statText}</span>` : ''}${
-    String(move) ? html`<span class="tool-row__move">${move}</span>` : ''
-  }</a></li>`;
+  const cat = job ?? rowCategory(tool, { ctx });
+  const voices = voiceCount(tool);
+  const marks = String(voices) || tool.isDraft ? html`<span class="tool-row__marks">${voices}${tool.isDraft ? html`<span class="tag tag-draft">초안</span>` : ''}</span>` : '';
+  return html`<li class="row tool-row${tool.isDraft ? ' is-draft' : ''}${className ? ` ${className}` : ''}"${item ? itemAttrs(tool) : ''}${
+    search ? html` data-search="${searchWords(tool, { ctx })}"` : ''
+  }><a class="tool-row__link" href="${tool.path}">${shownRank !== null ? html`<span class="tool-row__rank">${shownRank}</span>` : ''}<span class="tool-row__thumb">${toolArt(tool)}</span><span class="tool-row__title"><span class="tool-row__head">${
+    cat ? html`<span class="tool-row__cat">[${cat}]</span> ` : ''
+  }<span class="tool-row__name">${tool.headline}</span></span>${
+    c?.koName ? html` <span class="tool-row__orig">${tool.fullName}</span>` : tool.description ? html` <span class="tool-row__orig orig-text">${tool.description}</span>` : ''
+  }</span> <span class="tool-row__meta">${easeTag(tool.ease, { ctx })}${String(statText) ? html` <span class="tool-row__stat">${statText}</span>` : ''}${String(marks) ? html` ${marks}` : ''}${
+    String(move) ? html` <span class="tool-row__move">${move}</span>` : ''
+  }</span></a></li>`;
+}
+
+/** 적힌 말이 달라도 같은 것을 찾게 하려고 더하는 말. 왼쪽이 글에 있으면 오른쪽도 찾을 수 있습니다. */
+const ALSO = [
+  [/claude/, '클로드'],
+  [/github/, '깃허브'],
+  [/웹사이트|웹 화면/, '홈페이지'],
+  [/엑셀/, 'excel 스프레드시트'],
+  [/발표 자료|슬라이드/, 'ppt 피피티 파워포인트'],
+];
+
+/** 찾기 화면에서 견줄 낱말들(소문자). 이름, 쓰임새, 하는 일, 직무와 일감 */
+export function searchWords(tool, { ctx = currentCtx() } = {}) {
+  const c = tool.content;
+  const text = [tool.fullName, tool.headline, c?.koName, c?.what, ...tool.jobs.map((id) => ctx.config.jobById[id]?.label), ...tool.taskIds.map((id) => ctx.config.taskById[id]?.label), tool.description]
+    .filter(Boolean)
+    .join(' ')
+    .toLowerCase();
+  return [text, ...ALSO.filter(([re]) => re.test(text)).map(([, more]) => more)].join(' ');
+}
+
+/**
+ * 큰 그림 한 칸('오늘의 베스트'). 그림 위에 쉬운 정도, 그림 아래 쓰임새 제목(네 줄까지)과 말머리·숫자.
+ * bestTile(tool, { ctx, reason }) - reason: 운영자가 고른 것이면 그 까닭(숫자 대신 끝까지 적습니다). 고른 것이 아니면 null
+ */
+export function bestTile(tool, { ctx = currentCtx(), reason = null } = {}) {
+  const cat = rowCategory(tool, { ctx });
+  const star = tool.today && typeof tool.today.starsToday === 'number' ? `오늘 별 ${signed(tool.today.starsToday)}` : '';
+  const meta = reason !== null ? reason || '운영자가 고름' : html`${cat}${cat && star ? ' · ' : ''}${star ? html`<span class="best__star">${star}</span>` : ''}`;
+  return html`<li class="best__item"><a href="${tool.path}"><span class="best__art">${toolArt(tool)}${easeTag(tool.ease, { ctx })}</span><span class="best__title">${tool.headline}</span><span class="best__meta">${tool.isDraft ? html`<span class="tag tag-draft">초안</span> ` : ''}${meta}</span></a></li>`;
 }
 
 /**

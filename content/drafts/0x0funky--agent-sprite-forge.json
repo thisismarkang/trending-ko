@@ -2,6 +2,7 @@
   "slug": "0x0funky--agent-sprite-forge",
   "fullName": "0x0funky/agent-sprite-forge",
   "koName": "2D 게임 그림 만들기 묶음",
+  "headline": "말로 설명하면 2D 게임 캐릭터와 동작 그림을 만들어 줍니다",
   "what": "말로 요청하면 AI가 2D 게임의 캐릭터, 동작, 지도 그림을 만들고 게임에 쓸 수 있게 다듬어 줍니다.",
   "example": {
     "taskId": "game-art",

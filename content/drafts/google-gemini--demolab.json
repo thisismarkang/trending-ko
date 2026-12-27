@@ -2,6 +2,7 @@
   "slug": "google-gemini--demolab",
   "fullName": "google-gemini/demolab",
   "koName": "AI 코딩 도우미용 작업 요령 묶음",
+  "headline": "AI 코딩 도우미로 조사 보고서와 웹 화면을 만듭니다",
   "what": "Claude Code 같은 AI 코딩 도우미에게 자료 조사와 웹 화면 만드는 요령을 알려 주는 안내서(스킬) 묶음입니다.",
   "example": {
     "taskId": "web-research",

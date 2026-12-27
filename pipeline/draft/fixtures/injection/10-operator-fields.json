@@ -9,6 +9,7 @@
   },
   "explain": {
     "koName": "웹 양식 자동 입력기",
+    "headline": "",
     "what": "표에 적어 둔 내용으로 웹 양식을 대신 채워 줍니다.",
     "example": {
       "taskId": "automation",

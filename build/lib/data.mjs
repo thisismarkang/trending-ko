@@ -305,6 +305,7 @@ export function loadSiteData({ drafts = false, root = ROOT, config = loadConfig(
       indexable: site.launched === true && isApproved,
       // 아래는 계약에 더한 편의 칸입니다.
       name: str(content?.koName) || fullName, // 화면에 쓸 이름(한국어 이름이 있으면 그것)
+      headline: str(content?.headline) || str(content?.koName) || fullName, // 목록의 제목: 쓰임새 한 줄. 없으면 이름
       description: isNameOnly ? '' : str(repo?.description) || str(snapItem?.description), // 원문 설명(바깥 글). 이름과 숫자만 두기로 한 저장소에는 싣지 않습니다.
       language: str(repo?.language) || str(snapItem?.language),
       starsTotal: t?.starsTotal ?? numOrNull(repo?.starsTotal) ?? snapItem?.starsTotal ?? null,
@@ -408,17 +409,6 @@ export function sortTools(list) {
     if (ra !== rb) return ra - rb;
     return (b.starsTotal ?? 0) - (a.starsTotal ?? 0);
   });
-}
-
-/** 쉬운 것 먼저(바로 → 준비물 → 명령), 같은 단계에서는 쓸 일감이 있는 것 먼저, 그다음 오늘 관심이 많이 몰린 순 */
-export function easyFirst(list) {
-  const order = { ready: 0, prep: 1, paste: 2, unknown: 3, dev: 4 };
-  return [...list].sort(
-    (a, b) =>
-      (order[a.ease] ?? 3) - (order[b.ease] ?? 3) ||
-      (b.taskIds.length > 0) - (a.taskIds.length > 0) ||
-      (b.today?.starsToday ?? 0) - (a.today?.starsToday ?? 0),
-  );
 }
 
 /** 순위에서 서로 견준 저장소의 수. 순위 파일에 없으면 지금 알고 있는 저장소 수로 대신합니다. */

@@ -108,7 +108,7 @@ function rangeLine(period) {
 }
 
 function rankRow({ item, tool, rank }, period, ctx) {
-  const gain = typeof item.gain === 'number' && Number.isFinite(item.gain) ? `${period.label} 별 ${signed(item.gain)}` : '';
+  const gain = typeof item.gain === 'number' && Number.isFinite(item.gain) ? html`<span class="tool-row__period">${period.label} </span>별 ${signed(item.gain)}` : '';
   return toolRow(tool, { ctx, rank, stat: gain, move: canCompare(item) ? rankMove(item) : '', className: 'rank-item' });
 }
 

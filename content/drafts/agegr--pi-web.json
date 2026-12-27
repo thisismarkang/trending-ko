@@ -2,6 +2,7 @@
   "slug": "agegr--pi-web",
   "fullName": "agegr/pi-web",
   "koName": "코딩 AI를 브라우저에서 쓰는 화면",
+  "headline": "코딩 AI pi를 검은 창 대신 브라우저에서 씁니다",
   "what": "pi라는 코딩용 AI(인공지능) 도우미를 검은 창 대신 브라우저 화면에서 쓰게 해 줍니다.",
   "example": {
     "taskId": "",

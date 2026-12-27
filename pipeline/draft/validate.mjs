@@ -16,11 +16,11 @@ import { findForbidden } from './forbidden.mjs';
 import { maskedValueCounts, compareValueCounts } from './placeholders.mjs';
 import { LIMITS, hasLicense } from './prompts.mjs';
 
-export const MAX = { koName: 30, what: 90, sentence: 160, find: 60, copy: 400, quote: 300, quoteMin: 8, markdown: 200000, steps: 12, troubles: 3, cautions: 5, useCases: 8, tasks: 6 };
+export const MAX = { koName: 30, headline: 36, what: 90, sentence: 160, find: 60, copy: 400, quote: 300, quoteMin: 8, markdown: 200000, steps: 12, troubles: 3, cautions: 5, useCases: 8, tasks: 6 };
 
 const EMPTY_EXAMPLE = () => ({ taskId: '', before: '', after: '', hurdle: '' });
 export const INITIAL_REVIEW = () => ({ status: 'draft', approvedAt: null, checked: { what: false, who: false, caution: false }, easeConfirmed: false, copyButtonAllowed: false, videoUrl: '' });
-const TOP_KEYS = ['slug', 'fullName', 'koName', 'what', 'example', 'tasks', 'overview', 'useCases', 'cautions', 'howto', 'translation', 'operatorNote', 'ai', 'review'];
+const TOP_KEYS = ['slug', 'fullName', 'koName', 'headline', 'what', 'example', 'tasks', 'overview', 'useCases', 'cautions', 'howto', 'translation', 'operatorNote', 'ai', 'review'];
 
 /** 2026-12-27T05:42:10+09:00 모양의 진짜 시각인지 */
 function isTime(v) {
@@ -163,6 +163,14 @@ export function validateDraft(draft, { readme = null, config, repo = null, mode 
     }
     d[key] = d[key].trim();
     for (const v of proseViolations(d[key], max, source, fullName)) reject(key, v.rule, v.message);
+  }
+
+  // 목록 제목(선택 칸): 어기면 비웁니다. 비면 화면은 koName 을 씁니다.
+  if (d.headline !== undefined) {
+    const v = typeof d.headline === 'string' ? d.headline.trim() : null;
+    const bad = v === null ? [{ rule: 'shape', message: '글자가 아닙니다.' }] : v ? proseViolations(v, MAX.headline, source, fullName) : [];
+    for (const b of bad) add('headline', b.rule, `${b.message} 목록 제목을 비웠습니다.`, 'emptied');
+    d.headline = bad.length ? '' : v;
   }
 
   // ── 2. 일감 ──

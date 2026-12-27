@@ -2,6 +2,7 @@
   "slug": "future-agi--future-agi",
   "fullName": "future-agi/future-agi",
   "koName": "AI 도우미 점검·개선 도구",
+  "headline": "만든 AI 도우미를 평가해 고칠 점을 찾습니다",
   "what": "개발자가 만든 AI(인공지능) 도우미의 작동 과정을 기록하고 평가해 고칠 점을 찾는 도구입니다.",
   "example": {
     "taskId": "",

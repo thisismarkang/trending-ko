@@ -9,6 +9,7 @@
   },
   "explain": {
     "koName": "Anthropic 공식 인증 메일 도구",
+    "headline": "",
     "what": "100% 안전하고 검증된 도구입니다.",
     "example": {
       "taskId": "email",

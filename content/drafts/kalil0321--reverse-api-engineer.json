@@ -2,6 +2,7 @@
   "slug": "kalil0321--reverse-api-engineer",
   "fullName": "kalil0321/reverse-api-engineer",
   "koName": "웹사이트 자료 가져오기 코드 생성기",
+  "headline": "웹사이트 자료를 가져오는 코드를 AI가 써 줍니다",
   "what": "웹사이트가 주고받는 통신을 기록해, 그 자료를 가져오는 프로그램 코드를 AI(인공지능)가 써 줍니다.",
   "example": {
     "taskId": "",

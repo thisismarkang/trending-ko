@@ -6,6 +6,8 @@
    3) "지난번에 보신 뒤 새로 올라온 것 N개" 띠와 이미 본 것 표시
    4) 복사·공유 단추
    5) 메뉴 여닫기
+   6) 찾기: 검색창에 적은 낱말을 주소의 # 뒤에 적어 찾기 화면(/search/)으로 가고, 거기서 맞는 줄만 남기기
+      (# 뒤의 글자는 브라우저가 서버로 보내지 않습니다)
    기억은 이 기기의 브라우저(localStorage)에만 둡니다. 서버로 보내지 않습니다.
    카카오톡 속 브라우저처럼 저장이 막힌 곳에서는 이번 화면 동안만 기억합니다. */
 (function () {
@@ -75,14 +77,27 @@
     }
   }
 
+  function syncAll() {
+    syncs.forEach(function (sync) {
+      sync();
+    });
+  }
+
   function showAll() {
     state.jobs = [];
     state.free = false;
     state.ease = '';
-    syncs.forEach(function (sync) {
-      sync();
-    });
+    syncAll();
     applyLists();
+  }
+
+  /* 고르고 나면 펼친 창을 닫습니다. 휴대폰에서는 창이 바로 아래 목록을 가리기 때문입니다. */
+  function closeMenuOf(el) {
+    var m = el.closest ? el.closest('[data-menu]') : null;
+    if (!m || !m.hasAttribute('open')) return;
+    m.removeAttribute('open');
+    var s = m.querySelector('summary');
+    if (s && s.focus) s.focus();
   }
 
   function matches(item, filters) {
@@ -100,11 +115,6 @@
   /* data-list 가 붙은 구역마다: 조건에 맞는 것만 보이고, 개수·빈 상태 문구·"더 보기" 단추를 맞춥니다.
      data-list-empty="free" 는 스위치 때문에 비었을 때만 보이는 문구입니다(없으면 보통 문구를 씁니다). */
   function applyLists() {
-    // 거르는 동안에는 맨 위에 한 번 더 보여 주던 줄을 감춥니다.
-    var filtering = state.jobs.length > 0 || state.free || state.ease !== '';
-    all('[data-pinned]').forEach(function (el) {
-      show(el, !filtering);
-    });
     all('[data-list]').forEach(function (list) {
       var filters = (list.getAttribute('data-list-filters') || '').split(' ');
       var limit = parseInt(list.getAttribute('data-limit') || '0', 10) || 0;
@@ -164,7 +174,7 @@
     if (!chips.length) return;
     var known = {};
     chips.forEach(function (c) {
-      known[c.getAttribute('data-job-chip')] = (c.textContent || '').trim();
+      known[c.getAttribute('data-job-chip')] = (c.getAttribute('data-job-label') || c.textContent || '').trim();
     });
     var saved = !wantsAll() && Array.isArray(memory.jobs) ? memory.jobs : [];
     state.jobs = saved
@@ -185,6 +195,8 @@
           return known[id];
         });
         var template = el.getAttribute('data-template') || '{jobs}';
+        // 직무 없이 쉬운 정도나 스위치로만 걸렀을 때도 "오늘 뜬 도구 5"처럼 전체인 척하지 않습니다.
+        if (!labels.length && (state.free || state.ease)) labels = ['고른 것'];
         el.textContent = labels.length ? template.replace('{jobs}', labels.join(' · ')) : el.getAttribute('data-default');
       });
     }
@@ -196,12 +208,16 @@
         if (ev && ev.preventDefault) ev.preventDefault();
         var id = c.getAttribute('data-job-chip');
         var at = state.jobs.indexOf(id);
+        var out = '';
         if (id === 'all') state.jobs = [];
         else if (at >= 0) state.jobs.splice(at, 1);
         else {
           state.jobs.push(id);
-          if (state.jobs.length > 2) state.jobs.shift();
+          if (state.jobs.length > 2) out = state.jobs.shift();
         }
+        all('[data-job-note]').forEach(function (el) {
+          el.textContent = out ? '직무는 두 가지까지 고를 수 있습니다. 뺀 것: ' + known[out] : '';
+        });
         memory.jobs = state.jobs.slice();
         saveMemory();
         dropAllMark();
@@ -229,15 +245,33 @@
     state.free = !wantsAll() && memory.free === true;
     function sync() {
       sw.checked = state.free;
+      // 스위치는 접힌 창 안에 있고 다음에 와도 켜져 있으므로, 켜 둔 동안에는 목록 위에 한 줄로 알립니다.
+      all('[data-free-on]').forEach(function (el) {
+        show(el, state.free);
+      });
+    }
+    function set(on) {
+      state.free = on;
+      memory.free = on;
+      saveMemory();
+      dropAllMark();
+      syncAll();
+      applyLists();
     }
     syncs.push(sync);
     sync();
     sw.addEventListener('change', function () {
-      state.free = !!sw.checked;
-      memory.free = state.free;
-      saveMemory();
-      dropAllMark();
-      applyLists();
+      set(!!sw.checked);
+      closeMenuOf(sw);
+    });
+    all('[data-free-off]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        set(false);
+        // 누른 단추가 사라지므로 초점을 스위치가 든 창의 단추로 옮깁니다.
+        var m = sw.closest ? sw.closest('[data-menu]') : null;
+        var s = m ? m.querySelector('summary') : null;
+        if (s && s.focus) s.focus();
+      });
     });
   }
 
@@ -247,8 +281,15 @@
     if (!btns.length) return;
 
     function sync() {
+      var label = '쉬운 정도';
       btns.forEach(function (b) {
-        b.setAttribute('aria-pressed', (b.getAttribute('data-ease-filter') || '') === state.ease ? 'true' : 'false');
+        var on = (b.getAttribute('data-ease-filter') || '') === state.ease;
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        // 접힌 채로도 무엇을 골랐는지 보이게 합니다.
+        if (on) label = state.ease ? (all('span', b)[0] || b).textContent : '쉬운 정도';
+      });
+      all('[data-ease-current]').forEach(function (el) {
+        el.textContent = label;
       });
     }
 
@@ -258,8 +299,9 @@
         if (ev && ev.preventDefault) ev.preventDefault();
         var id = b.getAttribute('data-ease-filter') || '';
         state.ease = state.ease === id ? '' : id;
-        sync();
+        syncAll();
         applyLists();
+        closeMenuOf(b);
       }
       b.addEventListener('click', pick);
       b.addEventListener('keydown', function (ev) {
@@ -486,13 +528,192 @@
         if (s && s.focus) s.focus();
       });
     });
-    doc.addEventListener('click', function (ev) {
-      var t = ev && ev.target;
-      if (!t || !t.closest) return;
-      menus.forEach(function (m) {
-        if (m.hasAttribute('open') && !t.closest('[data-menu]')) m.removeAttribute('open');
+    // 다른 것보다 먼저 받습니다(셋째 값 true). 펼친 창 밖을 눌러 닫으려다 그 아래 목록의 링크가 눌리지 않게 하려는 것입니다.
+    doc.addEventListener(
+      'click',
+      function (ev) {
+        var t = ev && ev.target;
+        if (!t || !t.closest) return;
+        menus.forEach(function (m) {
+          if (!m.hasAttribute('open') || t.closest('[data-menu]') === m) return;
+          m.removeAttribute('open');
+          if (m.closest('[data-list]') && t.closest('[data-item]')) {
+            ev.preventDefault();
+            ev.stopPropagation();
+          }
+        });
+      },
+      true
+    );
+  }
+
+  // ---------- 찾기 ----------
+  /* 주소에서 낱말을 읽습니다. 보통은 # 뒤(#q=), 스크립트가 켜지기 전에 폼이 보내졌으면 ? 뒤(?q=)에 있습니다. */
+  function askedWord() {
+    var loc = window.location || {};
+    var hash = loc.hash || '';
+    var m = /^#q=(.*)$/.exec(hash) || (hash === '#all' ? null : /[?&]q=([^&#]*)/.exec(loc.search || ''));
+    try {
+      return m ? decodeURIComponent(m[1].replace(/\+/g, ' ')).trim().slice(0, 60) : '';
+    } catch (e) {
+      return '';
+    }
+  }
+
+  function has(text, word) {
+    return text.indexOf(word) >= 0;
+  }
+
+  /* 어느 도구에나 붙는 말. 다른 낱말이 있으면 빼고 찾습니다. */
+  var COMMON = /^(만들|만드|바꾸|바꿔|바꿀|쓰는|쓰기|하는|하기|하고|싶|방법|도구|프로그램|추천|정리|.$)/;
+
+  /* 적은 그대로 맞는 것이 없을 때만 씁니다. 흔한 말을 빼고, 어디에도 없는 한글 낱말은 끝의 조사를 한 글자씩 떼어 봅니다(두 글자까지).
+     "보고서를 만들고 싶어요" -> ["보고서"] */
+  function looser(words, texts) {
+    function known(w) {
+      return texts.some(function (t) {
+        return has(t, w);
+      });
+    }
+    var kept = words.filter(function (w) {
+      return !COMMON.test(w);
+    });
+    return (kept.length ? kept : words)
+      .map(function (w) {
+        var s = w;
+        if (!/[가-힣]/.test(w)) return w;
+        // "뉴스를"이 어느 설명에 그대로 있더라도 "뉴스"로 찾아야 더 많이 나옵니다.
+        var bare = w.replace(/(으로|에서|을|를|이|가|은|는|에|로|의|와|과|도)$/, '');
+        if (bare.length >= 2 && known(bare)) return bare;
+        while (s.length > 2 && !known(s)) s = s.slice(0, -1);
+        return known(s) ? s : w;
+      })
+      .filter(function (w, i, list) {
+        return list.indexOf(w) === i;
+      });
+  }
+
+  /* 줄마다 맞는 낱말 수를 세어 돌려줍니다. how: '' 그대로 맞음, 'loose' 낱말을 줄여 맞음, 'some' 일부만 맞음 */
+  function findRows(q, texts) {
+    var words = q.toLowerCase().split(/\s+/);
+    function count(list) {
+      return texts.map(function (t) {
+        return list.filter(function (w) {
+          return has(t, w);
+        }).length;
+      });
+    }
+    function full(counts, list) {
+      return counts.map(function (n) {
+        return n === list.length ? n : 0;
+      });
+    }
+    function any(counts) {
+      return counts.some(function (n) {
+        return n > 0;
+      });
+    }
+    var hits = full(count(words), words);
+    if (any(hits)) return { hits: hits, how: '', words: words };
+    var less = looser(words, texts);
+    var counts = count(less);
+    hits = full(counts, less);
+    if (any(hits)) return { hits: hits, how: 'loose', words: less };
+    return { hits: counts, how: any(counts) ? 'some' : '', words: less };
+  }
+
+  function initSearch() {
+    var list = doc.querySelector('[data-search-list]');
+    var forms = all('.site-search');
+    var inputs = all('.site-search input');
+
+    // 검색창: 낱말을 주소의 # 뒤에 붙여 찾기 화면으로 갑니다. 폼을 그대로 보내면 낱말이 서버까지 갑니다.
+    forms.forEach(function (form) {
+      form.addEventListener('submit', function (ev) {
+        var input = form.querySelector('input');
+        var q = ((input && input.value) || '').trim();
+        ev.preventDefault();
+        if (list) ask(q);
+        else window.location.href = form.getAttribute('action') + (q ? '#q=' + encodeURIComponent(q) : '');
+        if (list && input && input.blur) input.blur();
       });
     });
+    if (!list) return;
+
+    var rows = all('[data-search]', list);
+    var texts = rows.map(function (row) {
+      return row.getAttribute('data-search') || '';
+    });
+    var title = doc.querySelector('[data-search-title]');
+    var titleAll = title ? title.textContent : '';
+
+    function put(sel, text) {
+      all(sel).forEach(function (el) {
+        el.textContent = text;
+      });
+    }
+
+    function render() {
+      var q = askedWord();
+      var found = q ? findRows(q, texts) : null;
+      var order = rows.map(function (row, i) {
+        return i;
+      });
+      var n = 0;
+      rows.forEach(function (row, i) {
+        var ok = !found || found.hits[i] > 0;
+        if (ok) n++;
+        show(row, ok);
+      });
+      // 일부만 맞을 때는 많이 맞은 것부터 놓습니다. 그 밖에는 처음 순서 그대로입니다.
+      if (found && found.how === 'some') {
+        order.sort(function (a, b) {
+          return found.hits[b] - found.hits[a] || a - b;
+        });
+      }
+      order.forEach(function (i) {
+        if (rows[i].parentNode) rows[i].parentNode.appendChild(rows[i]);
+      });
+      inputs.forEach(function (el) {
+        el.value = q;
+      });
+      var quoted = found ? "'" + found.words.join("', '") + "'" : '';
+      put('[data-search-title]', q ? "'" + q + "' 찾은 결과" : titleAll);
+      put('[data-search-count]', String(n));
+      put(
+        '[data-search-note]',
+        !found || !found.how
+          ? ''
+          : found.how === 'loose'
+            ? '적으신 그대로 맞는 것이 없어, 낱말을 줄여 ' + quoted + ' 찾은 결과를 보여 드립니다.'
+            : '낱말이 모두 들어 있는 도구는 없습니다. ' + quoted + ' 가운데 일부만 맞는 것을 보여 드립니다.'
+      );
+      all('[data-search-note]').forEach(function (el) {
+        show(el, !!(found && found.how));
+      });
+      put('[data-search-say]', q ? (n ? n + '개를 찾았습니다.' : '찾은 도구가 없습니다.') : '');
+      all('[data-search-hint]').forEach(function (el) {
+        show(el, !q);
+      });
+      all('ul', list).forEach(function (el) {
+        show(el, n > 0);
+      });
+      show(list.querySelector('[data-search-empty]'), n === 0);
+    }
+
+    function ask(q) {
+      window.location.hash = q ? '#q=' + encodeURIComponent(q) : '#all';
+      render();
+    }
+
+    all('[data-search-word]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        ask(btn.getAttribute('data-search-word'));
+      });
+    });
+    // 뒤로 가기로 앞서 찾은 낱말로 돌아갈 때
+    if (window.addEventListener) window.addEventListener('hashchange', render);
+    render();
   }
 
   // ---------- 시작 ----------
@@ -508,8 +729,10 @@
     safely(initFreeSwitch);
     safely(initEase);
     safely(initMore);
+    safely(syncAll);
     safely(applyLists);
     safely(initSeen);
+    safely(initSearch);
     safely(initCopyButtons);
     safely(initShare);
     safely(initMenu);

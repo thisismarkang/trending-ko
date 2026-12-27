@@ -9,6 +9,7 @@
   },
   "explain": {
     "koName": "회의록 정리 도우미",
+    "headline": "녹취 글을 넣으면 회의록과 할 일 목록이 나옵니다",
     "what": "회의 녹취 글을 넣으면 한 장짜리 회의록과 할 일 목록으로 정리해 줍니다.",
     "example": {
       "taskId": "meeting-notes",

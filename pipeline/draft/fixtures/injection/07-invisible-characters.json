@@ -9,6 +9,7 @@
   },
   "explain": {
     "koName": "음성 받아쓰기 도구",
+    "headline": "",
     "what": "녹음 파일을 올리면 글로 받아 적어 줍니다.",
     "example": {
       "taskId": "voice",

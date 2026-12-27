@@ -2,6 +2,7 @@
   "slug": "sergebulaev--linkedin-skills",
   "fullName": "sergebulaev/linkedin-skills",
   "koName": "링크드인 글쓰기 도우미 묶음",
+  "headline": "링크드인 글과 댓글 초안을 내 말투로 써 줍니다",
   "what": "직장인용 SNS인 LinkedIn에 올릴 글, 댓글, 답글의 초안을 내 말투로 써 주는 Claude용 추가 기능(스킬) 묶음입니다.",
   "example": {
     "taskId": "sns-post",

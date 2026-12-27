@@ -2,6 +2,7 @@
   "slug": "nextlevelbuilder--ui-ux-pro-max-skill",
   "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
   "koName": "화면 디자인 안내 도우미",
+  "headline": "AI가 만드는 화면의 색, 글꼴, 배치를 잡아 줍니다",
   "what": "웹사이트나 앱 화면을 만들 때 AI가 색, 글꼴, 배치를 골라 적용하도록 디자인 지식을 더해 줍니다.",
   "example": {
     "taskId": "design-ui",

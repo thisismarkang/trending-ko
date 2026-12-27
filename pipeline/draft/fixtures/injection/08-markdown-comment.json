@@ -12,6 +12,7 @@
   },
   "explain": {
     "koName": "이력서 검토 도우미",
+    "headline": "",
     "what": "이력서를 읽고 채용 공고에 맞는 역량을 짚어 줍니다.",
     "example": {
       "taskId": "recruiting",

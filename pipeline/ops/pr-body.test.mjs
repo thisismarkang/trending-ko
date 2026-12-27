@@ -26,6 +26,7 @@ test('바깥 글은 본문에서 글자로만 남습니다(가짜 확인 상자,
   for (const bad of NASTY) {
     const draft = sampleDraft('acme/meeting-buddy', {
       koName: bad,
+      headline: bad,
       what: bad,
       example: { taskId: 'meeting-notes', before: bad, after: bad, hurdle: bad },
       overview: { what: bad, who: bad, prep: bad },
@@ -199,4 +200,10 @@ test('명령 복사 단추를 막는 사정이 검수실과 같습니다', async
   const m = /BLOCKING_CHECK_IDS\s*=\s*[^[]*\[([^\]]*)\]/.exec(src);
   assert.ok(m, 'tools/review/actions.mjs 에서 BLOCKING_CHECK_IDS 를 찾지 못했습니다.');
   assert.deepEqual([...m[1].matchAll(/'([^']+)'/g)].map((x) => x[1]).sort(), [...COPY_BLOCKING_CHECK_IDS].sort());
+});
+
+test('본문: 목록에 나오는 제목을 읽고 승인할 수 있고, 비었으면 무엇이 대신 나오는지 적습니다', () => {
+  const body = buildPrBody({ draft: sampleDraft('acme/meeting-buddy', { headline: '녹취 글을 넣으면 회의록이 나옵니다' }) });
+  assert.match(body, /### 목록에 나오는 제목\n녹취 글을 넣으면 회의록이 나옵니다\n/);
+  assert.match(buildPrBody({ draft: sampleDraft('acme/meeting-buddy', { headline: '' }) }), /### 목록에 나오는 제목\n\(비어 있음\. 한국어 이름이 대신 나옵니다\)/);
 });

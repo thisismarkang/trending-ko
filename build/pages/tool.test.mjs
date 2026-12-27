@@ -170,7 +170,8 @@ function assertSafe(text, name = '화면') {
   for (const m of text.matchAll(/<script\b([^>]*)>/g)) assert.match(m[1], /\ssrc="\/assets\/[^"]+"/, `${name}: 스크립트는 /assets/ 의 우리 파일만 씁니다`);
   for (const m of text.matchAll(/<link\b[^>]*rel="stylesheet"[^>]*>/g)) assert.match(m[0], /href="\/assets\//, `${name}: 꾸밈 파일은 /assets/ 의 우리 파일만 씁니다`);
   assert.ok(!/\s(?:src|srcset)="(?:https?:)?\/\//.test(text), `${name}: 바깥 그림·스크립트를 부르면 안 됩니다`);
-  assert.ok(!/<(?:img|iframe|object|embed|form|style)\b/i.test(text), `${name}: 그림·틀·폼·style 태그가 있으면 안 됩니다`);
+  // 폼은 위쪽 띠의 검색창(우리 /search/ 화면으로 감) 하나만 됩니다.
+  assert.ok(!/<(?:img|iframe|object|embed|form|style)\b/i.test(text.replace('<form class="site-search" action="/search/" method="get" role="search">', '')), `${name}: 그림·틀·폼·style 태그가 있으면 안 됩니다`);
   for (const el of parse(text).querySelectorAll('*')) {
     for (const [key, value] of Object.entries(el.attributes)) {
       assert.ok(!/^on/i.test(key), `${name}: 이벤트 속성(${key})이 있으면 안 됩니다`);
@@ -199,7 +200,7 @@ function assertStructure(text, name = '화면') {
       assert.ok((a.getAttribute('rel') || '').includes('noopener'), `${name}: 바깥 링크에는 rel="noopener" 가 있어야 합니다`);
     }
   }
-  for (const b of doc.querySelectorAll('button')) assert.equal(b.getAttribute('type'), 'button');
+  for (const b of doc.querySelectorAll('button').filter((el) => !el.closest('.site-search'))) assert.equal(b.getAttribute('type'), 'button');
   for (const tag of ['section', 'div', 'dl', 'dt', 'dd', 'ul', 'ol', 'li', 'p', 'a', 'span', 'details', 'summary', 'h2', 'h3', 'button', 'code', 'table', 'pre']) {
     const open = (text.match(new RegExp(`<${tag}[\\s>]`, 'g')) || []).length;
     const close = (text.match(new RegExp(`</${tag}>`, 'g')) || []).length;
@@ -1080,7 +1081,7 @@ test('미리보기: 초안이면 화면 위에 "검수 전 초안" 표시가 있
   assert.ok(!approved.includes('draft-notice'));
   assert.match(mainOf(approved), /<h1 class="page-title">엑셀 표 정리 도우미<\/h1>/);
   // 다만 "같은 일에 쓰는 다른 도구"에 초안이 끼면 그 줄에 초안 표시가 붙습니다.
-  assert.match(sectionOf(approved, 'related'), /회의록 초안 초안표식ZZZ<\/span><span class="tag tag-draft">초안<\/span>/);
+  assert.match(sectionOf(approved, 'related'), /회의록 초안 초안표식ZZZ<\/span><\/span>[\s\S]{0,400}?<span class="tag tag-draft">초안<\/span>/);
   const other = mainOf(out.get('acme--post-writer').html);
   assert.ok(!other.includes('검수 전 초안') && !other.includes(DRAFT_MARK));
 

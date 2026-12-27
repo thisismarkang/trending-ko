@@ -2,6 +2,7 @@
   "slug": "alibaba--open-code-review",
   "fullName": "alibaba/open-code-review",
   "koName": "AI 코드 검토 도구",
+  "headline": "바꾼 코드에서 문제가 보이는 줄을 AI가 짚어 줍니다",
   "what": "개발자가 바꾼 코드를 AI(인공지능)가 읽고, 문제가 보이는 줄에 검토 의견을 달아 줍니다.",
   "example": {
     "taskId": "",

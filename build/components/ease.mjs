@@ -39,7 +39,7 @@ export function easeBadge(levelId, { ctx = currentCtx(), short = false } = {}) {
 }
 
 /**
- * 목록에서 제목 앞에 두는 짧은 말머리(다섯 자 안쪽). 화면을 읽어 주는 프로그램에는 전체 뜻을 읽어 줍니다.
+ * 목록과 베스트 그림 위에 두는 짧은 딱지(다섯 자 안쪽). 화면을 읽어 주는 프로그램에는 전체 뜻을 읽어 줍니다.
  * easeTag('paste') -> "검은 창"
  */
 export function easeTag(levelId, { ctx = currentCtx() } = {}) {

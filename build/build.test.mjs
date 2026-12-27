@@ -115,24 +115,25 @@ test('첫 화면: 설계서 3.2의 순서대로 들어 있습니다', async () =
   const home = files['index.html'];
   const order = [
     '<header class="site-header">',
+    '<form class="site-search" action="/search/" method="get" role="search">',
     '<nav class="site-nav" aria-label="위쪽 메뉴">',
-    '<h1>오늘 뜬 도구, 내 일에 쓸 수 있을까?</h1>',
-    '<a class="link" href="/guide/">처음이세요?</a>',
+    '<h1 class="sr-only">오늘 뜬 도구, 내 일에 쓸 수 있을까?</h1>',
+    '오늘의 베스트</h2>',
+    '운영자가 직접 고른 것(12월 27일) 먼저, 나머지는 쉬운 설명이 있는 도구 가운데 오늘 별이 많은 순(개발자용·확인 중 제외). 좋다는 뜻은 아닙니다.',
+    '<ul class="best__list">',
     '<section class="board" id="today-all"',
     '오늘 뜬 도구</span> <span class="count" data-list-count>5</span>',
     '12월 27일 (일) 오전 5:41에 모음',
-    '돈 내지 않고 되는 것만',
-    'aria-label="쉬운 정도로 걸러 보기"',
     'aria-label="직무로 걸러 보기(두 가지까지)"',
-    '<span>순위</span><span>구분</span><span>제목</span><span>직무</span><span>오늘 별</span>',
-    '운영자가 직접 고른 것 · 12월 27일',
-    '오늘 뜬 순서',
+    'aria-label="쉬운 정도로 걸러 보기"',
+    '돈 내지 않고 되는 것만',
+    '<span>순위</span><span>제목</span><span>쉬운 정도</span><span>오늘 별</span>',
+    '<p class="board__notice"><a href="/guide/">',
     '<ol class="list"><li class="row tool-row" data-item',
     '쉬운 정도일 뿐, 안전 표시가 아닙니다',
     '오늘은 여기까지입니다.',
     '어제 것 보기',
     '<aside class="two-col__side"',
-    '처음 오셨나요?',
     '기간별 순위',
     '상황별 모음',
     '직무별로 모아 보기',
@@ -147,7 +148,8 @@ test('첫 화면: 설계서 3.2의 순서대로 들어 있습니다', async () =
   }
   assert.match(home, /<a href="\/" aria-current="page">오늘<\/a>/);
   // 쉬운 정도 탭: 전체와 다섯 단계, 개수
-  const [ease, jobs] = [...home.matchAll(/<div class="tabs[^>]*>[\s\S]*?<\/div>/g)].map((m) => m[0]);
+  const ease = home.match(/<div class="ease-pick"[^>]*>[\s\S]*?<\/div>/)[0];
+  const jobs = home.match(/<div class="tabs tabs--jobs"[^>]*>[\s\S]*?<\/div>/)[0];
   assert.ok(ease.includes('data-ease-filter=""><span>전체</span> <b>5</b>'));
   for (const id of ['ready', 'prep', 'paste', 'dev', 'unknown']) {
     assert.ok(ease.includes(`data-ease-filter="${id}"><span>${testConfig().easeById[id].tag}</span> <b>1</b>`), `${id}: 이름과 개수`);
@@ -161,11 +163,13 @@ test('첫 화면: 설계서 3.2의 순서대로 들어 있습니다', async () =
   assert.ok(!home.includes('<article class="card tool-card'));
   assert.equal((home.match(/<li class="row tool-row" data-item /g) || []).length, 5);
   assert.match(home, /<a class="btn btn-line" href="\/day\/2026-12-26\/">어제 것 보기<\/a>/);
-  // 맨 위 고정 줄: 운영자가 고른 것. 없는 저장소는 건너뛰고, 거르기에서는 뺍니다.
-  const pinned = home.match(/<div class="board__pinned" data-pinned>[\s\S]*?<\/div>/)[0];
-  assert.equal((pinned.match(/<li class="row tool-row">/g) || []).length, 2);
-  assert.match(pinned, /표를 올리기만 하면 되어 처음 써 보기에 쉽습니다\./, '고른 까닭을 적습니다');
-  assert.ok(!pinned.includes('nobody--nothing') && !pinned.includes('data-item'));
+  // 오늘의 베스트: 운영자가 고른 것 먼저(고른 까닭과 함께). 없는 저장소는 건너뛰고, 거르기와 섞지 않습니다.
+  const best = home.match(/<ul class="best__list">[\s\S]*?<\/ul>/)[0];
+  const tiles4 = (best.match(/<li class="best__item">/g) || []).length;
+  assert.ok(tiles4 >= 2 && tiles4 <= 4);
+  assert.equal((best.match(/<svg class="art /g) || []).length, tiles4, '칸마다 그림이 있습니다');
+  assert.match(best, /표를 올리기만 하면 되어 처음 써 보기에 쉽습니다\./, '고른 까닭을 적습니다');
+  assert.ok(!best.includes('nobody--nothing') && !best.includes('data-item'));
   assert.ok(!home.includes('추천'), '순위나 고른 것을 추천이라고 부르지 않습니다');
   // 상황별 모음: 항목이 없는 모음(회의록·문서 정리)은 감춤
   const tiles = home.match(/<div class="tiles">[\s\S]*?<\/div>/)[0];
@@ -200,8 +204,10 @@ test('첫 화면: 뼈대 확인(제목 하나, id 겹침 없음, 이름표가 �
       if (href.startsWith('#')) assert.ok(ids.includes(href.slice(1)), `${href} 가 가리키는 곳이 없습니다`);
       else assert.match(href, /^\/(?!\/)/, `사이트 안 주소여야 합니다: ${href}`);
     }
-    for (const b of doc.querySelectorAll('button')) assert.equal(b.getAttribute('type'), 'button');
-    assert.equal(doc.querySelectorAll('img, iframe, object, embed, form').length, 0);
+    for (const b of doc.querySelectorAll('button').filter((el) => !el.closest('.site-search'))) assert.equal(b.getAttribute('type'), 'button');
+    assert.equal(doc.querySelectorAll('img, iframe, object, embed').length, 0);
+    // 폼은 우리 찾기 화면으로 가는 검색창 하나뿐입니다.
+    assert.deepEqual(doc.querySelectorAll('form').map((el) => [el.getAttribute('action'), el.getAttribute('method')]), [['/search/', 'get']]);
     // 여는 태그와 닫는 태그의 수가 맞는지(반쯤 닫힌 태그가 없는지)
     for (const tag of ['section', 'article', 'div', 'ul', 'ol', 'li', 'p', 'a', 'span', 'details', 'nav', 'h2', 'h3', 'button', 'label']) {
       const open = (text.match(new RegExp(`<${tag}[\\s>]`, 'g')) || []).length;
@@ -287,7 +293,7 @@ test('미리보기 빌드: 띠와 초안 표시가 있고, 출시 뒤여도 모�
   const home = files['index.html'];
   assert.match(home, /미리보기: 검수 전 초안이 섞여 있습니다\. 공개 사이트에는 보이지 않습니다/);
   assert.ok(home.includes(DRAFT_MARK));
-  assert.match(home, /초안표식ZZZ<\/span><span class="tag tag-draft">초안<\/span>/, '제목 바로 뒤에 초안 표시');
+  assert.match(home, /초안표식ZZZ<\/span><\/span>[\s\S]{0,600}?<span class="tool-row__marks"><span class="tag tag-draft">초안<\/span><\/span>/, '줄마다 초안 표시(제목이 길어도 잘리지 않는 자리)');
   assert.equal((home.match(/<li class="row tool-row is-draft" data-item /g) || []).length, 1);
   assert.match(home, /<span class="tag-mini tag-mini--soft">가칭<\/span>/);
   for (const [name, text] of htmlFiles(files)) {
@@ -311,7 +317,8 @@ test('data/repos 가 비어 있어도 빌드가 되고, 사실만으로 첫 화�
   assert.match(home, /기록이 쌓이는 중입니다/);
   assert.equal((home.match(/<li class="row tool-row/g) || []).length, 5);
   assert.match(home, /<span class="tool-row__name">Acme\/sheet-helper<\/span>/);
-  assert.ok(!home.includes('data-pinned'), '먼저 보여 줄 것이 없으면 고정 줄을 만들지 않습니다');
+  assert.ok(!home.includes('best__list'), '글이 있는 것이 없으면 베스트를 만들지 않습니다');
+  assert.match(files['404.html'], /<div class="page-head"><h1 class="page-title">화면을 찾을 수 없습니다<\/h1>/);
   assert.ok(!home.includes('상황별 모음'), '항목이 없으면 모음 구역을 감춥니다');
   assert.ok(!home.includes('어제 것 보기'), '어제 기록이 없으면 단추를 감춥니다');
   assert.ok(!home.includes('<article class="card tool-card'));
@@ -368,7 +375,7 @@ test('첫 화면: 돈 내지 않고 되는 것이 하나도 없으면 스위치 
   const home = files['index.html'];
   assert.ok(!home.includes('data-free-switch') && !home.includes('data-list-empty="free"'));
   assert.ok(home.includes(`<p class="note">${NONE}</p>`));
-  const counts = home.match(/<div class="tabs"[^>]*>[\s\S]*?<\/div>/)[0];
+  const counts = home.match(/<div class="ease-pick"[^>]*>[\s\S]*?<\/div>/)[0];
   assert.ok(!counts.includes('data-ease-filter="ready"') && !counts.includes('<b>0</b>'));
   assert.match(counts, /data-ease-filter="prep"[\s\S]*?<b>2<\/b>/);
   // 미리보기가 아닌 가짜 자료에는 해당하는 것이 있으므로 이 문장이 없습니다.
@@ -380,7 +387,7 @@ test('첫 화면: 돈 내지 않고 되는 것이 하나도 없으면 스위치 
 
 test('첫 화면: 같은 뜻의 단추와 문구를 두 번 두지 않습니다', async () => {
   const main = (await buildFixture()).files['index.html'].match(/<main[\s\S]*<\/main>/)[0];
-  assert.equal((main.match(/href="\/guide\/"/g) || []).length, 1, '안내로 가는 링크는 맨 위에 한 번');
+  assert.equal((main.match(/href="\/guide\/"/g) || []).length, 1, '안내로 가는 링크는 목록 맨 위에 한 번');
   assert.equal((main.match(/쉬운 정도일 뿐, 안전 표시가 아닙니다/g) || []).length, 1, '목록 바로 아래에 한 번');
   assert.match(main, /별은 개발자가 누르는 관심 표시입니다\. 순서는 GitHub Trending 화면에 나온 그대로입니다\./);
 });

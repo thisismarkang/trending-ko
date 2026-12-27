@@ -242,6 +242,7 @@
     const howto = c.howto && typeof c.howto === 'object' ? c.howto : null;
     return {
       koName: str(c.koName),
+      headline: str(c.headline),
       what: str(c.what),
       hasExample: !!(c.example && typeof c.example === 'object'),
       example: { taskId: str(c.example?.taskId), before: str(c.example?.before), after: str(c.example?.after), hurdle: str(c.example?.hurdle) },
@@ -268,6 +269,7 @@
     const f = state.form;
     const changes = {
       koName: f.koName,
+      headline: f.headline,
       what: f.what,
       useCases: f.useCases.map((u) => ({ taskId: u.taskId, text: u.text })),
       cautions: [...f.cautions],
@@ -472,6 +474,7 @@
 
     box.append(
       field({ path: 'koName', label: '한국어 이름', limit: lim.koName, get: () => f.koName, set: (v) => (f.koName = v) }),
+      field({ path: 'headline', label: '목록에 나오는 제목(쓰면 무엇이 되는지)', limit: lim.headline, get: () => f.headline, set: (v) => (f.headline = v) }),
       field({ path: 'what', label: '무엇을 해 주는지 한 문장', limit: lim.what, multiline: true, get: () => f.what, set: (v) => (f.what = v) }),
     );
 

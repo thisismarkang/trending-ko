@@ -166,7 +166,7 @@ test('순위: 일부 기록(partial)이면 설명을 그대로 보여 주고, �
   assert.equal(rows[0].querySelector('.tool-row__name').text, '엑셀 표 정리 도우미');
   assert.equal(rows[0].querySelector('.tool-row__orig').text, 'Acme/sheet-helper');
   assert.equal(rows[2].querySelector('.tool-row__name').text, 'DevCorp/core-lib');
-  assert.equal(rows[2].querySelector('.tool-row__orig'), null);
+  assert.match(rows[2].querySelector('.tool-row__orig').text, /^A low-level parsing library/, '한국어 이름이 없으면 원문 설명');
   // 쉬운 정도 딱지와 늘어난 수
   assert.match(rows[0].innerHTML, /ease-tag--ready[\s\S]*바로 됨/);
   assert.match(rows[2].innerHTML, /ease-tag--dev[\s\S]*개발자용/);
@@ -836,8 +836,8 @@ test('모든 목록 화면: 뼈대가 맞습니다(제목 하나, id 겹침 없�
         if (href.startsWith('#')) assert.ok(ids.includes(href.slice(1)), `${where}: ${href} 가 가리키는 곳이 없습니다`);
         else assert.match(href, /^\/(?!\/)/, `${where}: 사이트 안 주소여야 합니다: ${href}`);
       }
-      for (const b of doc.querySelectorAll('button')) assert.equal(b.getAttribute('type'), 'button', where);
-      assert.equal(doc.querySelectorAll('img, iframe, object, embed, form').length, 0, where);
+      for (const b of doc.querySelectorAll('button').filter((el) => !el.closest('.site-search'))) assert.equal(b.getAttribute('type'), 'button', where);
+      assert.equal(doc.querySelectorAll('img, iframe, object, embed, form:not(.site-search)').length, 0, where);
       for (const tag of tags) {
         const open = count(p.html, new RegExp(`<${tag}[\\s>]`, 'g'));
         const close = count(p.html, new RegExp(`</${tag}>`, 'g'));
@@ -878,11 +878,11 @@ test('보통 빌드에는 초안이 한 글자도 없고, 미리보기에는 표
   });
   const today = get(rankPages(load({ root, drafts: true })), '/rank/today/').html;
   assert.match(today, /<li class="row tool-row is-draft rank-item"[^>]*data-slug="newbie--draft-tool"/);
-  assert.match(today, /긴 문서 요약기 초안표식ZZZ<\/span><span class="tag tag-draft">초안<\/span><\/span><span class="tool-row__orig">newbie\/draft-tool<\/span>/);
+  assert.match(today, /긴 문서 요약기 초안표식ZZZ<\/span><\/span> <span class="tool-row__orig">newbie\/draft-tool<\/span>[\s\S]{0,400}?<span class="tag tag-draft">초안<\/span>/);
   // 같은 자료의 보통 빌드에서는 원래 이름만 나옵니다.
   const normal = get(rankPages(load({ root })), '/rank/today/').html;
   assert.ok(!normal.includes(DRAFT_MARK));
-  assert.match(normal, /<span class="tool-row__name">newbie\/draft-tool<\/span><\/span><\/span>/);
+  assert.match(normal, /<span class="tool-row__name">newbie\/draft-tool<\/span><\/span>/);
 });
 
 test('꾸밈 파일 lists.css: base.css 의 색 변수만 쓰고, 바깥 것을 부르지 않습니다', () => {

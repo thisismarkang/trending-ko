@@ -58,6 +58,7 @@ export function sampleDraft(fullName = 'acme/meeting-buddy', over = {}) {
     slug,
     fullName,
     koName: '회의록 정리 도우미',
+    headline: '녹취 글을 넣으면 회의록이 나옵니다',
     what: '회의 녹취 글을 넣으면 한 장짜리 회의록과 할 일 목록으로 정리해 줍니다.',
     example: { taskId: 'meeting-notes', before: '지금은 녹취 글을 다시 읽으며 회의록을 직접 씁니다', after: '녹취 글만 올려 요약과 할 일 목록을 받아 봅니다', hurdle: 'Claude 계정이 있어야 합니다' },
     tasks: [{ id: 'meeting-notes', quote: 'turns raw meeting transcripts into clean meeting notes with action items' }],

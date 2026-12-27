@@ -31,6 +31,7 @@ import { copyNeedsManual } from '../../pipeline/ops/download-command.mjs';
  */
 export const LIMITS = Object.freeze({
   koName: 30,
+  headline: 36,
   what: 90,
   sentence: 160,
   find: 60,
@@ -60,7 +61,7 @@ const FALLBACK_FORBIDDEN = [
   { word: '최고의', re: /최고의/ },
 ];
 
-const EDITABLE_KEYS = ['koName', 'what', 'example', 'overview', 'useCases', 'cautions', 'howto', 'operatorNote', 'review'];
+const EDITABLE_KEYS = ['koName', 'headline', 'what', 'example', 'overview', 'useCases', 'cautions', 'howto', 'operatorNote', 'review'];
 const EXAMPLE_KEYS = ['taskId', 'before', 'after', 'hurdle'];
 const EXAMPLE_TEXT_KEYS = ['before', 'after', 'hurdle'];
 const OVERVIEW_KEYS = ['what', 'who', 'prep'];
@@ -257,6 +258,7 @@ function textFields(draft) {
   const out = [];
   const add = (p, label, value, limit) => out.push({ path: p, label, value, limit });
   add('koName', '한국어 이름', draft.koName, LIMITS.koName);
+  add('headline', '목록에 나오는 제목', draft.headline, LIMITS.headline);
   add('what', '무엇을 해 주는지 한 문장', draft.what, LIMITS.what);
   if (isPlainObject(draft.example)) {
     add('example.before', '직무 예시의 "지금 하는 방식"', draft.example.before, LIMITS.sentence);
@@ -433,7 +435,7 @@ export function applyChanges(draft, changes, config) {
     for (const k of Object.keys(obj)) if (!allowed.includes(k)) add(`${field}.${k.slice(0, 40)}`, `검수실에서 고칠 수 없는 칸입니다: ${field}.${k.slice(0, 40)}`);
   };
 
-  for (const key of ['koName', 'what', 'operatorNote']) {
+  for (const key of ['koName', 'headline', 'what', 'operatorNote']) {
     if (key in changes) {
       const v = str(key, changes[key]);
       if (v !== null) next[key] = v;

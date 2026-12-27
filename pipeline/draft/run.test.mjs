@@ -45,7 +45,7 @@ test('정상 답: 검사를 통과한 초안을 계약 2.5 모양으로 content/
     assert.equal(r.ok, true);
     assert.match(r.summary, /초안 1개 씀/);
     const d = readJson(draftPath);
-    assert.deepEqual(Object.keys(d), ['slug', 'fullName', 'koName', 'what', 'example', 'tasks', 'overview', 'useCases', 'cautions', 'howto', 'translation', 'operatorNote', 'ai', 'review']);
+    assert.deepEqual(Object.keys(d), ['slug', 'fullName', 'koName', 'headline', 'what', 'example', 'tasks', 'overview', 'useCases', 'cautions', 'howto', 'translation', 'operatorNote', 'ai', 'review']);
     assert.equal(d.slug, SLUG);
     assert.equal(d.fullName, 'acme/meeting-buddy');
     assert.equal(d.koName, '회의록 정리 도우미');

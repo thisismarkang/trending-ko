@@ -79,7 +79,7 @@ test('첫 화면: 새로 더한 것 6개까지 주제 이름과 함께 보이고
   const doc = parse(home);
   const rows = doc.querySelectorAll('.topics .tool-row');
   assert.deepEqual(rows.map((r) => r.querySelector('.tool-row__name').text), ['도구 t0', '도구 t1', '도구 t2', '도구 t3', '도구 t4', '도구 t5']);
-  assert.equal(rows[0].querySelector('.tool-row__job').text, 'PDF 편집·전자서명');
+  assert.equal(rows[0].querySelector('.tool-row__cat').text, '[PDF 편집·전자서명]');
   assert.ok(rows.every((r) => !r.hasAttribute('data-item')));
   assert.equal(doc.querySelectorAll('#today-all [data-item]').length, 5);
   assert.equal(doc.querySelector('.topics .row-more').getAttribute('href'), '/topics/');

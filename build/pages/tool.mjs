@@ -143,7 +143,7 @@ function headBlock(tool, ctx) {
 ${easeNote({ ctx, withGuideLink: true })}
 <h1 class="page-title">${tool.name}</h1>
 <p class="tool-head__orig">${c?.koName ? html`<span class="orig-text">${tool.fullName}</span>` : ''}<span class="tag-mini">비공식 안내</span></p>
-${what ? html`<p class="tool-head__what">${what}</p>\n` : ''}${howto ? html`<p class="tool-head__where">${[where, minutesText(howto)].filter(Boolean).join(' · ')}</p>\n` : ''}<div class="tool-head__actions">${firstButton(tool)}<a class="btn btn-line" href="${tool.url}" target="_blank" rel="noopener noreferrer">GitHub 원문 보기${notEnglish(text(tool.description)) ? '' : '(대부분 영어)'}</a>${shareButtons(tool, { ctx })}</div>
+${tool.headline !== tool.name ? html`<p class="tool-head__headline">${tool.headline}</p>\n` : ''}${what ? html`<p class="tool-head__what">${what}</p>\n` : ''}${howto ? html`<p class="tool-head__where">${[where, minutesText(howto)].filter(Boolean).join(' · ')}</p>\n` : ''}<div class="tool-head__actions">${firstButton(tool)}<a class="btn btn-line" href="${tool.url}" target="_blank" rel="noopener noreferrer">GitHub 원문 보기${notEnglish(text(tool.description)) ? '' : '(대부분 영어)'}</a>${shareButtons(tool, { ctx })}</div>
 <p class="note">만든 사람이나 GitHub가 쓴 글이 아니라, 이 사이트가 따로 정리한 안내입니다.</p>
 ${stats ? html`<p class="tool-head__stats">${stats}</p>` : ''}
 ${isExpanded(tool) && text(tool.repo.expand.label) ? html`<p class="tool-head__stats">Trending이 아니라 업무 주제로 찾은 도구입니다: ${text(tool.repo.expand.label)}</p>\n` : ''}${jobLabels.length ? html`<p class="tool-head__stats">이런 일에: ${jobLabels.join(', ')}</p>` : ''}

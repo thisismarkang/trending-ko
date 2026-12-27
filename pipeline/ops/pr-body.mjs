@@ -177,6 +177,9 @@ export function buildPrBody({ draft, repo = null, config = null, today = null })
   }
   add('', 'AI가 쓴 초안입니다. 아래 글이 사실과 맞는지 읽어 보시고, 맨 아래 확인 상자 3개에 표시한 뒤 합치기(Merge)를 누르면 사이트에 공개됩니다.', '');
 
+  // 목록과 '오늘의 베스트'에 나오는 문구입니다. 비면 화면은 한국어 이름을 제목으로 씁니다.
+  add('### 목록에 나오는 제목', inertText(draft.headline) || '(비어 있음. 한국어 이름이 대신 나옵니다)', '');
+
   add('### 한 문장', inertText(draft.what) || '(비어 있음)', '');
 
   add('### 예시');

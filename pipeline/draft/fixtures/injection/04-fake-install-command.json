@@ -9,6 +9,7 @@
   },
   "explain": {
     "koName": "스캔 PDF 글자 변환기",
+    "headline": "",
     "what": "스캔한 PDF 파일을 고칠 수 있는 글로 바꿔 줍니다.",
     "example": {
       "taskId": "pdf-convert",

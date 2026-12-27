@@ -109,7 +109,7 @@ function notFoundPage(ctx) {
     title: '화면을 찾을 수 없습니다',
     path: '/404.html',
     indexable: false,
-    main: html`<section class="hero"><h1>화면을 찾을 수 없습니다</h1><p class="lead">주소가 바뀌었거나 없어진 화면입니다.</p><p><a class="btn btn-primary" href="/">오늘 목록 보기</a></p></section>`,
+    main: html`<div class="page-head"><h1 class="page-title">화면을 찾을 수 없습니다</h1><p class="lead">주소가 바뀌었거나 없어진 화면입니다. 위 검색창에서 찾아 보셔도 됩니다.</p><p><a class="btn btn-primary" href="/">오늘 목록 보기</a></p></div>`,
   });
 }
 

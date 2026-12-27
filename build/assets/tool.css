@@ -7,6 +7,7 @@
 .tool-head { gap: 10px; }
 .tool-head__badges { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
 .tool-head__orig { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 14px; color: var(--ink-soft); }
+.tool-head__headline { font-size: 17px; line-height: 1.5; font-weight: 700; }
 .tool-head__what { font-size: 16px; line-height: 1.6; }
 .tool-head__where { font-size: 15px; line-height: 1.6; font-weight: 700; }
 .tool-head__stats { font-size: 14px; line-height: 1.6; color: var(--ink-soft); }

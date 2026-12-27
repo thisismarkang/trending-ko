@@ -2,6 +2,7 @@
   "slug": "thysrael--horizon",
   "fullName": "Thysrael/Horizon",
   "koName": "AI 맞춤 뉴스 브리핑 도구",
+  "headline": "읽을 뉴스를 AI가 골라 영어·중국어로 정리해 줍니다",
   "what": "뉴스와 게시판의 새 글을 AI가 모으고 골라서, 영어와 중국어 일일 브리핑으로 정리해 줍니다.",
   "example": {
     "taskId": "web-research",

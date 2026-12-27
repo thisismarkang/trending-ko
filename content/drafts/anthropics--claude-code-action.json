@@ -2,6 +2,7 @@
   "slug": "anthropics--claude-code-action",
   "fullName": "anthropics/claude-code-action",
   "koName": "GitHub 코드 작업용 Claude 도우미",
+  "headline": "GitHub에서 Claude를 불러 코드를 고치게 합니다",
   "what": "개발자가 GitHub(코드를 모아 두는 곳)에서 Claude를 부르면 질문에 답하고 코드를 고쳐 주는 도구입니다.",
   "example": {
     "taskId": "",

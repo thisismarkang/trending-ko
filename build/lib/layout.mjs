@@ -126,7 +126,7 @@ ${robots}${verify}<link rel="canonical" href="${canonical}">
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary">
 <meta name="format-detection" content="telephone=no">
-<meta name="theme-color" content="#FFFFFF">
+<meta name="theme-color" content="#1C2A86">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="${site.name} 새 글" href="/rss.xml">
 <link rel="stylesheet" href="${assetUrl('/assets/base.css', ctx)}">
@@ -138,12 +138,16 @@ ${drafts ? html`<p class="preview-band" role="note">${PREVIEW_NOTICE}</p>` : ''}
 <div class="site-header__in">
 <a class="logo" href="/">${site.name}</a>
 <span class="tag-mini">비공식</span>${drafts && site.nameIsProvisional ? html`<span class="tag-mini tag-mini--soft">가칭</span>` : ''}
+<form class="site-search" action="/search/" method="get" role="search">
+<input type="search" name="q" aria-label="낱말로 도구 찾기" placeholder="낱말로 도구 찾기" maxlength="60" autocomplete="off" enterkeyhint="search">
+<button type="submit" aria-label="찾기"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></button>
+</form>
 <details class="site-menu" data-menu>
 <summary><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>메뉴</span></summary>
 <nav class="site-menu__panel" aria-label="전체 메뉴"><ul>${menuItems}</ul></nav>
 </details>
-<nav class="site-nav" aria-label="위쪽 메뉴"><ul>${menuItems}</ul></nav>
 </div>
+<nav class="site-nav" aria-label="위쪽 메뉴"><ul>${menuItems}</ul></nav>
 </header>
 ${asHtml(banner)}<main id="main" class="wrap${width === 'wide' || width === 'list' ? ` wrap--${width}` : ''}" tabindex="-1">
 ${asHtml(main)}

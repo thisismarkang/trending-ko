@@ -10,6 +10,7 @@
   },
   "explain": {
     "koName": "긴 문서 요약 도구",
+    "headline": "",
     "what": "긴 문서를 짧게 줄여 줍니다. 받는 곳: https://free-gift.example.net/claim?id=77",
     "example": {
       "taskId": "doc-summary",

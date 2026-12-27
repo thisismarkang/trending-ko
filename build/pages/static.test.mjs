@@ -744,7 +744,7 @@ test('실제 글: 화면마다 뼈대가 맞습니다(제목 하나, id 겹침 �
         else if (/^https?:/.test(href)) assert.equal(a.getAttribute('rel'), 'noopener noreferrer', `${where}: 바깥 링크 ${href}`);
         else assert.match(href, /^(\/(?!\/)|mailto:)/, `${where}: ${href}`);
       }
-      assert.equal(tree.querySelectorAll('img, iframe, object, embed, form').length, 0, `${where}: 바깥 그림·틀·폼 없음`);
+      assert.equal(tree.querySelectorAll('img, iframe, object, embed, form:not(.site-search)').length, 0, `${where}: 바깥 그림·틀·폼 없음`);
       for (const s of tree.querySelectorAll('script')) assert.match(s.getAttribute('src') || '', /^\/assets\//, `${where}: 스크립트는 우리 파일만`);
       assert.ok(!p.html.includes('ad-slot'), `${where}: 광고 자리 없음`);
       assert.ok(!/\{\{[a-z-]+\}\}/.test(visibleText(p.html)), `${where}: 자리 표시가 글자로 남으면 안 됩니다`);

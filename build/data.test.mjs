@@ -6,7 +6,6 @@ import path from 'node:path';
 import os from 'node:os';
 import { fileURLToPath } from 'node:url';
 import {
-  easyFirst,
   loadSiteData,
   builtinEffectiveEase,
   collectionTools,
@@ -324,13 +323,6 @@ test('사이트 주소: --base 가 설정보다 먼저이고, 끝의 / 는 뗍�
   const ctx = loadSiteData({ root: FIXTURE_ROOT, config: testConfig(), base: 'https://example.test/', now: NOW });
   assert.equal(ctx.base, 'https://example.test');
   assert.throws(() => loadSiteData({ root: FIXTURE_ROOT, config: testConfig(), base: 'javascript:alert(1)', now: NOW }), /사이트 주소/);
-});
-
-test('쉬운 것 먼저: 바로 → 준비물 → 명령 순서이고, 같은 단계에서는 쓸 일감이 있는 것이 앞입니다', () => {
-  const t = (slug, ease, taskIds, starsToday) => ({ slug, ease, taskIds, today: { starsToday } });
-  const list = [t('dev', 'dev', [], 9999), t('paste', 'paste', ['email'], 900), t('prep-plain', 'prep', [], 800), t('prep-task', 'prep', ['email'], 10), t('ready', 'ready', [], 1)];
-  assert.deepEqual(easyFirst(list).map((x) => x.slug), ['ready', 'prep-task', 'prep-plain', 'paste', 'dev']);
-  assert.equal(list[0].slug, 'dev', '받은 목록의 순서는 바꾸지 않습니다');
 });
 
 test('삭제 요청(config/blocked.json): all 은 어디에도 안 나오고, translation 은 번역만 내려가며, 잘못 적은 줄은 오류입니다', () => {

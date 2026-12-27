@@ -43,6 +43,7 @@ export function assembleDraft({ slug, fullName, tasks, explain, translation = nu
     slug,
     fullName,
     koName: oneLine(e.koName),
+    headline: oneLine(e.headline),
     what: oneLine(e.what),
     example: normalizeExample(e.example),
     tasks: tasks.map((t) => ({ id: t.id, quote: t.quote })),

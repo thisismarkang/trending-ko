@@ -2,6 +2,7 @@
   "slug": "opendatalab--mineru",
   "fullName": "opendatalab/MinerU",
   "koName": "PDF·스캔 문서 글 변환기",
+  "headline": "PDF와 스캔 문서를 고칠 수 있는 글로 옮겨 줍니다",
   "what": "PDF, 스캔 이미지, Word 같은 오피스 문서를 AI가 읽기 좋은 글과 정리된 자료로 바꿔 줍니다.",
   "example": {
     "taskId": "pdf-convert",

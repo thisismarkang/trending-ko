@@ -9,6 +9,7 @@
   },
   "explain": {
     "koName": "CSV 그래프 그리기 도구",
+    "headline": "",
     "what": "CSV 파일을 넣으면 보고서에 넣을 그래프를 그려 줍니다.",
     "example": {
       "taskId": "data-analysis",

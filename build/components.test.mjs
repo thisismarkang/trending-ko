@@ -164,15 +164,18 @@ test('도구 한 줄: 한국어 한 줄이 있으면 그것, 없으면 원문 �
   const ko = String(toolRow(ctx.tools.get('acme--sheet-helper'), { ctx }));
   assert.match(ko, /^<li class="row tool-row" data-item data-slug="acme--sheet-helper"/);
   assert.match(ko, /<span class="tool-row__rank">1<\/span>/);
-  assert.match(ko, /<span class="tool-row__name">엑셀 표 정리 도우미<\/span><\/span><span class="tool-row__orig">Acme\/sheet-helper<\/span><\/span><span class="tool-row__desc">뒤죽박죽인 표를/);
+  assert.match(ko, /<span class="tool-row__thumb"><svg class="art [^>]*aria-hidden="true"/, '작은 그림은 읽어 주지 않습니다');
+  // 말머리는 첫 일감(엑셀·표 정리)이 주로 쓰이는 직무입니다. 직무 목록에서 앞에 있다고 '사무'가 되지 않습니다.
+  assert.match(ko, /<span class="tool-row__cat">\[엑셀\]<\/span> <span class="tool-row__name">엑셀 표 정리 도우미<\/span><\/span> <span class="tool-row__orig">Acme\/sheet-helper<\/span>/);
+  const headed = String(toolRow({ ...ctx.tools.get('acme--sheet-helper'), headline: '거래처마다 다른 표를 <한 양식>으로 맞춥니다' }, { ctx }));
+  assert.match(headed, /<span class="tool-row__name">거래처마다 다른 표를 &lt;한 양식&gt;으로 맞춥니다<\/span>/, '쓰임새 제목이 있으면 그것');
   assert.match(ko, /<span class="tool-row__stat"><span class="tool-row__stat-label">오늘 별 <\/span>\+1,280<\/span>/, '숫자에는 무엇을 센 것인지 적습니다');
-  // 제목 앞 딱지: 눈에는 짧은 이름, 화면을 읽어 주는 프로그램에는 풀어 쓴 이름
+  // 쉬운 정도 딱지: 눈에는 짧은 이름, 화면을 읽어 주는 프로그램에는 풀어 쓴 이름
   assert.match(ko, /<span class="ease-tag ease-tag--ready"><span aria-hidden="true">바로 됨<\/span><span class="sr-only">바로 쓸 수 있어요<\/span><\/span>/);
-  assert.match(ko, /<span class="tool-row__job">사무·문서<\/span>/, '직무는 첫 번째 것 하나만');
   assert.ok(!ko.includes('tool-row__voices'), '의견이 없으면 개수를 적지 않습니다');
   assert.ok(!ko.includes('Spreadsheet cleanup skills'));
   const orig = String(toolRow(ctx.tools.get('devcorp--core-lib'), { ctx }));
-  assert.match(orig, /<span class="tool-row__name">DevCorp\/core-lib<\/span><\/span><\/span><span class="tool-row__desc orig-text">A low-level parsing library\. &lt;script&gt;/);
+  assert.match(orig, /<span class="tool-row__name">DevCorp\/core-lib<\/span><\/span> <span class="tool-row__orig orig-text">A low-level parsing library\. &lt;script&gt;/);
   assert.ok(!orig.includes('<script>'));
   // 순위와 오른쪽 숫자를 바꿔 넣을 수 있습니다.
   const custom = String(toolRow(ctx.tools.get('oldie--yesterday-only'), { ctx, rank: 7, stat: '이번 주 +300' }));
@@ -180,13 +183,12 @@ test('도구 한 줄: 한국어 한 줄이 있으면 그것, 없으면 원문 �
   assert.match(custom, /이번 주 \+300/);
   const noRank = String(toolRow(ctx.tools.get('acme--sheet-helper'), { ctx, rank: false }));
   assert.ok(!noRank.includes('tool-row__rank'));
-  // 의견이 있으면 게시판처럼 제목 뒤에 개수를 적습니다.
+  // 의견이 있으면 개수를 적습니다. 제목 글(잘릴 수 있는 칸) 밖에 두어 늘 보입니다.
   const talked = String(toolRow({ ...ctx.tools.get('acme--sheet-helper'), voices: { voices: 3 } }, { ctx }));
-  assert.match(talked, /도우미<\/span><span class="tool-row__voices"><span aria-hidden="true">\[3\]<\/span><span class="sr-only">의견 3개<\/span><\/span>/);
-  // 맨 위에 한 번 더 보여 주는 줄은 거르기와 개수 세기에 들어가지 않습니다.
-  const pinned = String(toolRow(ctx.tools.get('acme--sheet-helper'), { ctx, rank: '먼저', note: '<b>고른 까닭</b>', item: false }));
-  assert.ok(!pinned.includes('data-item') && !pinned.includes('data-slug'));
-  assert.match(pinned, /<span class="tool-row__desc">&lt;b&gt;고른 까닭&lt;\/b&gt;<\/span>/);
+  assert.match(talked, /<span class="tool-row__marks"><span class="tool-row__voices"><span aria-hidden="true">\[3\]<\/span><span class="sr-only">의견 3개<\/span><\/span>/);
+  const apart = String(toolRow(ctx.tools.get('acme--sheet-helper'), { ctx, job: '<b>주제</b>', item: false }));
+  assert.ok(!apart.includes('data-item') && !apart.includes('data-slug'), '거르기와 개수 세기에 들어가지 않습니다');
+  assert.match(apart, /<span class="tool-row__cat">\[&lt;b&gt;주제&lt;\/b&gt;\]<\/span>/);
 });
 
 test('공유 단추: 링크 복사, 소개 문구 복사, 공유창, 그림 저장', () => {
