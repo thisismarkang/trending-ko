@@ -305,7 +305,7 @@ test('화면: 목록과 고른 초안이 그려지고, 바깥에서 온 글은 �
   const { $, detail } = room;
 
   assert.equal($('summary-line').textContent, '오늘 볼 초안 1건 · 승인됨 0건');
-  assert.equal($('site-name').textContent, '오늘의 일도구');
+  assert.equal($('site-name').textContent, '모두의도구');
   const item = $('draft-list').querySelector('.draft-item');
   assert.ok(item.textContent.includes('오늘 2위'));
   assert.ok(item.textContent.includes('SNS·블로그 글쓰기'));

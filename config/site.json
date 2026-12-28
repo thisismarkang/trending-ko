@@ -1,6 +1,6 @@
 {
-  "name": "오늘의 일도구",
-  "nameIsProvisional": true,
+  "name": "모두의도구",
+  "nameIsProvisional": false,
   "tagline": "오늘 뜬 도구, 내 일에 쓸 수 있을까?",
   "description": "전 세계 개발자가 공개한 프로그램과 AI 도구 가운데 오늘 관심이 많이 몰린 것을 모아, 무엇에 쓰고 무엇이 필요한지 쉬운 한국어로 적어 둡니다.",
   "url": "http://localhost:4321",

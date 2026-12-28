@@ -76,7 +76,7 @@ export function fakeConfig(siteOverrides = {}) {
     ],
   };
   const licenses = { plain: { MIT: '누구나 자유롭게 쓰고 고치고 나눌 수 있습니다.', none: '이용 조건이 적혀 있지 않습니다.' }, fallbackPlain: '이용 조건이 따로 정해져 있습니다.' };
-  const site = { name: '오늘의 일도구', url: 'https://tools.example.kr', launched: true, ads: { enabled: true }, ...siteOverrides };
+  const site = { name: '모두의도구', url: 'https://tools.example.kr', launched: true, ads: { enabled: true }, ...siteOverrides };
   return {
     site,
     jobs,

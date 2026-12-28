@@ -294,12 +294,12 @@ test('겉틀: 기본 뼈대, 메뉴, 하단 탭 4개, 바닥글 고지', () => {
   const out = page({ ctx, title: '순위', description: '설명 <b>', path: '/rank/', activeTab: 'rank', main: html`<p id="body-mark">본문</p>` });
   assert.match(out, /^<!doctype html>\n<html lang="ko">/);
   assert.match(out, /<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">/);
-  assert.match(out, /<title>순위 · 오늘의 일도구<\/title>/);
+  assert.match(out, /<title>순위 · 모두의도구<\/title>/);
   assert.match(out, /<meta name="description" content="설명 &lt;b&gt;">/);
   assert.match(out, /<link rel="canonical" href="https:\/\/example\.test\/rank\/">/);
-  assert.match(out, /<meta property="og:title" content="순위 · 오늘의 일도구">/);
+  assert.match(out, /<meta property="og:title" content="순위 · 모두의도구">/);
   assert.match(out, /<meta property="og:url" content="https:\/\/example\.test\/rank\/">/);
-  assert.match(out, /<a class="logo" href="\/">오늘의 일도구<\/a>\n<span class="tag-mini">비공식<\/span>/);
+  assert.match(out, /<a class="logo" href="\/">모두의도구<\/a>\n<span class="tag-mini">비공식<\/span>/);
   for (const label of ['오늘', '쉬운 것만', '순위', '처음이세요', '판정 규칙', '소개', '문의']) assert.ok(out.includes(`>${label}</a>`), `메뉴에 ${label}`);
   const tabbar = out.match(/<nav class="tabbar"[\s\S]*?<\/nav>/)[0];
   assert.equal((tabbar.match(/<a /g) || []).length, 4);
@@ -319,7 +319,7 @@ test('겉틀: 기본 뼈대, 메뉴, 하단 탭 4개, 바닥글 고지', () => {
   const banded = page({ ctx, title: 'a', path: '/a/', main: html`<p id="m">본문</p>`, banner: html`<p class="top-band"><a href="/">오늘 목록 보기</a></p>` });
   assert.ok(banded.indexOf('</header>') < banded.indexOf('class="top-band"') && banded.indexOf('class="top-band"') < banded.indexOf('<main'));
   // 홈처럼 제목을 비우면 사이트 이름과 한 줄 소개
-  assert.match(page({ ctx, path: '/', main: '' }), /<title>오늘의 일도구 — 오늘 뜬 도구, 내 일에 쓸 수 있을까\?<\/title>/);
+  assert.match(page({ ctx, path: '/', main: '' }), /<title>모두의도구 — 오늘 뜬 도구, 내 일에 쓸 수 있을까\?<\/title>/);
 });
 
 test('겉틀: 출시 전이거나 indexable 이 아니면 noindex', () => {
@@ -335,7 +335,7 @@ test('겉틀: 출시 전이거나 indexable 이 아니면 noindex', () => {
 });
 
 test('겉틀: 미리보기에는 맨 위 띠와 "가칭"이 붙고, 항상 noindex', () => {
-  const ctx = load({ drafts: true, site: { launched: true } });
+  const ctx = load({ drafts: true, site: { launched: true, nameIsProvisional: true } });
   const out = page({ ctx, title: 'a', path: '/a/', indexable: true, main: '' });
   assert.ok(out.includes(`<p class="preview-band" role="note">${PREVIEW_NOTICE}</p>`));
   assert.equal(PREVIEW_NOTICE, '미리보기: 검수 전 초안이 섞여 있습니다. 공개 사이트에는 보이지 않습니다.');

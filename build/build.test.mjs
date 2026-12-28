@@ -288,7 +288,7 @@ test('출시 뒤에도 승인된 글이 하나도 없으면 첫 화면은 noinde
 });
 
 test('미리보기 빌드: 띠와 초안 표시가 있고, 출시 뒤여도 모두 noindex', async () => {
-  const { result, files } = await buildFixture({ drafts: true, site: { launched: true } });
+  const { result, files } = await buildFixture({ drafts: true, site: { launched: true, nameIsProvisional: true } });
   assert.equal(result.summary, '화면 2개를 만들었습니다(검색에 여는 화면 0개). 미리보기 빌드입니다.');
   const home = files['index.html'];
   assert.match(home, /미리보기: 검수 전 초안이 섞여 있습니다\. 공개 사이트에는 보이지 않습니다/);

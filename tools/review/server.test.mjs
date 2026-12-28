@@ -120,7 +120,7 @@ test('GET /api/state: 무작위 값이 있어야 목록을 준다', async (t) =>
   assert.equal(ok.status, 200);
   assert.equal(ok.json.summary.drafts, 1);
   assert.equal(ok.json.drafts[0].slug, SLUG);
-  assert.equal(ok.json.site.name, '오늘의 일도구');
+  assert.equal(ok.json.site.name, '모두의도구');
   assert.deepEqual(ok.json.approved, []);
 });
 

@@ -1,8 +1,8 @@
 // Cloudflare 에 사이트를 올리는 설정입니다. 프로그램 없이 만들어진 파일(dist/)만 올립니다.
 // 칸 이름은 2026-12-27에 developers.cloudflare.com 의 "Static Site Generation"과 "Configuration" 문서에서 확인했습니다.
 {
-  // Cloudflare 안에서의 이름이자 처음 주소의 앞부분입니다: https://trending-ko.<내 계정 이름>.workers.dev
-  "name": "trending-ko",
+  // Cloudflare 안에서의 이름이자 처음 주소의 앞부분입니다: https://modudogu.<내 계정 이름>.workers.dev
+  "name": "modudogu",
   // 산 도메인을 붙일 때는 이 줄 아래에 더합니다(대시보드에서만 붙이지 않고 여기에 적습니다):
   //   "routes": [{ "pattern": "내도메인.com", "custom_domain": true }],
   "compatibility_date": "2026-12-25",
