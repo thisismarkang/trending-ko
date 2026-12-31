@@ -93,7 +93,7 @@
     "provider": "file"
   },
   "review": {
-    "status": "draft",
+    "status": "approved",
     "approvedAt": null,
     "checked": {
       "what": false,
