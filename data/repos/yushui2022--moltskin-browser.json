@@ -1,0 +1,87 @@
+{
+  "slug": "yushui2022--moltskin-browser",
+  "fullName": "yushui2022/Moltskin-Browser",
+  "url": "https://github.com/yushui2022/Moltskin-Browser",
+  "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+  "homepage": "https://moltskin.org/zh/",
+  "topics": [
+    "ai-agent",
+    "anti-detect-browser",
+    "browser-automation",
+    "claude-code",
+    "fingerprint-browser",
+    "mcp",
+    "mcp-server",
+    "multi-profile"
+  ],
+  "language": "Python",
+  "license": {
+    "spdx": "MIT",
+    "name": "MIT License",
+    "translateAllowed": true,
+    "reason": "",
+    "plain": "누구나 자유롭게 쓰고 고치고 나눌 수 있습니다. 나눌 때는 저작권 표시와 이용 조건 글을 함께 넣어야 합니다."
+  },
+  "createdAt": "2026-10-25T15:39:06Z",
+  "pushedAt": "2026-12-31T00:56:01Z",
+  "ageDays": 66,
+  "isFork": false,
+  "parentFullName": null,
+  "ownerType": "User",
+  "ownerLogin": "yushui2022",
+  "repoId": 1433352633,
+  "archived": false,
+  "defaultBranch": "main",
+  "starsTotal": 2823,
+  "forks": 427,
+  "readme": {
+    "found": true,
+    "path": "README.md",
+    "bytes": 18206,
+    "sha256": "705f95f8218a1bcfa8f5a9aaf413b9301e9a0711d0653bb4937ccca3f50a76e7",
+    "fetchedAt": "2026-12-31T10:19:50+09:00"
+  },
+  "signals": {
+    "kind": "mcp-server",
+    "hasSkillMd": true,
+    "hasPluginManifest": false,
+    "webDemoUrl": "",
+    "installers": [
+      "exe",
+      "dmg",
+      "deb"
+    ],
+    "executableFiles": [],
+    "commandBlocks": 5,
+    "pipeToShell": false,
+    "requiresApiKey": false,
+    "mentionsPaidPlan": false,
+    "needsCoding": true
+  },
+  "ease": {
+    "level": "dev",
+    "ruleIds": [
+      "E4-3"
+    ],
+    "candidateReady": false
+  },
+  "prerequisites": [
+    "api-key-optional",
+    "terminal",
+    "coding"
+  ],
+  "checks": [],
+  "trending": {
+    "firstSeen": "2026-12-31",
+    "lastSeen": "2026-12-31",
+    "daysSeen": 1,
+    "streak": 1
+  },
+  "status": {
+    "exists": true,
+    "lastCheckedAt": "2026-12-31T10:19:25+09:00",
+    "installGuideHidden": false,
+    "hideReason": ""
+  },
+  "updatedAt": "2026-12-31T10:19:50+09:00"
+}

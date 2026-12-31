@@ -1,0 +1,81 @@
+{
+  "slug": "pbakaus--impeccable",
+  "fullName": "pbakaus/impeccable",
+  "url": "https://github.com/pbakaus/impeccable",
+  "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+  "homepage": "https://impeccable.style",
+  "topics": [
+    "agent-skills",
+    "ai",
+    "anti-slop",
+    "design",
+    "slop"
+  ],
+  "language": "Rust",
+  "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache License 2.0",
+    "translateAllowed": true,
+    "reason": "",
+    "plain": "누구나 자유롭게 쓰고 고치고 나눌 수 있습니다. 나눌 때는 이용 조건 글과 저작권 표시, 알림 글(NOTICE 파일이 있을 때)을 함께 넣고, 고쳤으면 고쳤다고 밝혀야 합니다."
+  },
+  "createdAt": "2025-11-16T01:52:04Z",
+  "pushedAt": "2026-12-29T15:40:39Z",
+  "ageDays": 410,
+  "isFork": false,
+  "parentFullName": null,
+  "ownerType": "User",
+  "ownerLogin": "pbakaus",
+  "repoId": 1097346685,
+  "archived": false,
+  "defaultBranch": "main",
+  "starsTotal": 134029,
+  "forks": 8205,
+  "readme": {
+    "found": true,
+    "path": "README.md",
+    "bytes": 20803,
+    "sha256": "b859ab6a3828cbc3c5f194a18c21aaf06504227ccacd94a717db975e5f37b748",
+    "fetchedAt": "2026-12-31T10:19:50+09:00"
+  },
+  "signals": {
+    "kind": "library",
+    "hasSkillMd": true,
+    "hasPluginManifest": true,
+    "webDemoUrl": "https://impeccable.style",
+    "installers": [
+      "exe"
+    ],
+    "executableFiles": [],
+    "commandBlocks": 12,
+    "pipeToShell": false,
+    "requiresApiKey": false,
+    "mentionsPaidPlan": false,
+    "needsCoding": false
+  },
+  "ease": {
+    "level": "dev",
+    "ruleIds": [
+      "E4-1"
+    ],
+    "candidateReady": false
+  },
+  "prerequisites": [
+    "terminal",
+    "coding"
+  ],
+  "checks": [],
+  "trending": {
+    "firstSeen": "2026-12-31",
+    "lastSeen": "2026-12-31",
+    "daysSeen": 1,
+    "streak": 1
+  },
+  "status": {
+    "exists": true,
+    "lastCheckedAt": "2026-12-31T10:19:21+09:00",
+    "installGuideHidden": false,
+    "hideReason": ""
+  },
+  "updatedAt": "2026-12-31T10:19:50+09:00"
+}

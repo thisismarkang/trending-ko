@@ -14,8 +14,8 @@
     "plain": "누구나 자유롭게 쓰고 고치고 나눌 수 있습니다. 나눌 때는 저작권 표시와 이용 조건 글을 함께 넣어야 합니다."
   },
   "createdAt": "2026-03-22T13:46:04Z",
-  "pushedAt": "2026-12-26T18:03:21Z",
-  "ageDays": 280,
+  "pushedAt": "2026-12-30T17:08:01Z",
+  "ageDays": 284,
   "isFork": false,
   "parentFullName": null,
   "ownerType": "User",
@@ -23,14 +23,14 @@
   "repoId": 1188718672,
   "archived": false,
   "defaultBranch": "main",
-  "starsTotal": 9327,
-  "forks": 1419,
+  "starsTotal": 9890,
+  "forks": 1494,
   "readme": {
     "found": true,
     "path": "README.md",
-    "bytes": 9000,
-    "sha256": "c8c651d0efcadf49d3c42fb7da127968f5770df8f2ad3d35f5569729a8b7060b",
-    "fetchedAt": "2026-12-27T19:35:05+09:00"
+    "bytes": 9185,
+    "sha256": "d8b26c70bf1c687c14e0340fa2ad3cc5172367eb690191e4d982ce09ed41758e",
+    "fetchedAt": "2026-12-31T10:19:50+09:00"
   },
   "signals": {
     "kind": "library",
@@ -39,7 +39,7 @@
     "webDemoUrl": "",
     "installers": [],
     "executableFiles": [],
-    "commandBlocks": 13,
+    "commandBlocks": 14,
     "pipeToShell": false,
     "requiresApiKey": false,
     "mentionsPaidPlan": false,
@@ -66,9 +66,9 @@
   },
   "status": {
     "exists": true,
-    "lastCheckedAt": "2026-12-27T11:13:15+09:00",
+    "lastCheckedAt": "2026-12-31T10:19:43+09:00",
     "installGuideHidden": false,
     "hideReason": ""
   },
-  "updatedAt": "2026-12-27T19:35:05+09:00"
+  "updatedAt": "2026-12-31T10:19:50+09:00"
 }

@@ -1,0 +1,115 @@
+{
+  "slug": "zackriya-solutions--meetily",
+  "fullName": "Zackriya-Solutions/meetily",
+  "url": "https://github.com/Zackriya-Solutions/meetily",
+  "description": "Privacy-first AI meeting note taker for Windows, macOS and Linux. Free, open source (MIT). On-device Whisper/Parakeet transcription and speaker diarization, no meeting bot. Open-source alternative to Granola, Otter and Fireflies. https://meetily.ai",
+  "homepage": "https://meetily.ai",
+  "topics": [
+    "ai",
+    "ai-meeting-assistant",
+    "llm",
+    "local-ai",
+    "mac",
+    "meeting-minutes",
+    "meeting-notes",
+    "offline-first",
+    "ollama",
+    "parakeet",
+    "privacy-focused",
+    "privacy-tools",
+    "rust",
+    "self-hosted",
+    "sortformer",
+    "speech-to-text",
+    "transcription",
+    "whisper",
+    "whisper-cpp",
+    "windows"
+  ],
+  "language": "Rust",
+  "license": {
+    "spdx": "MIT",
+    "name": "MIT License",
+    "translateAllowed": true,
+    "reason": "",
+    "plain": "누구나 자유롭게 쓰고 고치고 나눌 수 있습니다. 나눌 때는 저작권 표시와 이용 조건 글을 함께 넣어야 합니다."
+  },
+  "createdAt": "2024-12-26T12:52:14Z",
+  "pushedAt": "2026-12-30T10:05:21Z",
+  "ageDays": 735,
+  "isFork": false,
+  "parentFullName": null,
+  "ownerType": "Organization",
+  "ownerLogin": "Zackriya-Solutions",
+  "repoId": 908589694,
+  "archived": false,
+  "defaultBranch": "main",
+  "starsTotal": 33873,
+  "forks": 3745,
+  "readme": {
+    "found": true,
+    "path": "README.md",
+    "bytes": 15553,
+    "sha256": "4fa298426525953bbf261b8b4b166418fcae87033f7048104b90da94ce3a2015",
+    "fetchedAt": "2026-12-31T10:19:50+09:00"
+  },
+  "signals": {
+    "kind": "desktop-app",
+    "hasSkillMd": false,
+    "hasPluginManifest": false,
+    "webDemoUrl": "",
+    "installers": [
+      "exe",
+      "msi",
+      "dmg",
+      "appimage",
+      "deb"
+    ],
+    "executableFiles": [
+      "frontend/vs_buildtools.exe"
+    ],
+    "commandBlocks": 5,
+    "pipeToShell": true,
+    "requiresApiKey": false,
+    "mentionsPaidPlan": false,
+    "needsCoding": false
+  },
+  "ease": {
+    "level": "prep",
+    "ruleIds": [
+      "E2-3"
+    ],
+    "candidateReady": false
+  },
+  "prerequisites": [
+    "install-program"
+  ],
+  "checks": [
+    {
+      "id": "pipe-to-shell",
+      "text": "인터넷에서 받은 것을 바로 실행하는 명령이 설명서에 있습니다."
+    },
+    {
+      "id": "executables",
+      "text": "설치 파일(.exe, .msi, .dmg, .appimage, .deb)을 내려받아 실행하는 방식입니다."
+    }
+  ],
+  "trending": {
+    "firstSeen": null,
+    "lastSeen": null,
+    "daysSeen": 0,
+    "streak": 0
+  },
+  "status": {
+    "exists": true,
+    "lastCheckedAt": "2026-12-31T10:19:50+09:00",
+    "installGuideHidden": false,
+    "hideReason": ""
+  },
+  "updatedAt": "2026-12-31T10:19:50+09:00",
+  "expand": {
+    "topic": "speech-to-text",
+    "label": "회의록·받아쓰기",
+    "addedAt": "2026-12-31"
+  }
+}

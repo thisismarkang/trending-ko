@@ -1,0 +1,107 @@
+{
+  "slug": "coreyhaines31--marketingskills",
+  "fullName": "coreyhaines31/marketingskills",
+  "url": "https://github.com/coreyhaines31/marketingskills",
+  "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+  "homepage": "https://marketing-skills.com",
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "ai-seo",
+    "claude",
+    "claude-code",
+    "claude-code-plugin",
+    "claude-skills",
+    "codex",
+    "content-marketing",
+    "conversion-rate-optimization",
+    "copywriting",
+    "cursor",
+    "email-marketing",
+    "generative-engine-optimization",
+    "growth-marketing",
+    "marketing",
+    "marketing-automation",
+    "saas-marketing",
+    "seo",
+    "skill-md"
+  ],
+  "language": "JavaScript",
+  "license": {
+    "spdx": "MIT",
+    "name": "MIT License",
+    "translateAllowed": true,
+    "reason": "",
+    "plain": "누구나 자유롭게 쓰고 고치고 나눌 수 있습니다. 나눌 때는 저작권 표시와 이용 조건 글을 함께 넣어야 합니다."
+  },
+  "createdAt": "2026-01-15T19:45:23Z",
+  "pushedAt": "2026-12-29T08:53:44Z",
+  "ageDays": 349,
+  "isFork": false,
+  "parentFullName": null,
+  "ownerType": "User",
+  "ownerLogin": "coreyhaines31",
+  "repoId": 1135212071,
+  "archived": false,
+  "defaultBranch": "main",
+  "starsTotal": 69940,
+  "forks": 10484,
+  "readme": {
+    "found": true,
+    "path": "README.md",
+    "bytes": 27923,
+    "sha256": "10bb094ad9101174845bc50750f84d3bf3621fa6cc0f312b0edc13e23cfb6976",
+    "fetchedAt": "2026-12-31T10:19:50+09:00"
+  },
+  "signals": {
+    "kind": "claude-skill",
+    "hasSkillMd": true,
+    "hasPluginManifest": true,
+    "webDemoUrl": "",
+    "installers": [],
+    "executableFiles": [
+      "skills/ai-seo/scripts/check-ai-crawlers.mjs",
+      "skills/conversion-tracking/scripts/build_recipe.py",
+      "skills/conversion-tracking/scripts/check_recipes.py",
+      "skills/cro/scripts/screen-counts.mjs",
+      "skills/reverse-engineer-marketing/scripts/teardown.mjs"
+    ],
+    "commandBlocks": 14,
+    "pipeToShell": false,
+    "requiresApiKey": false,
+    "mentionsPaidPlan": false,
+    "needsCoding": false
+  },
+  "ease": {
+    "level": "paste",
+    "ruleIds": [
+      "E3-2"
+    ],
+    "candidateReady": false
+  },
+  "prerequisites": [
+    "claude-paid",
+    "claude-code",
+    "terminal",
+    "other-account-optional"
+  ],
+  "checks": [
+    {
+      "id": "executables",
+      "text": "이 스킬에는 스크립트(실행되는 파일) 5개가 들어 있어, 쓰는 동안 Claude가 그 파일을 실행할 수 있습니다."
+    }
+  ],
+  "trending": {
+    "firstSeen": "2026-12-31",
+    "lastSeen": "2026-12-31",
+    "daysSeen": 1,
+    "streak": 1
+  },
+  "status": {
+    "exists": true,
+    "lastCheckedAt": "2026-12-31T10:19:22+09:00",
+    "installGuideHidden": false,
+    "hideReason": ""
+  },
+  "updatedAt": "2026-12-31T10:19:50+09:00"
+}

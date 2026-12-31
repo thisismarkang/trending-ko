@@ -14,8 +14,8 @@
     "plain": "누구나 자유롭게 쓰고 고치고 나눌 수 있습니다. 나눌 때는 저작권 표시와 이용 조건 글을 함께 넣어야 합니다."
   },
   "createdAt": "2025-12-23T14:04:45Z",
-  "pushedAt": "2026-12-26T21:10:08Z",
-  "ageDays": 369,
+  "pushedAt": "2026-12-28T15:27:28Z",
+  "ageDays": 373,
   "isFork": false,
   "parentFullName": null,
   "ownerType": "User",
@@ -23,24 +23,24 @@
   "repoId": 1121759870,
   "archived": false,
   "defaultBranch": "main",
-  "starsTotal": 12982,
-  "forks": 1190,
+  "starsTotal": 16117,
+  "forks": 1493,
   "readme": {
     "found": true,
     "path": "README.md",
-    "bytes": 28255,
-    "sha256": "47ffb815b263536ab66b2001497988a7d75b6302943d4368f0fe6c4db6e97074",
-    "fetchedAt": "2026-12-27T19:35:05+09:00"
+    "bytes": 1905,
+    "sha256": "53c6bd8c36bfbb50c51a64d3eee769c40b3154957b86d56855603a72295f5450",
+    "fetchedAt": "2026-12-31T10:19:50+09:00"
   },
   "signals": {
     "kind": "library",
     "hasSkillMd": true,
     "hasPluginManifest": false,
-    "webDemoUrl": "",
+    "webDemoUrl": "https://reverseapi.dev",
     "installers": [],
     "executableFiles": [],
-    "commandBlocks": 16,
-    "pipeToShell": true,
+    "commandBlocks": 1,
+    "pipeToShell": false,
     "requiresApiKey": false,
     "mentionsPaidPlan": false,
     "needsCoding": false
@@ -53,16 +53,10 @@
     "candidateReady": false
   },
   "prerequisites": [
-    "ai-access",
     "terminal",
     "coding"
   ],
-  "checks": [
-    {
-      "id": "pipe-to-shell",
-      "text": "인터넷에서 받은 것을 바로 실행하는 명령이 설명서에 있습니다."
-    }
-  ],
+  "checks": [],
   "trending": {
     "firstSeen": "2026-12-27",
     "lastSeen": "2026-12-27",
@@ -71,9 +65,9 @@
   },
   "status": {
     "exists": true,
-    "lastCheckedAt": "2026-12-27T11:13:00+09:00",
+    "lastCheckedAt": "2026-12-31T10:19:42+09:00",
     "installGuideHidden": false,
     "hideReason": ""
   },
-  "updatedAt": "2026-12-27T19:35:05+09:00"
+  "updatedAt": "2026-12-31T10:19:50+09:00"
 }

@@ -35,8 +35,8 @@
     "plain": "누구나 자유롭게 쓰고 고치고 나눌 수 있습니다. 나눌 때는 이용 조건 글과 저작권 표시, 알림 글(NOTICE 파일이 있을 때)을 함께 넣고, 고쳤으면 고쳤다고 밝혀야 합니다."
   },
   "createdAt": "2026-04-23T14:11:31Z",
-  "pushedAt": "2026-12-27T02:13:03Z",
-  "ageDays": 248,
+  "pushedAt": "2026-12-31T00:24:59Z",
+  "ageDays": 252,
   "isFork": false,
   "parentFullName": null,
   "ownerType": "Organization",
@@ -44,14 +44,14 @@
   "repoId": 1219087723,
   "archived": false,
   "defaultBranch": "main",
-  "starsTotal": 6515,
-  "forks": 802,
+  "starsTotal": 8222,
+  "forks": 843,
   "readme": {
     "found": true,
     "path": "README.md",
     "bytes": 37493,
     "sha256": "b4b5cd757aef51c2a3aab5d6851d31478a79ac864528f46086913a91827882e7",
-    "fetchedAt": "2026-12-27T19:35:05+09:00"
+    "fetchedAt": "2026-12-31T10:19:50+09:00"
   },
   "signals": {
     "kind": "library",
@@ -88,9 +88,9 @@
   },
   "status": {
     "exists": true,
-    "lastCheckedAt": "2026-12-27T11:13:07+09:00",
+    "lastCheckedAt": "2026-12-31T10:19:39+09:00",
     "installGuideHidden": false,
     "hideReason": ""
   },
-  "updatedAt": "2026-12-27T19:35:05+09:00"
+  "updatedAt": "2026-12-31T10:19:50+09:00"
 }

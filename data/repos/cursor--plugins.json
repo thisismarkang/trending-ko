@@ -1,0 +1,101 @@
+{
+  "slug": "cursor--plugins",
+  "fullName": "cursor/plugins",
+  "url": "https://github.com/cursor/plugins",
+  "description": "Cursor plugin specification and official plugins",
+  "homepage": "",
+  "topics": [],
+  "language": "TypeScript",
+  "license": {
+    "spdx": null,
+    "name": "",
+    "translateAllowed": false,
+    "reason": "이용 조건(라이선스)이 적혀 있지 않아 설명서 전문을 번역하지 않습니다.",
+    "plain": "이용 조건(라이선스)이 적혀 있지 않습니다. 써도 된다는 허락이 없는 상태입니다. 가져다 쓰거나 고치려면 만든 사람에게 먼저 물어보세요."
+  },
+  "createdAt": "2026-01-23T01:57:42Z",
+  "pushedAt": "2026-12-31T01:12:41Z",
+  "ageDays": 342,
+  "isFork": false,
+  "parentFullName": null,
+  "ownerType": "Organization",
+  "ownerLogin": "cursor",
+  "repoId": 1140229822,
+  "archived": false,
+  "defaultBranch": "main",
+  "starsTotal": 32718,
+  "forks": 3456,
+  "readme": {
+    "found": true,
+    "path": "README.md",
+    "bytes": 172666,
+    "sha256": "8290931b845470d342b61fc0672b29fbc00b7947dc2aad7533e3a66e3d9cd6af",
+    "fetchedAt": "2026-12-31T10:19:50+09:00"
+  },
+  "signals": {
+    "kind": "claude-plugin",
+    "hasSkillMd": true,
+    "hasPluginManifest": true,
+    "webDemoUrl": "",
+    "installers": [],
+    "executableFiles": [
+      "harness/pstack/claude-code/skills/poteto-mode/scripts/worktree-audit.sh",
+      "harness/pstack/claude-code/skills/show-me-your-work/scripts/log.sh",
+      "harness/pstack/claude-code/skills/poteto-mode/scripts/bootstrap.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/ir.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/janitor.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/kill.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/pipeline.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/run.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/statechart.ts",
+      "harness/pstack/claude-code/skills/statechart/scripts/worker.ts",
+      "orchestrate/skills/orchestrate/scripts/cli.ts",
+      "orchestrate/skills/orchestrate/scripts/errors.ts",
+      "orchestrate/skills/orchestrate/scripts/measurements.ts",
+      "orchestrate/skills/orchestrate/scripts/models.ts",
+      "orchestrate/skills/orchestrate/scripts/schemas.ts"
+    ],
+    "commandBlocks": 2,
+    "pipeToShell": false,
+    "requiresApiKey": false,
+    "mentionsPaidPlan": true,
+    "needsCoding": false
+  },
+  "ease": {
+    "level": "paste",
+    "ruleIds": [
+      "E3-1"
+    ],
+    "candidateReady": false
+  },
+  "prerequisites": [
+    "claude-paid",
+    "paid-plan",
+    "api-key-optional",
+    "terminal",
+    "other-account"
+  ],
+  "checks": [
+    {
+      "id": "no-license",
+      "text": "이용 조건(라이선스)이 적혀 있지 않습니다."
+    },
+    {
+      "id": "executables",
+      "text": "이 플러그인에는 스크립트(실행되는 파일) 15개가 들어 있어, 쓰는 동안 Claude가 그 파일을 실행할 수 있습니다."
+    }
+  ],
+  "trending": {
+    "firstSeen": "2026-12-31",
+    "lastSeen": "2026-12-31",
+    "daysSeen": 1,
+    "streak": 1
+  },
+  "status": {
+    "exists": true,
+    "lastCheckedAt": "2026-12-31T10:19:19+09:00",
+    "installGuideHidden": false,
+    "hideReason": ""
+  },
+  "updatedAt": "2026-12-31T10:19:50+09:00"
+}

@@ -1,0 +1,97 @@
+{
+  "slug": "nousresearch--hermes-agent",
+  "fullName": "NousResearch/hermes-agent",
+  "url": "https://github.com/NousResearch/hermes-agent",
+  "description": "The agent that grows with you",
+  "homepage": "https://hermesagent.com",
+  "topics": [
+    "ai",
+    "ai-agent",
+    "ai-agents",
+    "anthropic",
+    "chatgpt",
+    "claude",
+    "claude-code",
+    "codex",
+    "hermes",
+    "hermes-agent",
+    "llm",
+    "nous-research",
+    "openai"
+  ],
+  "language": "Python",
+  "license": {
+    "spdx": "NOASSERTION",
+    "name": "Other",
+    "translateAllowed": false,
+    "reason": "이용 조건이 표준 형식이 아니라서 설명서 전문을 번역하지 않습니다.",
+    "plain": "이용 조건이 표준 형식이 아니라서 자동으로 읽지 못했습니다. 쓰기 전에 원문을 확인하세요."
+  },
+  "createdAt": "2025-07-22T22:22:28Z",
+  "pushedAt": "2026-12-31T01:18:21Z",
+  "ageDays": 526,
+  "isFork": false,
+  "parentFullName": null,
+  "ownerType": "Organization",
+  "ownerLogin": "NousResearch",
+  "repoId": 1024554267,
+  "archived": false,
+  "defaultBranch": "main",
+  "starsTotal": 278237,
+  "forks": 63953,
+  "readme": {
+    "found": true,
+    "path": "README.md",
+    "bytes": 18027,
+    "sha256": "cd99e3f2de890879bf5ffc2bf68dc9b7998373d5e30173c1576d098bee9165da",
+    "fetchedAt": "2026-12-31T10:19:50+09:00"
+  },
+  "signals": {
+    "kind": "unknown",
+    "hasSkillMd": true,
+    "hasPluginManifest": false,
+    "webDemoUrl": "",
+    "installers": [],
+    "executableFiles": [],
+    "commandBlocks": 7,
+    "pipeToShell": true,
+    "requiresApiKey": false,
+    "mentionsPaidPlan": false,
+    "needsCoding": false
+  },
+  "ease": {
+    "level": "paste",
+    "ruleIds": [
+      "E3-4"
+    ],
+    "candidateReady": false
+  },
+  "prerequisites": [
+    "api-key-optional",
+    "terminal",
+    "other-account"
+  ],
+  "checks": [
+    {
+      "id": "nonstandard-license",
+      "text": "이용 조건(라이선스)이 표준 형식이 아니라서 자동으로 읽지 못했습니다."
+    },
+    {
+      "id": "pipe-to-shell",
+      "text": "인터넷에서 받은 것을 바로 실행하는 명령이 설명서에 있습니다."
+    }
+  ],
+  "trending": {
+    "firstSeen": "2026-12-31",
+    "lastSeen": "2026-12-31",
+    "daysSeen": 1,
+    "streak": 1
+  },
+  "status": {
+    "exists": true,
+    "lastCheckedAt": "2026-12-31T10:19:25+09:00",
+    "installGuideHidden": false,
+    "hideReason": ""
+  },
+  "updatedAt": "2026-12-31T10:19:50+09:00"
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "mattpocock--skills",
+  "fullName": "mattpocock/skills",
+  "url": "https://github.com/mattpocock/skills",
+  "description": "Skills for Real Engineers. Straight from my .agents directory.",
+  "homepage": "https://aihero.dev/skills",
+  "topics": [],
+  "language": "Shell",
+  "license": {
+    "spdx": "MIT",
+    "name": "MIT License",
+    "translateAllowed": true,
+    "reason": "",
+    "plain": "누구나 자유롭게 쓰고 고치고 나눌 수 있습니다. 나눌 때는 저작권 표시와 이용 조건 글을 함께 넣어야 합니다."
+  },
+  "createdAt": "2026-02-03T11:15:53Z",
+  "pushedAt": "2026-12-28T16:13:44Z",
+  "ageDays": 331,
+  "isFork": false,
+  "parentFullName": null,
+  "ownerType": "User",
+  "ownerLogin": "mattpocock",
+  "repoId": 1148788086,
+  "archived": false,
+  "defaultBranch": "main",
+  "starsTotal": 362413,
+  "forks": 30644,
+  "readme": {
+    "found": true,
+    "path": "README.md",
+    "bytes": 16737,
+    "sha256": "de0a26b5b6420a38a0cd028f63bc3e0ab253d1178d299e9b0b1c74b3e23fa5a3",
+    "fetchedAt": "2026-12-31T10:19:50+09:00"
+  },
+  "signals": {
+    "kind": "claude-skill",
+    "hasSkillMd": true,
+    "hasPluginManifest": true,
+    "webDemoUrl": "",
+    "installers": [],
+    "executableFiles": [
+      "skills/engineering/diagnosing-bugs/scripts/hitl-loop.template.sh",
+      "skills/engineering/wizard/template.sh",
+      "skills/misc/git-guardrails-claude-code/scripts/block-dangerous-git.sh"
+    ],
+    "commandBlocks": 7,
+    "pipeToShell": false,
+    "requiresApiKey": false,
+    "mentionsPaidPlan": false,
+    "needsCoding": false
+  },
+  "ease": {
+    "level": "paste",
+    "ruleIds": [
+      "E3-2"
+    ],
+    "candidateReady": false
+  },
+  "prerequisites": [
+    "claude-paid",
+    "claude-code",
+    "terminal",
+    "other-account"
+  ],
+  "checks": [
+    {
+      "id": "executables",
+      "text": "이 스킬에는 스크립트(실행되는 파일) 3개가 들어 있어, 쓰는 동안 Claude가 그 파일을 실행할 수 있습니다."
+    }
+  ],
+  "trending": {
+    "firstSeen": "2026-12-31",
+    "lastSeen": "2026-12-31",
+    "daysSeen": 1,
+    "streak": 1
+  },
+  "status": {
+    "exists": true,
+    "lastCheckedAt": "2026-12-31T10:19:20+09:00",
+    "installGuideHidden": false,
+    "hideReason": ""
+  },
+  "updatedAt": "2026-12-31T10:19:50+09:00"
+}

@@ -24,8 +24,8 @@
     "plain": "누구나 자유롭게 쓰고 고치고 나눌 수 있습니다. 나눌 때는 저작권 표시와 이용 조건 글을 함께 넣어야 합니다."
   },
   "createdAt": "2026-04-23T20:52:52Z",
-  "pushedAt": "2026-12-26T01:12:57Z",
-  "ageDays": 247,
+  "pushedAt": "2026-12-29T21:19:52Z",
+  "ageDays": 251,
   "isFork": false,
   "parentFullName": null,
   "ownerType": "User",
@@ -33,14 +33,14 @@
   "repoId": 1219400421,
   "archived": false,
   "defaultBranch": "main",
-  "starsTotal": 8079,
-  "forks": 771,
+  "starsTotal": 14804,
+  "forks": 1190,
   "readme": {
     "found": true,
     "path": "README.md",
-    "bytes": 87458,
-    "sha256": "f2cc19bcf65af3573ff5e0c8c8aace8c8f50fa5d5554739a4b3e4ed8b8248f14",
-    "fetchedAt": "2026-12-27T19:35:05+09:00"
+    "bytes": 22604,
+    "sha256": "864a3e1c1b3b59f3335eed67452543eefefa320732b4c385f3706f65201091ab",
+    "fetchedAt": "2026-12-31T10:19:50+09:00"
   },
   "signals": {
     "kind": "claude-skill",
@@ -70,10 +70,10 @@
       "skills/generate2dmap/scripts/edit_locality_check.py",
       "skills/generate2dmap/scripts/export_godot.py"
     ],
-    "commandBlocks": 14,
+    "commandBlocks": 2,
     "pipeToShell": false,
     "requiresApiKey": false,
-    "mentionsPaidPlan": false,
+    "mentionsPaidPlan": true,
     "needsCoding": false
   },
   "ease": {
@@ -86,6 +86,7 @@
   "prerequisites": [
     "claude-paid",
     "claude-code",
+    "paid-plan",
     "ai-access",
     "terminal"
   ],
@@ -97,15 +98,15 @@
   ],
   "trending": {
     "firstSeen": "2026-12-27",
-    "lastSeen": "2026-12-27",
-    "daysSeen": 1,
+    "lastSeen": "2026-12-31",
+    "daysSeen": 2,
     "streak": 1
   },
   "status": {
     "exists": true,
-    "lastCheckedAt": "2026-12-27T11:12:56+09:00",
+    "lastCheckedAt": "2026-12-31T10:19:20+09:00",
     "installGuideHidden": false,
     "hideReason": ""
   },
-  "updatedAt": "2026-12-27T19:35:05+09:00"
+  "updatedAt": "2026-12-31T10:19:50+09:00"
 }

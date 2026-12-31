@@ -1,7 +1,8 @@
 {
   "slug": "anthropics--claude-code-action",
   "daily": {
-    "2026-12-27": 11021
+    "2026-12-27": 11021,
+    "2026-12-31": 11320
   },
   "history": {
     "source": "api",

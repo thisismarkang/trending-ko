@@ -9,6 +9,7 @@
     "document-analysis",
     "docx",
     "extract-data",
+    "iwork",
     "layout-analysis",
     "ocr",
     "parser",
@@ -20,6 +21,7 @@
     "pdf-parser",
     "pptx",
     "python",
+    "wps",
     "xlsx"
   ],
   "language": "Python",
@@ -31,8 +33,8 @@
     "plain": "이용 조건이 표준 형식이 아니라서 자동으로 읽지 못했습니다. 쓰기 전에 원문을 확인하세요."
   },
   "createdAt": "2024-02-29T08:52:34Z",
-  "pushedAt": "2026-12-27T00:38:19Z",
-  "ageDays": 1032,
+  "pushedAt": "2026-12-31T00:35:16Z",
+  "ageDays": 1036,
   "isFork": false,
   "parentFullName": null,
   "ownerType": "Organization",
@@ -40,14 +42,14 @@
   "repoId": 765083837,
   "archived": false,
   "defaultBranch": "master",
-  "starsTotal": 86380,
-  "forks": 7069,
+  "starsTotal": 89747,
+  "forks": 7229,
   "readme": {
     "found": true,
     "path": "README.md",
-    "bytes": 29464,
-    "sha256": "7352ea368fddeceaf4b57d2214caf823081596fed9ee4c4f67740f05dea2ce50",
-    "fetchedAt": "2026-12-27T19:35:05+09:00"
+    "bytes": 29837,
+    "sha256": "50aa0fbd65ee7427c59a83e51e77722df115131aa53ea8fbf9e2fdadc0213bfb",
+    "fetchedAt": "2026-12-31T10:19:50+09:00"
   },
   "signals": {
     "kind": "web-app",
@@ -78,15 +80,15 @@
   ],
   "trending": {
     "firstSeen": "2026-12-27",
-    "lastSeen": "2026-12-27",
-    "daysSeen": 1,
+    "lastSeen": "2026-12-31",
+    "daysSeen": 2,
     "streak": 1
   },
   "status": {
     "exists": true,
-    "lastCheckedAt": "2026-12-27T11:13:13+09:00",
+    "lastCheckedAt": "2026-12-31T10:19:23+09:00",
     "installGuideHidden": false,
     "hideReason": ""
   },
-  "updatedAt": "2026-12-27T19:35:05+09:00"
+  "updatedAt": "2026-12-31T10:19:50+09:00"
 }

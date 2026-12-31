@@ -1,0 +1,88 @@
+{
+  "slug": "openbmb--voxcpm",
+  "fullName": "OpenBMB/VoxCPM",
+  "url": "https://github.com/OpenBMB/VoxCPM",
+  "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+  "homepage": "https://voxcpm.com",
+  "topics": [
+    "audio",
+    "deeplearning",
+    "minicpm",
+    "multilingual",
+    "python",
+    "pytorch",
+    "speech",
+    "speech-synthesis",
+    "text-to-speech",
+    "tts",
+    "tts-model",
+    "voice-cloning",
+    "voice-design",
+    "voxcpm"
+  ],
+  "language": "Python",
+  "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache License 2.0",
+    "translateAllowed": true,
+    "reason": "",
+    "plain": "누구나 자유롭게 쓰고 고치고 나눌 수 있습니다. 나눌 때는 이용 조건 글과 저작권 표시, 알림 글(NOTICE 파일이 있을 때)을 함께 넣고, 고쳤으면 고쳤다고 밝혀야 합니다."
+  },
+  "createdAt": "2025-09-16T03:41:49Z",
+  "pushedAt": "2026-11-09T07:36:59Z",
+  "ageDays": 471,
+  "isFork": false,
+  "parentFullName": null,
+  "ownerType": "Organization",
+  "ownerLogin": "OpenBMB",
+  "repoId": 1057664813,
+  "archived": false,
+  "defaultBranch": "main",
+  "starsTotal": 46727,
+  "forks": 5288,
+  "readme": {
+    "found": true,
+    "path": "README.md",
+    "bytes": 42337,
+    "sha256": "823003ba8b67b44610ec5029bf5231b18c5cd299f0210d7936a34fc2791a76ac",
+    "fetchedAt": "2026-12-31T10:19:50+09:00"
+  },
+  "signals": {
+    "kind": "library",
+    "hasSkillMd": false,
+    "hasPluginManifest": false,
+    "webDemoUrl": "https://huggingface.co/spaces/OpenBMB/VoxCPM-Demo",
+    "installers": [],
+    "executableFiles": [],
+    "commandBlocks": 11,
+    "pipeToShell": false,
+    "requiresApiKey": false,
+    "mentionsPaidPlan": false,
+    "needsCoding": true
+  },
+  "ease": {
+    "level": "dev",
+    "ruleIds": [
+      "E4-1"
+    ],
+    "candidateReady": false
+  },
+  "prerequisites": [
+    "terminal",
+    "coding"
+  ],
+  "checks": [],
+  "trending": {
+    "firstSeen": "2026-12-31",
+    "lastSeen": "2026-12-31",
+    "daysSeen": 1,
+    "streak": 1
+  },
+  "status": {
+    "exists": true,
+    "lastCheckedAt": "2026-12-31T10:19:20+09:00",
+    "installGuideHidden": false,
+    "hideReason": ""
+  },
+  "updatedAt": "2026-12-31T10:19:50+09:00"
+}

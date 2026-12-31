@@ -1,0 +1,95 @@
+{
+  "slug": "firecrawl--firecrawl",
+  "fullName": "firecrawl/firecrawl",
+  "url": "https://github.com/firecrawl/firecrawl",
+  "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+  "homepage": "https://firecrawl.dev",
+  "topics": [
+    "ai",
+    "ai-agents",
+    "ai-crawler",
+    "ai-scraping",
+    "ai-search",
+    "crawler",
+    "data-extraction",
+    "html-to-markdown",
+    "llm",
+    "markdown",
+    "scraper",
+    "scraping",
+    "web-crawler",
+    "web-data",
+    "web-data-extraction",
+    "web-scraper",
+    "web-scraping",
+    "web-search",
+    "webscraping"
+  ],
+  "language": "TypeScript",
+  "license": {
+    "spdx": "AGPL-3.0",
+    "name": "GNU Affero General Public License v3.0",
+    "translateAllowed": false,
+    "reason": "이 라이선스(AGPL-3.0)는 전문 번역 허용 목록에 없어 요약과 원문 링크만 둡니다.",
+    "plain": "자유롭게 쓰고 고칠 수 있습니다. 나눠 줄 때는 저작권 표시와 이용 조건 글, 소스 코드(프로그램을 만든 원래 글)를 함께 주고, 고친 것도 같은 조건으로 나눠야 합니다. 고친 것을 인터넷 서비스로 제공할 때에도 쓰는 사람이 소스 코드를 받을 수 있어야 합니다."
+  },
+  "createdAt": "2024-04-15T21:02:29Z",
+  "pushedAt": "2026-12-31T01:15:34Z",
+  "ageDays": 989,
+  "isFork": false,
+  "parentFullName": null,
+  "ownerType": "Organization",
+  "ownerLogin": "firecrawl",
+  "repoId": 787076358,
+  "archived": false,
+  "defaultBranch": "main",
+  "starsTotal": 226415,
+  "forks": 11804,
+  "readme": {
+    "found": true,
+    "path": "README.md",
+    "bytes": 21412,
+    "sha256": "b921dcc6fd0fbea5bbd4e23eea02e4be66bccc99db4ace8ebf92d580fb3eb6ae",
+    "fetchedAt": "2026-12-31T10:19:50+09:00"
+  },
+  "signals": {
+    "kind": "library",
+    "hasSkillMd": true,
+    "hasPluginManifest": false,
+    "webDemoUrl": "https://firecrawl.dev/playground",
+    "installers": [],
+    "executableFiles": [],
+    "commandBlocks": 26,
+    "pipeToShell": false,
+    "requiresApiKey": false,
+    "mentionsPaidPlan": false,
+    "needsCoding": true
+  },
+  "ease": {
+    "level": "dev",
+    "ruleIds": [
+      "E4-1"
+    ],
+    "candidateReady": false
+  },
+  "prerequisites": [
+    "api-key-optional",
+    "terminal",
+    "other-account-optional",
+    "coding"
+  ],
+  "checks": [],
+  "trending": {
+    "firstSeen": "2026-12-31",
+    "lastSeen": "2026-12-31",
+    "daysSeen": 1,
+    "streak": 1
+  },
+  "status": {
+    "exists": true,
+    "lastCheckedAt": "2026-12-31T10:19:23+09:00",
+    "installGuideHidden": false,
+    "hideReason": ""
+  },
+  "updatedAt": "2026-12-31T10:19:50+09:00"
+}

@@ -1,0 +1,72 @@
+{
+  "slug": "thisnick--agent-wechat",
+  "fullName": "thisnick/agent-wechat",
+  "url": "https://github.com/thisnick/agent-wechat",
+  "description": "Paused. Updates: thisnick.me/updates",
+  "homepage": "https://thisnick.me/updates/?from=github",
+  "topics": [],
+  "language": "HTML",
+  "license": {
+    "spdx": "MIT",
+    "name": "MIT License",
+    "translateAllowed": true,
+    "reason": "",
+    "plain": "누구나 자유롭게 쓰고 고치고 나눌 수 있습니다. 나눌 때는 저작권 표시와 이용 조건 글을 함께 넣어야 합니다."
+  },
+  "createdAt": "2026-02-01T10:54:54Z",
+  "pushedAt": "2026-12-30T10:06:42Z",
+  "ageDays": 333,
+  "isFork": false,
+  "parentFullName": null,
+  "ownerType": "User",
+  "ownerLogin": "thisnick",
+  "repoId": 1147188851,
+  "archived": false,
+  "defaultBranch": "main",
+  "starsTotal": 5779,
+  "forks": 2335,
+  "readme": {
+    "found": true,
+    "path": "README.md",
+    "bytes": 1221,
+    "sha256": "41b2dc992fed9c1678c148659b34235a29e71f6751dca26401450527dce76147",
+    "fetchedAt": "2026-12-31T10:19:50+09:00"
+  },
+  "signals": {
+    "kind": "unknown",
+    "hasSkillMd": false,
+    "hasPluginManifest": false,
+    "webDemoUrl": "",
+    "installers": [],
+    "executableFiles": [],
+    "commandBlocks": 0,
+    "pipeToShell": false,
+    "requiresApiKey": false,
+    "mentionsPaidPlan": false,
+    "needsCoding": false
+  },
+  "ease": {
+    "level": "unknown",
+    "ruleIds": [
+      "E5-3"
+    ],
+    "candidateReady": false
+  },
+  "prerequisites": [
+    "other-account-optional"
+  ],
+  "checks": [],
+  "trending": {
+    "firstSeen": "2026-12-31",
+    "lastSeen": "2026-12-31",
+    "daysSeen": 1,
+    "streak": 1
+  },
+  "status": {
+    "exists": true,
+    "lastCheckedAt": "2026-12-31T10:19:22+09:00",
+    "installGuideHidden": false,
+    "hideReason": ""
+  },
+  "updatedAt": "2026-12-31T10:19:50+09:00"
+}

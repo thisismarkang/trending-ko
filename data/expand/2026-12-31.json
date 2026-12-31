@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-31",
+  "added": [
+    {
+      "slug": "onlyoffice--desktopeditors",
+      "topic": "spreadsheet",
+      "label": "엑셀·표 정리"
+    },
+    {
+      "slug": "presenton--presenton",
+      "topic": "presentation",
+      "label": "발표 자료"
+    },
+    {
+      "slug": "zackriya-solutions--meetily",
+      "topic": "speech-to-text",
+      "label": "회의록·받아쓰기"
+    }
+  ],
+  "passed": []
+}

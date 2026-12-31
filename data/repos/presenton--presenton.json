@@ -1,0 +1,100 @@
+{
+  "slug": "presenton--presenton",
+  "fullName": "presenton/presenton",
+  "url": "https://github.com/presenton/presenton",
+  "description": "Open-Source AI Presentation Generator and API (Gamma, Canva, Beautiful AI, Decktopus, Presentations AI Alternative)",
+  "homepage": "https://presenton.ai",
+  "topics": [
+    "ai-agent",
+    "ai-presentation",
+    "api",
+    "gamma",
+    "powerpoint-agent",
+    "powerpoint-ai",
+    "powerpoint-generation",
+    "presentation",
+    "presentation-agent"
+  ],
+  "language": "TypeScript",
+  "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache License 2.0",
+    "translateAllowed": true,
+    "reason": "",
+    "plain": "누구나 자유롭게 쓰고 고치고 나눌 수 있습니다. 나눌 때는 이용 조건 글과 저작권 표시, 알림 글(NOTICE 파일이 있을 때)을 함께 넣고, 고쳤으면 고쳤다고 밝혀야 합니다."
+  },
+  "createdAt": "2025-05-10T14:12:46Z",
+  "pushedAt": "2026-12-28T09:51:00Z",
+  "ageDays": 600,
+  "isFork": false,
+  "parentFullName": null,
+  "ownerType": "Organization",
+  "ownerLogin": "presenton",
+  "repoId": 981177285,
+  "archived": false,
+  "defaultBranch": "main",
+  "starsTotal": 12506,
+  "forks": 1897,
+  "readme": {
+    "found": true,
+    "path": "README.md",
+    "bytes": 54590,
+    "sha256": "afa0b7a75979a39a2c4065ee7020321bc409e52bf98c209b290b5442782d3a65",
+    "fetchedAt": "2026-12-31T10:19:49+09:00"
+  },
+  "signals": {
+    "kind": "desktop-app",
+    "hasSkillMd": false,
+    "hasPluginManifest": false,
+    "webDemoUrl": "https://presenton.ai",
+    "installers": [
+      "exe",
+      "dmg",
+      "appimage",
+      "deb"
+    ],
+    "executableFiles": [],
+    "commandBlocks": 27,
+    "pipeToShell": false,
+    "requiresApiKey": false,
+    "mentionsPaidPlan": true,
+    "needsCoding": false
+  },
+  "ease": {
+    "level": "prep",
+    "ruleIds": [
+      "E2-3"
+    ],
+    "candidateReady": false
+  },
+  "prerequisites": [
+    "paid-plan",
+    "ai-access",
+    "install-program",
+    "other-account"
+  ],
+  "checks": [
+    {
+      "id": "executables",
+      "text": "설치 파일(.exe, .dmg, .appimage, .deb)을 내려받아 실행하는 방식입니다."
+    }
+  ],
+  "trending": {
+    "firstSeen": null,
+    "lastSeen": null,
+    "daysSeen": 0,
+    "streak": 0
+  },
+  "status": {
+    "exists": true,
+    "lastCheckedAt": "2026-12-31T10:19:49+09:00",
+    "installGuideHidden": false,
+    "hideReason": ""
+  },
+  "updatedAt": "2026-12-31T10:19:49+09:00",
+  "expand": {
+    "topic": "presentation",
+    "label": "발표 자료",
+    "addedAt": "2026-12-31"
+  }
+}
