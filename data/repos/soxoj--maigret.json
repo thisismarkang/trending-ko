@@ -1,0 +1,101 @@
+{
+  "slug": "soxoj--maigret",
+  "fullName": "soxoj/maigret",
+  "url": "https://github.com/soxoj/maigret",
+  "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+  "homepage": "https://maigret.app/gh",
+  "topics": [
+    "cli",
+    "cybersecurity",
+    "identification",
+    "information-gathering",
+    "infosec",
+    "investigation",
+    "open-source",
+    "osint",
+    "osint-framework",
+    "osint-python",
+    "pentesting",
+    "python",
+    "python3",
+    "reconnaissance",
+    "redteam",
+    "scraping",
+    "sherlock",
+    "social-network",
+    "socmint",
+    "username"
+  ],
+  "language": "Python",
+  "license": {
+    "spdx": "MIT",
+    "name": "MIT License",
+    "translateAllowed": true,
+    "reason": "",
+    "plain": "누구나 자유롭게 쓰고 고치고 나눌 수 있습니다. 나눌 때는 저작권 표시와 이용 조건 글을 함께 넣어야 합니다."
+  },
+  "createdAt": "2020-06-27T14:16:42Z",
+  "pushedAt": "2026-12-31T11:01:45Z",
+  "ageDays": 2379,
+  "isFork": false,
+  "parentFullName": null,
+  "ownerType": "User",
+  "ownerLogin": "soxoj",
+  "repoId": 275386910,
+  "archived": false,
+  "defaultBranch": "main",
+  "starsTotal": 42964,
+  "forks": 3575,
+  "readme": {
+    "found": true,
+    "path": "README.md",
+    "bytes": 21058,
+    "sha256": "36c33023d5a9c6fae9aafad9537a85123135456ca13252611452141db6253552",
+    "fetchedAt": "2027-01-01T10:40:21+09:00"
+  },
+  "signals": {
+    "kind": "cli",
+    "hasSkillMd": false,
+    "hasPluginManifest": false,
+    "webDemoUrl": "https://maigret.app/gh",
+    "installers": [
+      "exe"
+    ],
+    "executableFiles": [],
+    "commandBlocks": 13,
+    "pipeToShell": false,
+    "requiresApiKey": false,
+    "mentionsPaidPlan": false,
+    "needsCoding": false
+  },
+  "ease": {
+    "level": "paste",
+    "ruleIds": [
+      "E3-4"
+    ],
+    "candidateReady": false
+  },
+  "prerequisites": [
+    "api-key-optional",
+    "terminal"
+  ],
+  "checks": [
+    {
+      "id": "executables",
+      "text": "설치 파일(.exe)을 내려받아 실행하는 방식입니다."
+    }
+  ],
+  "trending": {
+    "firstSeen": "2027-01-01",
+    "lastSeen": "2027-01-01",
+    "daysSeen": 1,
+    "streak": 1
+  },
+  "status": {
+    "exists": true,
+    "lastCheckedAt": "2027-01-01T10:39:56+09:00",
+    "installGuideHidden": false,
+    "hideReason": ""
+  },
+  "updatedAt": "2027-01-01T10:40:21+09:00"
+}

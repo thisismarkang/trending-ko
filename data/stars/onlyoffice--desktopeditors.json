@@ -1,7 +1,8 @@
 {
   "slug": "onlyoffice--desktopeditors",
   "daily": {
-    "2026-12-31": 6096
+    "2026-12-31": 6096,
+    "2027-01-01": 6105
   },
   "history": {
     "source": "api",

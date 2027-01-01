@@ -1,0 +1,116 @@
+{
+  "slug": "laurent22--joplin",
+  "fullName": "laurent22/joplin",
+  "url": "https://github.com/laurent22/joplin",
+  "description": "Joplin - the privacy-focused note taking app with sync capabilities for Windows, macOS, Linux, Android and iOS.",
+  "homepage": "https://joplinapp.org",
+  "topics": [
+    "android",
+    "dropbox",
+    "electron",
+    "enex-files",
+    "evernote",
+    "javascript",
+    "joplin",
+    "nextcloud",
+    "nodejs",
+    "note-taking",
+    "notesnook",
+    "obsidian",
+    "onedrive",
+    "react-native",
+    "standardnotes",
+    "synchronisation",
+    "web-clipper",
+    "webdav"
+  ],
+  "language": "TypeScript",
+  "license": {
+    "spdx": "NOASSERTION",
+    "name": "Other",
+    "translateAllowed": false,
+    "reason": "이용 조건이 표준 형식이 아니라서 설명서 전문을 번역하지 않습니다.",
+    "plain": "이용 조건이 표준 형식이 아니라서 자동으로 읽지 못했습니다. 쓰기 전에 원문을 확인하세요."
+  },
+  "createdAt": "2017-01-16T21:49:41Z",
+  "pushedAt": "2027-01-01T00:30:47Z",
+  "ageDays": 3636,
+  "isFork": false,
+  "parentFullName": null,
+  "ownerType": "User",
+  "ownerLogin": "laurent22",
+  "repoId": 79162682,
+  "archived": false,
+  "defaultBranch": "dev",
+  "starsTotal": 57904,
+  "forks": 6629,
+  "readme": {
+    "found": true,
+    "path": "README.md",
+    "bytes": 62392,
+    "sha256": "b9444e9a16aa4d8b87124a368605847ce9ad368e603e5f6116c34f3121a86f69",
+    "fetchedAt": "2027-01-01T10:40:20+09:00"
+  },
+  "signals": {
+    "kind": "desktop-app",
+    "hasSkillMd": false,
+    "hasPluginManifest": false,
+    "webDemoUrl": "",
+    "installers": [
+      "exe",
+      "dmg",
+      "pkg",
+      "appimage",
+      "deb"
+    ],
+    "executableFiles": [
+      "packages/app-desktop/build-win/signedBinaries/81f67048b7366870e5d49f00a8c570570c6a0dd11c05df7a09a8c52870cc83bd.exe",
+      "packages/app-desktop/build-win/signedBinaries/9b1fbf0c11c520ae714af8aa9af12cfd48503eedecd7398d8992ee94d1b4dc37.exe",
+      "packages/app-desktop/build-win/signedBinaries/b0cfdeaf429f5cc53f85123dd8f5a5feb92c19d31aa34df257edf9a26be05f95.exe",
+      "packages/tools/PortableAppsLauncher/JoplinPortable.exe"
+    ],
+    "commandBlocks": 0,
+    "pipeToShell": false,
+    "requiresApiKey": false,
+    "mentionsPaidPlan": false,
+    "needsCoding": false
+  },
+  "ease": {
+    "level": "prep",
+    "ruleIds": [
+      "E2-3"
+    ],
+    "candidateReady": false
+  },
+  "prerequisites": [
+    "install-program"
+  ],
+  "checks": [
+    {
+      "id": "nonstandard-license",
+      "text": "이용 조건(라이선스)이 표준 형식이 아니라서 자동으로 읽지 못했습니다."
+    },
+    {
+      "id": "executables",
+      "text": "설치 파일(.exe, .dmg, .pkg, .appimage, .deb)을 내려받아 실행하는 방식입니다."
+    }
+  ],
+  "trending": {
+    "firstSeen": null,
+    "lastSeen": null,
+    "daysSeen": 0,
+    "streak": 0
+  },
+  "status": {
+    "exists": true,
+    "lastCheckedAt": "2027-01-01T10:40:20+09:00",
+    "installGuideHidden": false,
+    "hideReason": ""
+  },
+  "updatedAt": "2027-01-01T10:40:20+09:00",
+  "expand": {
+    "topic": "note-taking",
+    "label": "메모·자료 정리",
+    "addedAt": "2027-01-01"
+  }
+}

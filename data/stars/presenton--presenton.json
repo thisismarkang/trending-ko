@@ -1,7 +1,8 @@
 {
   "slug": "presenton--presenton",
   "daily": {
-    "2026-12-31": 12506
+    "2026-12-31": 12506,
+    "2027-01-01": 12518
   },
   "history": {
     "source": "api",

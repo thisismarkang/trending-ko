@@ -1,7 +1,8 @@
 {
   "slug": "firecrawl--firecrawl",
   "daily": {
-    "2026-12-31": 226415
+    "2026-12-31": 226415,
+    "2027-01-01": 227391
   },
   "history": {
     "source": "api",

@@ -28,8 +28,8 @@
     "plain": "누구나 자유롭게 쓰고 고치고 나눌 수 있습니다. 나눌 때는 이용 조건 글과 저작권 표시, 알림 글(NOTICE 파일이 있을 때)을 함께 넣고, 고쳤으면 고쳤다고 밝혀야 합니다."
   },
   "createdAt": "2025-06-06T12:55:02Z",
-  "pushedAt": "2026-12-31T01:16:49Z",
-  "ageDays": 573,
+  "pushedAt": "2027-01-01T01:38:13Z",
+  "ageDays": 574,
   "isFork": false,
   "parentFullName": null,
   "ownerType": "Organization",
@@ -37,14 +37,14 @@
   "repoId": 997390194,
   "archived": false,
   "defaultBranch": "main",
-  "starsTotal": 32129,
-  "forks": 5653,
+  "starsTotal": 33215,
+  "forks": 5859,
   "readme": {
     "found": true,
     "path": "README.md",
-    "bytes": 31811,
-    "sha256": "1fd180bfe20232b330e63d51274495851997de0fd3874c450f5a376e8415db03",
-    "fetchedAt": "2026-12-31T10:19:50+09:00"
+    "bytes": 24463,
+    "sha256": "ca8001d5b71a650bea67cf60d5fa508698405f055c9920856f645616c3568a78",
+    "fetchedAt": "2027-01-01T10:40:22+09:00"
   },
   "signals": {
     "kind": "desktop-app",
@@ -70,8 +70,7 @@
   },
   "prerequisites": [
     "api-key-optional",
-    "install-program",
-    "other-account-optional"
+    "install-program"
   ],
   "checks": [
     {
@@ -91,9 +90,9 @@
   },
   "status": {
     "exists": true,
-    "lastCheckedAt": "2026-12-31T10:19:21+09:00",
+    "lastCheckedAt": "2027-01-01T10:40:15+09:00",
     "installGuideHidden": false,
     "hideReason": ""
   },
-  "updatedAt": "2026-12-31T10:19:50+09:00"
+  "updatedAt": "2027-01-01T10:40:22+09:00"
 }

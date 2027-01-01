@@ -1,0 +1,21 @@
+{
+  "date": "2027-01-01",
+  "added": [
+    {
+      "slug": "fishjar--kiss-translator",
+      "topic": "translation",
+      "label": "번역"
+    },
+    {
+      "slug": "laurent22--joplin",
+      "topic": "note-taking",
+      "label": "메모·자료 정리"
+    },
+    {
+      "slug": "makeplane--plane",
+      "topic": "project-management",
+      "label": "일정·할 일 관리"
+    }
+  ],
+  "passed": []
+}

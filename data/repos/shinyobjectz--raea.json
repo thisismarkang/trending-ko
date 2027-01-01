@@ -1,0 +1,102 @@
+{
+  "slug": "shinyobjectz--raea",
+  "fullName": "shinyobjectz/raea",
+  "url": "https://github.com/shinyobjectz/raea",
+  "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+  "homepage": "https://renderanything.ai",
+  "topics": [
+    "3d",
+    "agent-skills",
+    "ai-agents",
+    "ai-video",
+    "bevy",
+    "claude-code",
+    "game-engine",
+    "gpu",
+    "linux",
+    "macos",
+    "motion-design",
+    "motion-graphics",
+    "react",
+    "rust",
+    "typescript",
+    "video-editing",
+    "video-rendering",
+    "wgpu",
+    "windows"
+  ],
+  "language": "TypeScript",
+  "license": {
+    "spdx": "NOASSERTION",
+    "name": "Other",
+    "translateAllowed": false,
+    "reason": "이용 조건이 표준 형식이 아니라서 설명서 전문을 번역하지 않습니다.",
+    "plain": "이용 조건이 표준 형식이 아니라서 자동으로 읽지 못했습니다. 쓰기 전에 원문을 확인하세요."
+  },
+  "createdAt": "2026-10-18T18:08:48Z",
+  "pushedAt": "2026-12-31T22:55:41Z",
+  "ageDays": 74,
+  "isFork": false,
+  "parentFullName": null,
+  "ownerType": "User",
+  "ownerLogin": "shinyobjectz",
+  "repoId": 1424671157,
+  "archived": false,
+  "defaultBranch": "main",
+  "starsTotal": 9600,
+  "forks": 687,
+  "readme": {
+    "found": true,
+    "path": "README.md",
+    "bytes": 7773,
+    "sha256": "a57423af38b60aceee1ab215bd449cd33d220595389a871ad73ad4fe8247dee0",
+    "fetchedAt": "2027-01-01T10:40:21+09:00"
+  },
+  "signals": {
+    "kind": "claude-skill",
+    "hasSkillMd": true,
+    "hasPluginManifest": false,
+    "webDemoUrl": "",
+    "installers": [],
+    "executableFiles": [],
+    "commandBlocks": 8,
+    "pipeToShell": true,
+    "requiresApiKey": false,
+    "mentionsPaidPlan": false,
+    "needsCoding": false
+  },
+  "ease": {
+    "level": "paste",
+    "ruleIds": [
+      "E3-2"
+    ],
+    "candidateReady": false
+  },
+  "prerequisites": [
+    "claude-paid",
+    "terminal"
+  ],
+  "checks": [
+    {
+      "id": "nonstandard-license",
+      "text": "이용 조건(라이선스)이 표준 형식이 아니라서 자동으로 읽지 못했습니다."
+    },
+    {
+      "id": "pipe-to-shell",
+      "text": "인터넷에서 받은 것을 바로 실행하는 명령이 설명서에 있습니다."
+    }
+  ],
+  "trending": {
+    "firstSeen": "2027-01-01",
+    "lastSeen": "2027-01-01",
+    "daysSeen": 1,
+    "streak": 1
+  },
+  "status": {
+    "exists": true,
+    "lastCheckedAt": "2027-01-01T10:39:57+09:00",
+    "installGuideHidden": false,
+    "hideReason": ""
+  },
+  "updatedAt": "2027-01-01T10:40:21+09:00"
+}

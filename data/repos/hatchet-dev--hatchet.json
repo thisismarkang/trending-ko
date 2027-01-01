@@ -1,0 +1,93 @@
+{
+  "slug": "hatchet-dev--hatchet",
+  "fullName": "hatchet-dev/hatchet",
+  "url": "https://github.com/hatchet-dev/hatchet",
+  "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+  "homepage": "https://hatchet.run",
+  "topics": [
+    "concurrency",
+    "dag",
+    "distributed",
+    "distributed-systems",
+    "durable-execution",
+    "event-driven",
+    "fastapi",
+    "golang",
+    "nodejs",
+    "python",
+    "queue",
+    "typescript",
+    "workflow-engine"
+  ],
+  "language": "Go",
+  "license": {
+    "spdx": "MIT",
+    "name": "MIT License",
+    "translateAllowed": true,
+    "reason": "",
+    "plain": "누구나 자유롭게 쓰고 고치고 나눌 수 있습니다. 나눌 때는 저작권 표시와 이용 조건 글을 함께 넣어야 합니다."
+  },
+  "createdAt": "2023-12-15T17:50:29Z",
+  "pushedAt": "2026-12-31T23:09:59Z",
+  "ageDays": 1112,
+  "isFork": false,
+  "parentFullName": null,
+  "ownerType": "Organization",
+  "ownerLogin": "hatchet-dev",
+  "repoId": 732124850,
+  "archived": false,
+  "defaultBranch": "main",
+  "starsTotal": 8773,
+  "forks": 598,
+  "readme": {
+    "found": true,
+    "path": "README.md",
+    "bytes": 9885,
+    "sha256": "556bd5fb646095bbaf9dfb0c91fbaefa52a9d0fd6739fe82b15b71708c56d8a9",
+    "fetchedAt": "2027-01-01T10:40:21+09:00"
+  },
+  "signals": {
+    "kind": "library",
+    "hasSkillMd": true,
+    "hasPluginManifest": false,
+    "webDemoUrl": "https://hatchet.run",
+    "installers": [],
+    "executableFiles": [],
+    "commandBlocks": 1,
+    "pipeToShell": true,
+    "requiresApiKey": false,
+    "mentionsPaidPlan": false,
+    "needsCoding": false
+  },
+  "ease": {
+    "level": "dev",
+    "ruleIds": [
+      "E4-1"
+    ],
+    "candidateReady": false
+  },
+  "prerequisites": [
+    "terminal",
+    "other-account-optional",
+    "coding"
+  ],
+  "checks": [
+    {
+      "id": "pipe-to-shell",
+      "text": "인터넷에서 받은 것을 바로 실행하는 명령이 설명서에 있습니다."
+    }
+  ],
+  "trending": {
+    "firstSeen": "2027-01-01",
+    "lastSeen": "2027-01-01",
+    "daysSeen": 1,
+    "streak": 1
+  },
+  "status": {
+    "exists": true,
+    "lastCheckedAt": "2027-01-01T10:39:58+09:00",
+    "installGuideHidden": false,
+    "hideReason": ""
+  },
+  "updatedAt": "2027-01-01T10:40:21+09:00"
+}

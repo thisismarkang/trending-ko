@@ -1,0 +1,117 @@
+{
+  "date": "2027-01-01",
+  "collectedAt": "2027-01-01T10:39:54+09:00",
+  "source": "https://github.com/trending",
+  "items": [
+    {
+      "rank": 1,
+      "slug": "0x0funky--agent-sprite-forge",
+      "fullName": "0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "language": "Python",
+      "starsTotal": 15972,
+      "forks": 1293,
+      "starsToday": 1260
+    },
+    {
+      "rank": 2,
+      "slug": "mattpocock--skills",
+      "fullName": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "starsTotal": 363625,
+      "forks": 30746,
+      "starsToday": 1489
+    },
+    {
+      "rank": 3,
+      "slug": "keygraphhq--shannon",
+      "fullName": "KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "language": "TypeScript",
+      "starsTotal": 56012,
+      "forks": 6612,
+      "starsToday": 207
+    },
+    {
+      "rank": 4,
+      "slug": "opendatalab--mineru",
+      "fullName": "opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "language": "Python",
+      "starsTotal": 90603,
+      "forks": 7271,
+      "starsToday": 968
+    },
+    {
+      "rank": 5,
+      "slug": "soxoj--maigret",
+      "fullName": "soxoj/maigret",
+      "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "language": "Python",
+      "starsTotal": 42964,
+      "forks": 3575,
+      "starsToday": 152
+    },
+    {
+      "rank": 6,
+      "slug": "firecrawl--firecrawl",
+      "fullName": "firecrawl/firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "language": "TypeScript",
+      "starsTotal": 227391,
+      "forks": 11855,
+      "starsToday": 1189
+    },
+    {
+      "rank": 7,
+      "slug": "shinyobjectz--raea",
+      "fullName": "shinyobjectz/raea",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "language": "TypeScript",
+      "starsTotal": 9600,
+      "forks": 687,
+      "starsToday": 318
+    },
+    {
+      "rank": 8,
+      "slug": "hatchet-dev--hatchet",
+      "fullName": "hatchet-dev/hatchet",
+      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "language": "Go",
+      "starsTotal": 8773,
+      "forks": 598,
+      "starsToday": 35
+    },
+    {
+      "rank": 9,
+      "slug": "bytedance--deer-flow",
+      "fullName": "bytedance/deer-flow",
+      "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+      "language": "Python",
+      "starsTotal": 88302,
+      "forks": 12648,
+      "starsToday": 376
+    },
+    {
+      "rank": 10,
+      "slug": "physicsdolphin--nv-uefi-unlocker",
+      "fullName": "physicsdolphin/nv-uefi-unlocker",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "language": "Rust",
+      "starsTotal": 7820,
+      "forks": 556,
+      "starsToday": 1774
+    },
+    {
+      "rank": 11,
+      "slug": "openbmb--minicpm-o",
+      "fullName": "OpenBMB/MiniCPM-o",
+      "description": "See, listen, and speak while thinking and acting.",
+      "language": "Python",
+      "starsTotal": 28056,
+      "forks": 2209,
+      "starsToday": 213
+    }
+  ]
+}

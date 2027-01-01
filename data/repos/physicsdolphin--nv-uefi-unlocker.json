@@ -33,8 +33,8 @@
     "plain": "자유롭게 쓰고 고칠 수 있습니다. 나눠 줄 때는 저작권 표시와 이용 조건 글, 소스 코드(프로그램을 만든 원래 글)를 함께 주고, 고친 것도 같은 조건으로 나눠야 합니다."
   },
   "createdAt": "2026-10-26T06:22:24Z",
-  "pushedAt": "2026-12-30T19:06:37Z",
-  "ageDays": 66,
+  "pushedAt": "2026-12-31T19:44:29Z",
+  "ageDays": 67,
   "isFork": false,
   "parentFullName": null,
   "ownerType": "User",
@@ -42,14 +42,14 @@
   "repoId": 1433985108,
   "archived": false,
   "defaultBranch": "main",
-  "starsTotal": 5915,
-  "forks": 458,
+  "starsTotal": 7820,
+  "forks": 556,
   "readme": {
     "found": true,
     "path": "README.md",
-    "bytes": 74042,
-    "sha256": "fe0138cc59f70112f39b42fda5756e59149fc47dc472f843c91ad5f5481d9e8c",
-    "fetchedAt": "2026-12-31T10:19:50+09:00"
+    "bytes": 75910,
+    "sha256": "221ca69c3d069064a3b19e8c064aaa8a2a4216d93c3cc032c39f033079d64e28",
+    "fetchedAt": "2027-01-01T10:40:21+09:00"
   },
   "signals": {
     "kind": "desktop-app",
@@ -98,15 +98,15 @@
   ],
   "trending": {
     "firstSeen": "2026-12-31",
-    "lastSeen": "2026-12-31",
-    "daysSeen": 1,
-    "streak": 1
+    "lastSeen": "2027-01-01",
+    "daysSeen": 2,
+    "streak": 2
   },
   "status": {
     "exists": true,
-    "lastCheckedAt": "2026-12-31T10:19:24+09:00",
+    "lastCheckedAt": "2027-01-01T10:39:59+09:00",
     "installGuideHidden": false,
     "hideReason": ""
   },
-  "updatedAt": "2026-12-31T10:19:50+09:00"
+  "updatedAt": "2027-01-01T10:40:21+09:00"
 }

@@ -1,0 +1,111 @@
+{
+  "slug": "bytedance--deer-flow",
+  "fullName": "bytedance/deer-flow",
+  "url": "https://github.com/bytedance/deer-flow",
+  "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+  "homepage": "https://deerflow.tech",
+  "topics": [
+    "agent",
+    "agentic",
+    "agentic-framework",
+    "agentic-workflow",
+    "ai",
+    "ai-agents",
+    "deep-research",
+    "harness",
+    "langchain",
+    "langgraph",
+    "langmanus",
+    "llm",
+    "multi-agent",
+    "nodejs",
+    "podcast",
+    "python",
+    "superagent",
+    "typescript"
+  ],
+  "language": "Python",
+  "license": {
+    "spdx": "MIT",
+    "name": "MIT License",
+    "translateAllowed": true,
+    "reason": "",
+    "plain": "누구나 자유롭게 쓰고 고치고 나눌 수 있습니다. 나눌 때는 저작권 표시와 이용 조건 글을 함께 넣어야 합니다."
+  },
+  "createdAt": "2025-05-07T02:50:19Z",
+  "pushedAt": "2027-01-01T01:12:13Z",
+  "ageDays": 604,
+  "isFork": false,
+  "parentFullName": null,
+  "ownerType": "Organization",
+  "ownerLogin": "bytedance",
+  "repoId": 979115477,
+  "archived": false,
+  "defaultBranch": "main",
+  "starsTotal": 88302,
+  "forks": 12648,
+  "readme": {
+    "found": true,
+    "path": "README.md",
+    "bytes": 12698,
+    "sha256": "5d700705d99b1e11ebb7c55901c4fe2af692bf2bb2b4863b1f1a3fd68ba1cf33",
+    "fetchedAt": "2027-01-01T10:40:21+09:00"
+  },
+  "signals": {
+    "kind": "claude-skill",
+    "hasSkillMd": true,
+    "hasPluginManifest": false,
+    "webDemoUrl": "",
+    "installers": [],
+    "executableFiles": [
+      "skills/public/claude-to-deerflow/scripts/chat.sh",
+      "skills/public/claude-to-deerflow/scripts/status.sh",
+      "skills/public/find-skills/scripts/install-skill.sh",
+      "skills/public/vercel-deploy/scripts/deploy.sh",
+      "skills/public/video-generation/scripts/stitch.sh",
+      ".agent/skills/smoke-test/scripts/check_docker.sh",
+      ".agent/skills/smoke-test/scripts/check_local_env.sh",
+      ".agent/skills/smoke-test/scripts/deploy_docker.sh",
+      ".agent/skills/smoke-test/scripts/deploy_local.sh",
+      ".agent/skills/smoke-test/scripts/frontend_check.sh",
+      ".agent/skills/smoke-test/scripts/health_check.sh",
+      ".agent/skills/smoke-test/scripts/pull_code.sh"
+    ],
+    "commandBlocks": 4,
+    "pipeToShell": false,
+    "requiresApiKey": false,
+    "mentionsPaidPlan": false,
+    "needsCoding": false
+  },
+  "ease": {
+    "level": "paste",
+    "ruleIds": [
+      "E3-2"
+    ],
+    "candidateReady": false
+  },
+  "prerequisites": [
+    "claude-paid",
+    "api-key-optional",
+    "terminal"
+  ],
+  "checks": [
+    {
+      "id": "executables",
+      "text": "이 스킬에는 스크립트(실행되는 파일) 12개가 들어 있어, 쓰는 동안 Claude가 그 파일을 실행할 수 있습니다."
+    }
+  ],
+  "trending": {
+    "firstSeen": "2027-01-01",
+    "lastSeen": "2027-01-01",
+    "daysSeen": 1,
+    "streak": 1
+  },
+  "status": {
+    "exists": true,
+    "lastCheckedAt": "2027-01-01T10:39:58+09:00",
+    "installGuideHidden": false,
+    "hideReason": ""
+  },
+  "updatedAt": "2027-01-01T10:40:21+09:00"
+}

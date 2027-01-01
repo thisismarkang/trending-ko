@@ -1,0 +1,86 @@
+{
+  "slug": "fishjar--kiss-translator",
+  "fullName": "fishjar/kiss-translator",
+  "url": "https://github.com/fishjar/kiss-translator",
+  "description": "A simple, open source bilingual translation extension & Greasemonkey script (一个简约、开源的 双语对照翻译扩展 & 油猴脚本)",
+  "homepage": "https://kiss-translator.rayjar.com/",
+  "topics": [
+    "extension",
+    "kiss-translator",
+    "translate",
+    "translation",
+    "translator",
+    "userscript",
+    "userscripts"
+  ],
+  "language": "JavaScript",
+  "license": {
+    "spdx": "GPL-3.0",
+    "name": "GNU General Public License v3.0",
+    "translateAllowed": true,
+    "reason": "",
+    "plain": "자유롭게 쓰고 고칠 수 있습니다. 나눠 줄 때는 저작권 표시와 이용 조건 글, 소스 코드(프로그램을 만든 원래 글)를 함께 주고, 고친 것도 같은 조건으로 나눠야 합니다."
+  },
+  "createdAt": "2023-07-18T07:20:49Z",
+  "pushedAt": "2026-12-30T17:47:17Z",
+  "ageDays": 1263,
+  "isFork": false,
+  "parentFullName": null,
+  "ownerType": "User",
+  "ownerLogin": "fishjar",
+  "repoId": 667731914,
+  "archived": false,
+  "defaultBranch": "dev",
+  "starsTotal": 13979,
+  "forks": 755,
+  "readme": {
+    "found": true,
+    "path": "README.md",
+    "bytes": 19054,
+    "sha256": "af2fa426fbf525bd2668dc85038b83586bf986fbe4812d68f5c1dba81915653b",
+    "fetchedAt": "2027-01-01T10:40:19+09:00"
+  },
+  "signals": {
+    "kind": "unknown",
+    "hasSkillMd": true,
+    "hasPluginManifest": false,
+    "webDemoUrl": "",
+    "installers": [],
+    "executableFiles": [],
+    "commandBlocks": 2,
+    "pipeToShell": false,
+    "requiresApiKey": false,
+    "mentionsPaidPlan": false,
+    "needsCoding": false
+  },
+  "ease": {
+    "level": "paste",
+    "ruleIds": [
+      "E3-4"
+    ],
+    "candidateReady": false
+  },
+  "prerequisites": [
+    "api-key-optional",
+    "terminal"
+  ],
+  "checks": [],
+  "trending": {
+    "firstSeen": null,
+    "lastSeen": null,
+    "daysSeen": 0,
+    "streak": 0
+  },
+  "status": {
+    "exists": true,
+    "lastCheckedAt": "2027-01-01T10:40:19+09:00",
+    "installGuideHidden": false,
+    "hideReason": ""
+  },
+  "updatedAt": "2027-01-01T10:40:19+09:00",
+  "expand": {
+    "topic": "translation",
+    "label": "번역",
+    "addedAt": "2027-01-01"
+  }
+}

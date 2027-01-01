@@ -34,8 +34,8 @@
     "plain": "자유롭게 쓰고 고칠 수 있습니다. 나눠 줄 때는 저작권 표시와 이용 조건 글, 소스 코드(프로그램을 만든 원래 글)를 함께 주고, 고친 것도 같은 조건으로 나눠야 합니다. 고친 것을 인터넷 서비스로 제공할 때에도 쓰는 사람이 소스 코드를 받을 수 있어야 합니다."
   },
   "createdAt": "2024-04-15T21:02:29Z",
-  "pushedAt": "2026-12-31T01:15:34Z",
-  "ageDays": 989,
+  "pushedAt": "2026-12-31T20:42:32Z",
+  "ageDays": 990,
   "isFork": false,
   "parentFullName": null,
   "ownerType": "Organization",
@@ -43,14 +43,14 @@
   "repoId": 787076358,
   "archived": false,
   "defaultBranch": "main",
-  "starsTotal": 226415,
-  "forks": 11804,
+  "starsTotal": 227391,
+  "forks": 11855,
   "readme": {
     "found": true,
     "path": "README.md",
     "bytes": 21412,
     "sha256": "b921dcc6fd0fbea5bbd4e23eea02e4be66bccc99db4ace8ebf92d580fb3eb6ae",
-    "fetchedAt": "2026-12-31T10:19:50+09:00"
+    "fetchedAt": "2027-01-01T10:40:21+09:00"
   },
   "signals": {
     "kind": "library",
@@ -81,15 +81,15 @@
   "checks": [],
   "trending": {
     "firstSeen": "2026-12-31",
-    "lastSeen": "2026-12-31",
-    "daysSeen": 1,
-    "streak": 1
+    "lastSeen": "2027-01-01",
+    "daysSeen": 2,
+    "streak": 2
   },
   "status": {
     "exists": true,
-    "lastCheckedAt": "2026-12-31T10:19:23+09:00",
+    "lastCheckedAt": "2027-01-01T10:39:57+09:00",
     "installGuideHidden": false,
     "hideReason": ""
   },
-  "updatedAt": "2026-12-31T10:19:50+09:00"
+  "updatedAt": "2027-01-01T10:40:21+09:00"
 }

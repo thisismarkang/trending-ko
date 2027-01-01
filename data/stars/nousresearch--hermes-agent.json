@@ -1,7 +1,8 @@
 {
   "slug": "nousresearch--hermes-agent",
   "daily": {
-    "2026-12-31": 278237
+    "2026-12-31": 278237,
+    "2027-01-01": 278580
   },
   "history": {
     "source": "api",

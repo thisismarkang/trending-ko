@@ -36,7 +36,7 @@
   },
   "createdAt": "2026-01-15T19:45:23Z",
   "pushedAt": "2026-12-29T08:53:44Z",
-  "ageDays": 349,
+  "ageDays": 350,
   "isFork": false,
   "parentFullName": null,
   "ownerType": "User",
@@ -44,14 +44,14 @@
   "repoId": 1135212071,
   "archived": false,
   "defaultBranch": "main",
-  "starsTotal": 69940,
-  "forks": 10484,
+  "starsTotal": 70401,
+  "forks": 10537,
   "readme": {
     "found": true,
     "path": "README.md",
     "bytes": 27923,
     "sha256": "10bb094ad9101174845bc50750f84d3bf3621fa6cc0f312b0edc13e23cfb6976",
-    "fetchedAt": "2026-12-31T10:19:50+09:00"
+    "fetchedAt": "2027-01-01T10:40:21+09:00"
   },
   "signals": {
     "kind": "claude-skill",
@@ -99,9 +99,9 @@
   },
   "status": {
     "exists": true,
-    "lastCheckedAt": "2026-12-31T10:19:22+09:00",
+    "lastCheckedAt": "2027-01-01T10:40:11+09:00",
     "installGuideHidden": false,
     "hideReason": ""
   },
-  "updatedAt": "2026-12-31T10:19:50+09:00"
+  "updatedAt": "2027-01-01T10:40:21+09:00"
 }

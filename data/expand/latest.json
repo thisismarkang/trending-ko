@@ -1,6 +1,24 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "items": [
+    {
+      "slug": "fishjar--kiss-translator",
+      "topic": "translation",
+      "label": "번역",
+      "addedAt": "2027-01-01"
+    },
+    {
+      "slug": "laurent22--joplin",
+      "topic": "note-taking",
+      "label": "메모·자료 정리",
+      "addedAt": "2027-01-01"
+    },
+    {
+      "slug": "makeplane--plane",
+      "topic": "project-management",
+      "label": "일정·할 일 관리",
+      "addedAt": "2027-01-01"
+    },
     {
       "slug": "onlyoffice--desktopeditors",
       "topic": "spreadsheet",

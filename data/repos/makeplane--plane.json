@@ -1,0 +1,98 @@
+{
+  "slug": "makeplane--plane",
+  "fullName": "makeplane/plane",
+  "url": "https://github.com/makeplane/plane",
+  "description": "🔥🔥🔥 Open-source Jira, Linear, Monday, and ClickUp alternative. Plane is a modern project management platform to manage tasks, sprints, docs, and triage.",
+  "homepage": "http://plane.so",
+  "topics": [
+    "boards",
+    "bug-tracker",
+    "django",
+    "docker",
+    "gantt",
+    "issue-tracker",
+    "jira",
+    "jira-alternative",
+    "kanban",
+    "linear",
+    "postgresql",
+    "product-management",
+    "project-management",
+    "project-planning",
+    "python",
+    "react",
+    "redis",
+    "typescipt",
+    "vite",
+    "work-management"
+  ],
+  "language": "TypeScript",
+  "license": {
+    "spdx": "AGPL-3.0",
+    "name": "GNU Affero General Public License v3.0",
+    "translateAllowed": false,
+    "reason": "이 라이선스(AGPL-3.0)는 전문 번역 허용 목록에 없어 요약과 원문 링크만 둡니다.",
+    "plain": "자유롭게 쓰고 고칠 수 있습니다. 나눠 줄 때는 저작권 표시와 이용 조건 글, 소스 코드(프로그램을 만든 원래 글)를 함께 주고, 고친 것도 같은 조건으로 나눠야 합니다. 고친 것을 인터넷 서비스로 제공할 때에도 쓰는 사람이 소스 코드를 받을 수 있어야 합니다."
+  },
+  "createdAt": "2022-11-19T12:55:01Z",
+  "pushedAt": "2026-12-31T08:39:38Z",
+  "ageDays": 1504,
+  "isFork": false,
+  "parentFullName": null,
+  "ownerType": "Organization",
+  "ownerLogin": "makeplane",
+  "repoId": 568098118,
+  "archived": false,
+  "defaultBranch": "preview",
+  "starsTotal": 64893,
+  "forks": 6866,
+  "readme": {
+    "found": true,
+    "path": "README.md",
+    "bytes": 7740,
+    "sha256": "59c51f3ca734857ccb96f27e485b0739937a17c48c2c4e202200c2d12e156a5f",
+    "fetchedAt": "2027-01-01T10:40:21+09:00"
+  },
+  "signals": {
+    "kind": "unknown",
+    "hasSkillMd": true,
+    "hasPluginManifest": false,
+    "webDemoUrl": "",
+    "installers": [],
+    "executableFiles": [],
+    "commandBlocks": 0,
+    "pipeToShell": false,
+    "requiresApiKey": false,
+    "mentionsPaidPlan": false,
+    "needsCoding": false
+  },
+  "ease": {
+    "level": "unknown",
+    "ruleIds": [
+      "E5-3"
+    ],
+    "candidateReady": false
+  },
+  "prerequisites": [
+    "other-account-optional"
+  ],
+  "checks": [],
+  "trending": {
+    "firstSeen": null,
+    "lastSeen": null,
+    "daysSeen": 0,
+    "streak": 0
+  },
+  "status": {
+    "exists": true,
+    "lastCheckedAt": "2027-01-01T10:40:21+09:00",
+    "installGuideHidden": false,
+    "hideReason": ""
+  },
+  "updatedAt": "2027-01-01T10:40:21+09:00",
+  "expand": {
+    "topic": "project-management",
+    "label": "일정·할 일 관리",
+    "addedAt": "2027-01-01"
+  }
+}
