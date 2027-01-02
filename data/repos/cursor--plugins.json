@@ -14,8 +14,8 @@
     "plain": "이용 조건(라이선스)이 적혀 있지 않습니다. 써도 된다는 허락이 없는 상태입니다. 가져다 쓰거나 고치려면 만든 사람에게 먼저 물어보세요."
   },
   "createdAt": "2026-01-23T01:57:42Z",
-  "pushedAt": "2026-12-31T20:29:04Z",
-  "ageDays": 343,
+  "pushedAt": "2027-01-01T16:57:55Z",
+  "ageDays": 344,
   "isFork": false,
   "parentFullName": null,
   "ownerType": "Organization",
@@ -23,14 +23,14 @@
   "repoId": 1140229822,
   "archived": false,
   "defaultBranch": "main",
-  "starsTotal": 33931,
-  "forks": 3614,
+  "starsTotal": 34409,
+  "forks": 3666,
   "readme": {
     "found": true,
     "path": "README.md",
     "bytes": 184384,
     "sha256": "2fadbedc15501767c9b5a6fa36f128a8c7c43aa0430b9eb337524589674915d6",
-    "fetchedAt": "2027-01-01T10:40:21+09:00"
+    "fetchedAt": "2027-01-02T10:40:51+09:00"
   },
   "signals": {
     "kind": "claude-plugin",
@@ -93,9 +93,9 @@
   },
   "status": {
     "exists": true,
-    "lastCheckedAt": "2027-01-01T10:40:14+09:00",
+    "lastCheckedAt": "2027-01-02T10:40:44+09:00",
     "installGuideHidden": false,
     "hideReason": ""
   },
-  "updatedAt": "2027-01-01T10:40:21+09:00"
+  "updatedAt": "2027-01-02T10:40:51+09:00"
 }

@@ -35,8 +35,8 @@
     "plain": "누구나 자유롭게 쓰고 고치고 나눌 수 있습니다. 나눌 때는 저작권 표시와 이용 조건 글을 함께 넣어야 합니다."
   },
   "createdAt": "2020-06-27T14:16:42Z",
-  "pushedAt": "2026-12-31T11:01:45Z",
-  "ageDays": 2379,
+  "pushedAt": "2027-01-01T17:16:49Z",
+  "ageDays": 2380,
   "isFork": false,
   "parentFullName": null,
   "ownerType": "User",
@@ -44,14 +44,14 @@
   "repoId": 275386910,
   "archived": false,
   "defaultBranch": "main",
-  "starsTotal": 42964,
-  "forks": 3575,
+  "starsTotal": 43795,
+  "forks": 3633,
   "readme": {
     "found": true,
     "path": "README.md",
     "bytes": 21058,
     "sha256": "36c33023d5a9c6fae9aafad9537a85123135456ca13252611452141db6253552",
-    "fetchedAt": "2027-01-01T10:40:21+09:00"
+    "fetchedAt": "2027-01-02T10:40:51+09:00"
   },
   "signals": {
     "kind": "cli",
@@ -87,15 +87,15 @@
   ],
   "trending": {
     "firstSeen": "2027-01-01",
-    "lastSeen": "2027-01-01",
-    "daysSeen": 1,
-    "streak": 1
+    "lastSeen": "2027-01-02",
+    "daysSeen": 2,
+    "streak": 2
   },
   "status": {
     "exists": true,
-    "lastCheckedAt": "2027-01-01T10:39:56+09:00",
+    "lastCheckedAt": "2027-01-02T10:40:21+09:00",
     "installGuideHidden": false,
     "hideReason": ""
   },
-  "updatedAt": "2027-01-01T10:40:21+09:00"
+  "updatedAt": "2027-01-02T10:40:51+09:00"
 }

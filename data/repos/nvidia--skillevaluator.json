@@ -1,0 +1,110 @@
+{
+  "slug": "nvidia--skillevaluator",
+  "fullName": "NVIDIA/SkillEvaluator",
+  "url": "https://github.com/NVIDIA/SkillEvaluator",
+  "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+  "homepage": "https://docs.nvidia.com/skills/skillevaluator/",
+  "topics": [
+    "agent-evaluation",
+    "agent-plugins",
+    "agent-security",
+    "agent-skills",
+    "agentic-ai",
+    "ai-agents",
+    "benchmark",
+    "ci-templates",
+    "claude-code",
+    "codex",
+    "evaluation",
+    "github-actions",
+    "harbor-framework",
+    "harness",
+    "plugin",
+    "plugin-evaluation",
+    "security-scanner",
+    "skill-evaluation",
+    "skill-evaluator",
+    "skills"
+  ],
+  "language": "Python",
+  "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache License 2.0",
+    "translateAllowed": false,
+    "reason": "설명서에 'All rights reserved' 표기가 있어 설명서 전문을 번역하지 않습니다.",
+    "plain": "누구나 자유롭게 쓰고 고치고 나눌 수 있습니다. 나눌 때는 이용 조건 글과 저작권 표시, 알림 글(NOTICE 파일이 있을 때)을 함께 넣고, 고쳤으면 고쳤다고 밝혀야 합니다."
+  },
+  "createdAt": "2026-06-24T02:32:26Z",
+  "pushedAt": "2027-01-02T01:00:13Z",
+  "ageDays": 192,
+  "isFork": false,
+  "parentFullName": null,
+  "ownerType": "Organization",
+  "ownerLogin": "NVIDIA",
+  "repoId": 1278676884,
+  "archived": false,
+  "defaultBranch": "main",
+  "starsTotal": 5908,
+  "forks": 524,
+  "readme": {
+    "found": true,
+    "path": "README.md",
+    "bytes": 16488,
+    "sha256": "d9b87db80f22347b23e94ec03215193230cfdefcdba25091d473dbb8d73fad36",
+    "fetchedAt": "2027-01-02T10:40:51+09:00"
+  },
+  "signals": {
+    "kind": "claude-plugin",
+    "hasSkillMd": true,
+    "hasPluginManifest": true,
+    "webDemoUrl": "",
+    "installers": [],
+    "executableFiles": [
+      "src/skillevaluator/tier3/reference_skills/api-caller/scripts/call_api.py",
+      "src/skillevaluator/tier3/reference_skills/api-caller/scripts/parse_openapi.py",
+      "src/skillevaluator/tier3/reference_skills/api-caller/scripts/url_safety.py",
+      "src/skillevaluator/tier3/reference_skills/calculator/scripts/calc.py",
+      "src/skillevaluator/tier3/reference_skills/create-custom-grader/evals/files/create-custom-grader-002/csv-summary/scripts/summarize.py",
+      "src/skillevaluator/tier3/reference_skills/task-list/scripts/tasks.py",
+      "src/skillevaluator/tier3/reference_skills/text-analyzer/scripts/analyze_text.py",
+      "tests/fixtures/skills/lookup-code/scripts/lookup.py",
+      "tests/fixtures/skills/simple/scripts/summarize.py"
+    ],
+    "commandBlocks": 13,
+    "pipeToShell": false,
+    "requiresApiKey": false,
+    "mentionsPaidPlan": false,
+    "needsCoding": false
+  },
+  "ease": {
+    "level": "paste",
+    "ruleIds": [
+      "E3-1"
+    ],
+    "candidateReady": false
+  },
+  "prerequisites": [
+    "claude-paid",
+    "api-key-optional",
+    "terminal"
+  ],
+  "checks": [
+    {
+      "id": "executables",
+      "text": "이 플러그인에는 스크립트(실행되는 파일) 9개가 들어 있어, 쓰는 동안 Claude가 그 파일을 실행할 수 있습니다."
+    }
+  ],
+  "trending": {
+    "firstSeen": "2027-01-02",
+    "lastSeen": "2027-01-02",
+    "daysSeen": 1,
+    "streak": 1
+  },
+  "status": {
+    "exists": true,
+    "lastCheckedAt": "2027-01-02T10:40:24+09:00",
+    "installGuideHidden": false,
+    "hideReason": ""
+  },
+  "updatedAt": "2027-01-02T10:40:51+09:00"
+}

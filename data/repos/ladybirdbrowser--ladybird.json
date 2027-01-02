@@ -1,0 +1,73 @@
+{
+  "slug": "ladybirdbrowser--ladybird",
+  "fullName": "LadybirdBrowser/ladybird",
+  "url": "https://github.com/LadybirdBrowser/ladybird",
+  "description": "Truly independent web browser",
+  "homepage": "https://ladybird.org",
+  "topics": [
+    "browser",
+    "browser-engine"
+  ],
+  "language": "Rust",
+  "license": {
+    "spdx": "BSD-2-Clause",
+    "name": "BSD 2-Clause \"Simplified\" License",
+    "translateAllowed": true,
+    "reason": "",
+    "plain": "누구나 자유롭게 쓰고 고치고 나눌 수 있습니다. 나눌 때는 저작권 표시와 이용 조건 글을 함께 넣어야 합니다."
+  },
+  "createdAt": "2024-05-30T09:18:10Z",
+  "pushedAt": "2027-01-02T01:27:13Z",
+  "ageDays": 947,
+  "isFork": false,
+  "parentFullName": null,
+  "ownerType": "Organization",
+  "ownerLogin": "LadybirdBrowser",
+  "repoId": 808045485,
+  "archived": false,
+  "defaultBranch": "master",
+  "starsTotal": 73637,
+  "forks": 3564,
+  "readme": {
+    "found": true,
+    "path": "README.md",
+    "bytes": 2518,
+    "sha256": "08aac035fd0090f55eb1315fe5f8aaa010ce2876299d55241c7e2e97f6a7605c",
+    "fetchedAt": "2027-01-02T10:40:51+09:00"
+  },
+  "signals": {
+    "kind": "unknown",
+    "hasSkillMd": false,
+    "hasPluginManifest": false,
+    "webDemoUrl": "",
+    "installers": [],
+    "executableFiles": [],
+    "commandBlocks": 0,
+    "pipeToShell": false,
+    "requiresApiKey": false,
+    "mentionsPaidPlan": false,
+    "needsCoding": false
+  },
+  "ease": {
+    "level": "unknown",
+    "ruleIds": [
+      "E5-3"
+    ],
+    "candidateReady": false
+  },
+  "prerequisites": [],
+  "checks": [],
+  "trending": {
+    "firstSeen": "2027-01-02",
+    "lastSeen": "2027-01-02",
+    "daysSeen": 1,
+    "streak": 1
+  },
+  "status": {
+    "exists": true,
+    "lastCheckedAt": "2027-01-02T10:40:22+09:00",
+    "installGuideHidden": false,
+    "hideReason": ""
+  },
+  "updatedAt": "2027-01-02T10:40:51+09:00"
+}

@@ -1,6 +1,24 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "items": [
+    {
+      "slug": "leaperone--multipost-extension",
+      "topic": "marketing",
+      "label": "마케팅·홍보",
+      "addedAt": "2027-01-02"
+    },
+    {
+      "slug": "mifi--lossless-cut",
+      "topic": "video-editor",
+      "label": "영상 편집·화면 녹화",
+      "addedAt": "2027-01-02"
+    },
+    {
+      "slug": "twentyhq--twenty",
+      "topic": "crm",
+      "label": "고객 관리",
+      "addedAt": "2027-01-02"
+    },
     {
       "slug": "fishjar--kiss-translator",
       "topic": "translation",

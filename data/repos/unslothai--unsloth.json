@@ -1,0 +1,106 @@
+{
+  "slug": "unslothai--unsloth",
+  "fullName": "unslothai/unsloth",
+  "url": "https://github.com/unslothai/unsloth",
+  "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+  "homepage": "https://unsloth.ai",
+  "topics": [
+    "agent",
+    "ai",
+    "chatgpt",
+    "deepseek",
+    "fine-tuning",
+    "gemma",
+    "image-generation",
+    "llama",
+    "llm",
+    "llms",
+    "openai",
+    "python",
+    "qwen",
+    "reinforcement-learning",
+    "self-hosted",
+    "stable-diffusion",
+    "text-to-speech",
+    "tts",
+    "ui",
+    "unsloth"
+  ],
+  "language": "Python",
+  "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache License 2.0",
+    "translateAllowed": true,
+    "reason": "",
+    "plain": "누구나 자유롭게 쓰고 고치고 나눌 수 있습니다. 나눌 때는 이용 조건 글과 저작권 표시, 알림 글(NOTICE 파일이 있을 때)을 함께 넣고, 고쳤으면 고쳤다고 밝혀야 합니다."
+  },
+  "createdAt": "2023-11-29T16:50:09Z",
+  "pushedAt": "2027-01-02T01:39:16Z",
+  "ageDays": 1129,
+  "isFork": false,
+  "parentFullName": null,
+  "ownerType": "Organization",
+  "ownerLogin": "unslothai",
+  "repoId": 725205304,
+  "archived": false,
+  "defaultBranch": "main",
+  "starsTotal": 86621,
+  "forks": 8132,
+  "readme": {
+    "found": true,
+    "path": "README.md",
+    "bytes": 27422,
+    "sha256": "422cbef72dbc5b3a6e47a095b65c9894ca1c759541617bf67306f91ca1f84991",
+    "fetchedAt": "2027-01-02T10:40:51+09:00"
+  },
+  "signals": {
+    "kind": "model",
+    "hasSkillMd": true,
+    "hasPluginManifest": false,
+    "webDemoUrl": "",
+    "installers": [
+      "exe",
+      "dmg",
+      "appimage",
+      "deb"
+    ],
+    "executableFiles": [],
+    "commandBlocks": 35,
+    "pipeToShell": true,
+    "requiresApiKey": false,
+    "mentionsPaidPlan": false,
+    "needsCoding": false
+  },
+  "ease": {
+    "level": "dev",
+    "ruleIds": [
+      "E4-2"
+    ],
+    "candidateReady": false
+  },
+  "prerequisites": [
+    "api-key-optional",
+    "terminal",
+    "other-account",
+    "coding"
+  ],
+  "checks": [
+    {
+      "id": "pipe-to-shell",
+      "text": "인터넷에서 받은 것을 바로 실행하는 명령이 설명서에 있습니다."
+    }
+  ],
+  "trending": {
+    "firstSeen": "2027-01-02",
+    "lastSeen": "2027-01-02",
+    "daysSeen": 1,
+    "streak": 1
+  },
+  "status": {
+    "exists": true,
+    "lastCheckedAt": "2027-01-02T10:40:23+09:00",
+    "installGuideHidden": false,
+    "hideReason": ""
+  },
+  "updatedAt": "2027-01-02T10:40:51+09:00"
+}

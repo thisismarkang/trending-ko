@@ -23,8 +23,8 @@
     "plain": "누구나 자유롭게 쓰고 고치고 나눌 수 있습니다. 나눌 때는 저작권 표시와 이용 조건 글을 함께 넣어야 합니다."
   },
   "createdAt": "2026-10-25T15:39:06Z",
-  "pushedAt": "2026-12-31T00:56:01Z",
-  "ageDays": 66,
+  "pushedAt": "2027-01-01T12:05:49Z",
+  "ageDays": 68,
   "isFork": false,
   "parentFullName": null,
   "ownerType": "User",
@@ -32,14 +32,14 @@
   "repoId": 1433352633,
   "archived": false,
   "defaultBranch": "main",
-  "starsTotal": 2823,
-  "forks": 427,
+  "starsTotal": 3350,
+  "forks": 513,
   "readme": {
     "found": true,
     "path": "README.md",
-    "bytes": 18206,
-    "sha256": "705f95f8218a1bcfa8f5a9aaf413b9301e9a0711d0653bb4937ccca3f50a76e7",
-    "fetchedAt": "2026-12-31T10:19:50+09:00"
+    "bytes": 19042,
+    "sha256": "402e0bac117bff821d0f7f1b8ba44061e9bb94cc41330c94dcb82e10b72486d2",
+    "fetchedAt": "2027-01-02T10:40:51+09:00"
   },
   "signals": {
     "kind": "mcp-server",
@@ -79,9 +79,9 @@
   },
   "status": {
     "exists": true,
-    "lastCheckedAt": "2026-12-31T10:19:25+09:00",
+    "lastCheckedAt": "2027-01-02T10:40:35+09:00",
     "installGuideHidden": false,
     "hideReason": ""
   },
-  "updatedAt": "2026-12-31T10:19:50+09:00"
+  "updatedAt": "2027-01-02T10:40:51+09:00"
 }

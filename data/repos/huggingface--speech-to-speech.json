@@ -1,0 +1,84 @@
+{
+  "slug": "huggingface--speech-to-speech",
+  "fullName": "huggingface/speech-to-speech",
+  "url": "https://github.com/huggingface/speech-to-speech",
+  "description": "Build voice agents with open-source models",
+  "homepage": "",
+  "topics": [
+    "ai",
+    "assistant",
+    "language-model",
+    "machine-learning",
+    "python",
+    "speech",
+    "speech-synthesis",
+    "speech-to-text",
+    "speech-translation"
+  ],
+  "language": "Python",
+  "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache License 2.0",
+    "translateAllowed": false,
+    "reason": "설명서에 'Non-Commercial' 표기가 있어 설명서 전문을 번역하지 않습니다.",
+    "plain": "누구나 자유롭게 쓰고 고치고 나눌 수 있습니다. 나눌 때는 이용 조건 글과 저작권 표시, 알림 글(NOTICE 파일이 있을 때)을 함께 넣고, 고쳤으면 고쳤다고 밝혀야 합니다."
+  },
+  "createdAt": "2024-08-07T15:32:09Z",
+  "pushedAt": "2026-12-26T22:36:05Z",
+  "ageDays": 877,
+  "isFork": false,
+  "parentFullName": null,
+  "ownerType": "Organization",
+  "ownerLogin": "huggingface",
+  "repoId": 839428333,
+  "archived": false,
+  "defaultBranch": "main",
+  "starsTotal": 14776,
+  "forks": 1813,
+  "readme": {
+    "found": true,
+    "path": "README.md",
+    "bytes": 61537,
+    "sha256": "90bc28b1df7bdaf9a81c20b8c256fd508a7f6bd73b8106a44197f6f94d25c3eb",
+    "fetchedAt": "2027-01-02T10:40:51+09:00"
+  },
+  "signals": {
+    "kind": "model",
+    "hasSkillMd": false,
+    "hasPluginManifest": false,
+    "webDemoUrl": "",
+    "installers": [],
+    "executableFiles": [],
+    "commandBlocks": 40,
+    "pipeToShell": false,
+    "requiresApiKey": false,
+    "mentionsPaidPlan": false,
+    "needsCoding": true
+  },
+  "ease": {
+    "level": "dev",
+    "ruleIds": [
+      "E4-2"
+    ],
+    "candidateReady": false
+  },
+  "prerequisites": [
+    "ai-access",
+    "terminal",
+    "coding"
+  ],
+  "checks": [],
+  "trending": {
+    "firstSeen": "2027-01-02",
+    "lastSeen": "2027-01-02",
+    "daysSeen": 1,
+    "streak": 1
+  },
+  "status": {
+    "exists": true,
+    "lastCheckedAt": "2027-01-02T10:40:23+09:00",
+    "installGuideHidden": false,
+    "hideReason": ""
+  },
+  "updatedAt": "2027-01-02T10:40:51+09:00"
+}

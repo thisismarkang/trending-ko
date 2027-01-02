@@ -1,7 +1,8 @@
 {
   "slug": "shinyobjectz--raea",
   "daily": {
-    "2027-01-01": 9600
+    "2027-01-01": 9600,
+    "2027-01-02": 10323
   },
   "history": {
     "source": "api",

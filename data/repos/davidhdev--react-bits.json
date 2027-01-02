@@ -1,0 +1,95 @@
+{
+  "slug": "davidhdev--react-bits",
+  "fullName": "DavidHDev/react-bits",
+  "url": "https://github.com/DavidHDev/react-bits",
+  "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+  "homepage": "https://reactbits.dev",
+  "topics": [
+    "3d",
+    "animations",
+    "component-library",
+    "components",
+    "components-library",
+    "components-react",
+    "css-animations",
+    "javascript",
+    "react",
+    "react-components",
+    "reactjs",
+    "tailwind",
+    "tailwindcss",
+    "ui-components",
+    "ui-library",
+    "web"
+  ],
+  "language": "JavaScript",
+  "license": {
+    "spdx": "NOASSERTION",
+    "name": "Other",
+    "translateAllowed": false,
+    "reason": "이용 조건이 표준 형식이 아니라서 설명서 전문을 번역하지 않습니다.",
+    "plain": "이용 조건이 표준 형식이 아니라서 자동으로 읽지 못했습니다. 쓰기 전에 원문을 확인하세요."
+  },
+  "createdAt": "2024-08-06T06:54:54Z",
+  "pushedAt": "2027-01-01T07:48:31Z",
+  "ageDays": 879,
+  "isFork": false,
+  "parentFullName": null,
+  "ownerType": "User",
+  "ownerLogin": "DavidHDev",
+  "repoId": 838695230,
+  "archived": false,
+  "defaultBranch": "main",
+  "starsTotal": 56736,
+  "forks": 2959,
+  "readme": {
+    "found": true,
+    "path": "README.md",
+    "bytes": 12176,
+    "sha256": "5b7aa695fea6afabcf155c927e19fe3d67616808615c6542e43c513630c11683",
+    "fetchedAt": "2027-01-02T10:40:51+09:00"
+  },
+  "signals": {
+    "kind": "library",
+    "hasSkillMd": true,
+    "hasPluginManifest": false,
+    "webDemoUrl": "https://reactbits.dev",
+    "installers": [],
+    "executableFiles": [],
+    "commandBlocks": 3,
+    "pipeToShell": false,
+    "requiresApiKey": false,
+    "mentionsPaidPlan": false,
+    "needsCoding": false
+  },
+  "ease": {
+    "level": "dev",
+    "ruleIds": [
+      "E4-1"
+    ],
+    "candidateReady": false
+  },
+  "prerequisites": [
+    "terminal",
+    "coding"
+  ],
+  "checks": [
+    {
+      "id": "nonstandard-license",
+      "text": "이용 조건(라이선스)이 표준 형식이 아니라서 자동으로 읽지 못했습니다."
+    }
+  ],
+  "trending": {
+    "firstSeen": "2027-01-02",
+    "lastSeen": "2027-01-02",
+    "daysSeen": 1,
+    "streak": 1
+  },
+  "status": {
+    "exists": true,
+    "lastCheckedAt": "2027-01-02T10:40:25+09:00",
+    "installGuideHidden": false,
+    "hideReason": ""
+  },
+  "updatedAt": "2027-01-02T10:40:51+09:00"
+}

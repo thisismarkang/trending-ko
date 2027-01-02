@@ -33,8 +33,8 @@
     "plain": "누구나 자유롭게 쓰고 고치고 나눌 수 있습니다. 나눌 때는 저작권 표시와 이용 조건 글을 함께 넣어야 합니다."
   },
   "createdAt": "2025-05-07T02:50:19Z",
-  "pushedAt": "2027-01-01T01:12:13Z",
-  "ageDays": 604,
+  "pushedAt": "2027-01-02T01:39:51Z",
+  "ageDays": 605,
   "isFork": false,
   "parentFullName": null,
   "ownerType": "Organization",
@@ -42,14 +42,14 @@
   "repoId": 979115477,
   "archived": false,
   "defaultBranch": "main",
-  "starsTotal": 88302,
-  "forks": 12648,
+  "starsTotal": 88626,
+  "forks": 12702,
   "readme": {
     "found": true,
     "path": "README.md",
     "bytes": 12698,
     "sha256": "5d700705d99b1e11ebb7c55901c4fe2af692bf2bb2b4863b1f1a3fd68ba1cf33",
-    "fetchedAt": "2027-01-01T10:40:21+09:00"
+    "fetchedAt": "2027-01-02T10:40:51+09:00"
   },
   "signals": {
     "kind": "claude-skill",
@@ -103,9 +103,9 @@
   },
   "status": {
     "exists": true,
-    "lastCheckedAt": "2027-01-01T10:39:58+09:00",
+    "lastCheckedAt": "2027-01-02T10:40:36+09:00",
     "installGuideHidden": false,
     "hideReason": ""
   },
-  "updatedAt": "2027-01-01T10:40:21+09:00"
+  "updatedAt": "2027-01-02T10:40:51+09:00"
 }

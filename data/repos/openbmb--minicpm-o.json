@@ -20,7 +20,7 @@
   },
   "createdAt": "2024-01-29T05:30:33Z",
   "pushedAt": "2026-12-31T01:27:37Z",
-  "ageDays": 1068,
+  "ageDays": 1069,
   "isFork": false,
   "parentFullName": null,
   "ownerType": "Organization",
@@ -28,14 +28,14 @@
   "repoId": 749647889,
   "archived": false,
   "defaultBranch": "main",
-  "starsTotal": 28056,
-  "forks": 2209,
+  "starsTotal": 28389,
+  "forks": 2229,
   "readme": {
     "found": true,
     "path": "README.md",
     "bytes": 19965,
     "sha256": "49c43f486ceac05bfe93ff3f307a67ee4d0035e852794ed16e6f93794d07269c",
-    "fetchedAt": "2027-01-01T10:40:21+09:00"
+    "fetchedAt": "2027-01-02T10:40:51+09:00"
   },
   "signals": {
     "kind": "web-app",
@@ -61,15 +61,15 @@
   "checks": [],
   "trending": {
     "firstSeen": "2027-01-01",
-    "lastSeen": "2027-01-01",
-    "daysSeen": 1,
-    "streak": 1
+    "lastSeen": "2027-01-02",
+    "daysSeen": 2,
+    "streak": 2
   },
   "status": {
     "exists": true,
-    "lastCheckedAt": "2027-01-01T10:39:59+09:00",
+    "lastCheckedAt": "2027-01-02T10:40:20+09:00",
     "installGuideHidden": false,
     "hideReason": ""
   },
-  "updatedAt": "2027-01-01T10:40:21+09:00"
+  "updatedAt": "2027-01-02T10:40:51+09:00"
 }

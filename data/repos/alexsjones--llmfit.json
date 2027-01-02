@@ -1,0 +1,84 @@
+{
+  "slug": "alexsjones--llmfit",
+  "fullName": "AlexsJones/llmfit",
+  "url": "https://github.com/AlexsJones/llmfit",
+  "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+  "homepage": "",
+  "topics": [
+    "gguf",
+    "llm",
+    "localai",
+    "mlx",
+    "skill",
+    "unsloth"
+  ],
+  "language": "Rust",
+  "license": {
+    "spdx": "MIT",
+    "name": "MIT License",
+    "translateAllowed": true,
+    "reason": "",
+    "plain": "누구나 자유롭게 쓰고 고치고 나눌 수 있습니다. 나눌 때는 저작권 표시와 이용 조건 글을 함께 넣어야 합니다."
+  },
+  "createdAt": "2026-02-15T16:11:31Z",
+  "pushedAt": "2027-01-01T07:20:56Z",
+  "ageDays": 320,
+  "isFork": false,
+  "parentFullName": null,
+  "ownerType": "User",
+  "ownerLogin": "AlexsJones",
+  "repoId": 1158588224,
+  "archived": false,
+  "defaultBranch": "main",
+  "starsTotal": 42491,
+  "forks": 2813,
+  "readme": {
+    "found": true,
+    "path": "README.md",
+    "bytes": 15114,
+    "sha256": "d863c285489162d8366342c3c466f4079d4170dd0d4b1f17cd0d0937a3ec7ec2",
+    "fetchedAt": "2027-01-02T10:40:51+09:00"
+  },
+  "signals": {
+    "kind": "cli",
+    "hasSkillMd": true,
+    "hasPluginManifest": false,
+    "webDemoUrl": "",
+    "installers": [],
+    "executableFiles": [],
+    "commandBlocks": 21,
+    "pipeToShell": true,
+    "requiresApiKey": false,
+    "mentionsPaidPlan": false,
+    "needsCoding": false
+  },
+  "ease": {
+    "level": "paste",
+    "ruleIds": [
+      "E3-4"
+    ],
+    "candidateReady": false
+  },
+  "prerequisites": [
+    "terminal"
+  ],
+  "checks": [
+    {
+      "id": "pipe-to-shell",
+      "text": "인터넷에서 받은 것을 바로 실행하는 명령이 설명서에 있습니다."
+    }
+  ],
+  "trending": {
+    "firstSeen": "2027-01-02",
+    "lastSeen": "2027-01-02",
+    "daysSeen": 1,
+    "streak": 1
+  },
+  "status": {
+    "exists": true,
+    "lastCheckedAt": "2027-01-02T10:40:19+09:00",
+    "installGuideHidden": false,
+    "hideReason": ""
+  },
+  "updatedAt": "2027-01-02T10:40:51+09:00"
+}

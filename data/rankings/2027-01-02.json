@@ -1,0 +1,2137 @@
+{
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T10:40:51+09:00",
+  "trackedCount": 43,
+  "periods": {
+    "today": {
+      "label": "오늘",
+      "from": "2027-01-02",
+      "to": "2027-01-02",
+      "basis": "trending",
+      "coverage": "full",
+      "note": "",
+      "items": [
+        {
+          "rank": 1,
+          "slug": "physicsdolphin--nv-uefi-unlocker",
+          "gain": 1564,
+          "prevRank": 10,
+          "move": "up",
+          "moveBy": 9,
+          "streakDays": 3
+        },
+        {
+          "rank": 2,
+          "slug": "mattpocock--skills",
+          "gain": 1051,
+          "prevRank": 2,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 3
+        },
+        {
+          "rank": 3,
+          "slug": "firecrawl--firecrawl",
+          "gain": 909,
+          "prevRank": 6,
+          "move": "up",
+          "moveBy": 3,
+          "streakDays": 3
+        },
+        {
+          "rank": 4,
+          "slug": "t8y2--motty",
+          "gain": 124,
+          "prevRank": null,
+          "move": "new",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 5,
+          "slug": "alexsjones--llmfit",
+          "gain": 45,
+          "prevRank": null,
+          "move": "new",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 6,
+          "slug": "openbmb--minicpm-o",
+          "gain": 362,
+          "prevRank": 11,
+          "move": "up",
+          "moveBy": 5,
+          "streakDays": 2
+        },
+        {
+          "rank": 7,
+          "slug": "keygraphhq--shannon",
+          "gain": 444,
+          "prevRank": 3,
+          "move": "down",
+          "moveBy": 4,
+          "streakDays": 2
+        },
+        {
+          "rank": 8,
+          "slug": "soxoj--maigret",
+          "gain": 684,
+          "prevRank": 5,
+          "move": "down",
+          "moveBy": 3,
+          "streakDays": 2
+        },
+        {
+          "rank": 9,
+          "slug": "google--osv-scanner",
+          "gain": 144,
+          "prevRank": null,
+          "move": "new",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 10,
+          "slug": "ladybirdbrowser--ladybird",
+          "gain": 161,
+          "prevRank": null,
+          "move": "new",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 11,
+          "slug": "unslothai--unsloth",
+          "gain": 200,
+          "prevRank": null,
+          "move": "new",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 12,
+          "slug": "huggingface--speech-to-speech",
+          "gain": 195,
+          "prevRank": null,
+          "move": "new",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 13,
+          "slug": "hatchet-dev--hatchet",
+          "gain": 309,
+          "prevRank": 8,
+          "move": "down",
+          "moveBy": 5,
+          "streakDays": 2
+        },
+        {
+          "rank": 14,
+          "slug": "nvidia--skillevaluator",
+          "gain": 177,
+          "prevRank": null,
+          "move": "new",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 15,
+          "slug": "davidhdev--react-bits",
+          "gain": 397,
+          "prevRank": null,
+          "move": "new",
+          "moveBy": 0,
+          "streakDays": 1
+        }
+      ]
+    },
+    "week": {
+      "label": "이번 주",
+      "from": "2026-12-26",
+      "to": "2027-01-02",
+      "basis": "star-gain",
+      "coverage": "full",
+      "note": "개발자 관심(별) 이력의 날짜는 세계 표준시(UTC) 기준이라, 한국 날짜와 최대 하루 차이가 날 수 있습니다.",
+      "items": [
+        {
+          "rank": 1,
+          "slug": "bittersecurity--decepticon",
+          "gain": 9231,
+          "prevRank": 2,
+          "move": "up",
+          "moveBy": 1,
+          "streakDays": 3
+        },
+        {
+          "rank": 2,
+          "slug": "0x0funky--agent-sprite-forge",
+          "gain": 9179,
+          "prevRank": 1,
+          "move": "down",
+          "moveBy": 1,
+          "streakDays": 3
+        },
+        {
+          "rank": 3,
+          "slug": "thysrael--horizon",
+          "gain": 6819,
+          "prevRank": 3,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 3
+        },
+        {
+          "rank": 4,
+          "slug": "kalil0321--reverse-api-engineer",
+          "gain": 6564,
+          "prevRank": 4,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 3
+        },
+        {
+          "rank": 5,
+          "slug": "mattpocock--skills",
+          "gain": 6221,
+          "prevRank": 6,
+          "move": "up",
+          "moveBy": 1,
+          "streakDays": 3
+        },
+        {
+          "rank": 6,
+          "slug": "nextlevelbuilder--ui-ux-pro-max-skill",
+          "gain": 5969,
+          "prevRank": 5,
+          "move": "down",
+          "moveBy": 1,
+          "streakDays": 3
+        },
+        {
+          "rank": 7,
+          "slug": "cursor--plugins",
+          "gain": 5398,
+          "prevRank": 7,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 3
+        },
+        {
+          "rank": 8,
+          "slug": "opendatalab--mineru",
+          "gain": 5339,
+          "prevRank": 9,
+          "move": "up",
+          "moveBy": 1,
+          "streakDays": 3
+        },
+        {
+          "rank": 9,
+          "slug": "thisnick--agent-wechat",
+          "gain": 5041,
+          "prevRank": 8,
+          "move": "down",
+          "moveBy": 1,
+          "streakDays": 3
+        },
+        {
+          "rank": 10,
+          "slug": "physicsdolphin--nv-uefi-unlocker",
+          "gain": 4351,
+          "prevRank": 20,
+          "move": "up",
+          "moveBy": 10,
+          "streakDays": 3
+        },
+        {
+          "rank": 11,
+          "slug": "pbakaus--impeccable",
+          "gain": 3580,
+          "prevRank": 12,
+          "move": "up",
+          "moveBy": 1,
+          "streakDays": 3
+        },
+        {
+          "rank": 12,
+          "slug": "firecrawl--firecrawl",
+          "gain": 3444,
+          "prevRank": 18,
+          "move": "up",
+          "moveBy": 6,
+          "streakDays": 3
+        },
+        {
+          "rank": 13,
+          "slug": "thesysdev--openui",
+          "gain": 3246,
+          "prevRank": 10,
+          "move": "down",
+          "moveBy": 3,
+          "streakDays": 3
+        },
+        {
+          "rank": 14,
+          "slug": "sergebulaev--linkedin-skills",
+          "gain": 3146,
+          "prevRank": 15,
+          "move": "up",
+          "moveBy": 1,
+          "streakDays": 3
+        },
+        {
+          "rank": 15,
+          "slug": "shinyobjectz--raea",
+          "gain": 3061,
+          "prevRank": 14,
+          "move": "down",
+          "moveBy": 1,
+          "streakDays": 2
+        },
+        {
+          "rank": 16,
+          "slug": "togg53192-cmd--jailbreaks",
+          "gain": 3058,
+          "prevRank": 16,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 3
+        },
+        {
+          "rank": 17,
+          "slug": "obra--superpowers",
+          "gain": 2962,
+          "prevRank": 17,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 3
+        },
+        {
+          "rank": 18,
+          "slug": "future-agi--future-agi",
+          "gain": 2652,
+          "prevRank": 11,
+          "move": "down",
+          "moveBy": 7,
+          "streakDays": 3
+        },
+        {
+          "rank": 19,
+          "slug": "yushui2022--moltskin-browser",
+          "gain": 2408,
+          "prevRank": 21,
+          "move": "up",
+          "moveBy": 2,
+          "streakDays": 3
+        },
+        {
+          "rank": 20,
+          "slug": "rxinnotrstar--rxinns-video-museum",
+          "gain": 2397,
+          "prevRank": 13,
+          "move": "down",
+          "moveBy": 7,
+          "streakDays": 3
+        },
+        {
+          "rank": 21,
+          "slug": "nousresearch--hermes-agent",
+          "gain": 2387,
+          "prevRank": 22,
+          "move": "up",
+          "moveBy": 1,
+          "streakDays": 3
+        },
+        {
+          "rank": 22,
+          "slug": "openbmb--voxcpm",
+          "gain": 2261,
+          "prevRank": 24,
+          "move": "up",
+          "moveBy": 2,
+          "streakDays": 3
+        },
+        {
+          "rank": 23,
+          "slug": "google--or-tools",
+          "gain": 2140,
+          "prevRank": 23,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 3
+        },
+        {
+          "rank": 24,
+          "slug": "google-gemini--demolab",
+          "gain": 2115,
+          "prevRank": 19,
+          "move": "down",
+          "moveBy": 5,
+          "streakDays": 3
+        },
+        {
+          "rank": 25,
+          "slug": "davidhdev--react-bits",
+          "gain": 1688,
+          "prevRank": null,
+          "move": "new",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 26,
+          "slug": "coreyhaines31--marketingskills",
+          "gain": 1664,
+          "prevRank": 25,
+          "move": "down",
+          "moveBy": 1,
+          "streakDays": 3
+        },
+        {
+          "rank": 27,
+          "slug": "bytedance--deer-flow",
+          "gain": 1558,
+          "prevRank": 26,
+          "move": "down",
+          "moveBy": 1,
+          "streakDays": 2
+        },
+        {
+          "rank": 28,
+          "slug": "unslothai--unsloth",
+          "gain": 1425,
+          "prevRank": null,
+          "move": "new",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 29,
+          "slug": "infiniflow--ragflow",
+          "gain": 1424,
+          "prevRank": 28,
+          "move": "down",
+          "moveBy": 1,
+          "streakDays": 3
+        },
+        {
+          "rank": 30,
+          "slug": "t8y2--motty",
+          "gain": 1328,
+          "prevRank": null,
+          "move": "new",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 31,
+          "slug": "alibaba--open-code-review",
+          "gain": 1135,
+          "prevRank": 27,
+          "move": "down",
+          "moveBy": 4,
+          "streakDays": 3
+        },
+        {
+          "rank": 32,
+          "slug": "meta--astryx",
+          "gain": 914,
+          "prevRank": 29,
+          "move": "down",
+          "moveBy": 3,
+          "streakDays": 3
+        },
+        {
+          "rank": 33,
+          "slug": "ladybirdbrowser--ladybird",
+          "gain": 908,
+          "prevRank": null,
+          "move": "new",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 34,
+          "slug": "keygraphhq--shannon",
+          "gain": 823,
+          "prevRank": 31,
+          "move": "down",
+          "moveBy": 3,
+          "streakDays": 2
+        },
+        {
+          "rank": 35,
+          "slug": "agegr--pi-web",
+          "gain": 786,
+          "prevRank": 30,
+          "move": "down",
+          "moveBy": 5,
+          "streakDays": 3
+        },
+        {
+          "rank": 36,
+          "slug": "google--osv-scanner",
+          "gain": 784,
+          "prevRank": null,
+          "move": "new",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 37,
+          "slug": "huggingface--speech-to-speech",
+          "gain": 774,
+          "prevRank": null,
+          "move": "new",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 38,
+          "slug": "nvidia--skillevaluator",
+          "gain": 752,
+          "prevRank": null,
+          "move": "new",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 39,
+          "slug": "soxoj--maigret",
+          "gain": 746,
+          "prevRank": 33,
+          "move": "down",
+          "moveBy": 6,
+          "streakDays": 2
+        },
+        {
+          "rank": 40,
+          "slug": "openbmb--minicpm-o",
+          "gain": 660,
+          "prevRank": 34,
+          "move": "down",
+          "moveBy": 6,
+          "streakDays": 2
+        },
+        {
+          "rank": 41,
+          "slug": "alexsjones--llmfit",
+          "gain": 569,
+          "prevRank": null,
+          "move": "new",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 42,
+          "slug": "anthropics--claude-code-action",
+          "gain": 538,
+          "prevRank": 32,
+          "move": "down",
+          "moveBy": 10,
+          "streakDays": 3
+        },
+        {
+          "rank": 43,
+          "slug": "hatchet-dev--hatchet",
+          "gain": 273,
+          "prevRank": 35,
+          "move": "down",
+          "moveBy": 8,
+          "streakDays": 2
+        }
+      ]
+    },
+    "month": {
+      "label": "이번 달",
+      "from": "2026-12-03",
+      "to": "2027-01-02",
+      "basis": "star-gain",
+      "coverage": "full",
+      "note": "개발자 관심(별) 이력의 날짜는 세계 표준시(UTC) 기준이라, 한국 날짜와 최대 하루 차이가 날 수 있습니다.",
+      "items": [
+        {
+          "rank": 1,
+          "slug": "mattpocock--skills",
+          "gain": 26568,
+          "prevRank": 1,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 3
+        },
+        {
+          "rank": 2,
+          "slug": "bittersecurity--decepticon",
+          "gain": 26208,
+          "prevRank": 2,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 3
+        },
+        {
+          "rank": 3,
+          "slug": "nextlevelbuilder--ui-ux-pro-max-skill",
+          "gain": 20682,
+          "prevRank": 3,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 3
+        },
+        {
+          "rank": 4,
+          "slug": "obra--superpowers",
+          "gain": 15954,
+          "prevRank": 4,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 3
+        },
+        {
+          "rank": 5,
+          "slug": "pbakaus--impeccable",
+          "gain": 13872,
+          "prevRank": 5,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 3
+        },
+        {
+          "rank": 6,
+          "slug": "kalil0321--reverse-api-engineer",
+          "gain": 13545,
+          "prevRank": 7,
+          "move": "up",
+          "moveBy": 1,
+          "streakDays": 3
+        },
+        {
+          "rank": 7,
+          "slug": "thesysdev--openui",
+          "gain": 13153,
+          "prevRank": 6,
+          "move": "down",
+          "moveBy": 1,
+          "streakDays": 3
+        },
+        {
+          "rank": 8,
+          "slug": "firecrawl--firecrawl",
+          "gain": 12429,
+          "prevRank": 8,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 3
+        },
+        {
+          "rank": 9,
+          "slug": "cursor--plugins",
+          "gain": 12113,
+          "prevRank": 9,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 3
+        },
+        {
+          "rank": 10,
+          "slug": "nousresearch--hermes-agent",
+          "gain": 11745,
+          "prevRank": 10,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 3
+        },
+        {
+          "rank": 11,
+          "slug": "0x0funky--agent-sprite-forge",
+          "gain": 10441,
+          "prevRank": 11,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 3
+        },
+        {
+          "rank": 12,
+          "slug": "thysrael--horizon",
+          "gain": 9817,
+          "prevRank": 12,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 3
+        },
+        {
+          "rank": 13,
+          "slug": "togg53192-cmd--jailbreaks",
+          "gain": 8762,
+          "prevRank": 13,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 3
+        },
+        {
+          "rank": 14,
+          "slug": "google-gemini--demolab",
+          "gain": 8237,
+          "prevRank": 14,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 3
+        },
+        {
+          "rank": 15,
+          "slug": "rxinnotrstar--rxinns-video-museum",
+          "gain": 8157,
+          "prevRank": 15,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 3
+        },
+        {
+          "rank": 16,
+          "slug": "opendatalab--mineru",
+          "gain": 6534,
+          "prevRank": 18,
+          "move": "up",
+          "moveBy": 2,
+          "streakDays": 3
+        },
+        {
+          "rank": 17,
+          "slug": "future-agi--future-agi",
+          "gain": 6352,
+          "prevRank": 17,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 3
+        },
+        {
+          "rank": 18,
+          "slug": "coreyhaines31--marketingskills",
+          "gain": 6232,
+          "prevRank": 16,
+          "move": "down",
+          "moveBy": 2,
+          "streakDays": 3
+        },
+        {
+          "rank": 19,
+          "slug": "unslothai--unsloth",
+          "gain": 6149,
+          "prevRank": null,
+          "move": "new",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 20,
+          "slug": "thisnick--agent-wechat",
+          "gain": 5355,
+          "prevRank": 19,
+          "move": "down",
+          "moveBy": 1,
+          "streakDays": 3
+        },
+        {
+          "rank": 21,
+          "slug": "alibaba--open-code-review",
+          "gain": 4785,
+          "prevRank": 20,
+          "move": "down",
+          "moveBy": 1,
+          "streakDays": 3
+        },
+        {
+          "rank": 22,
+          "slug": "physicsdolphin--nv-uefi-unlocker",
+          "gain": 4683,
+          "prevRank": 26,
+          "move": "up",
+          "moveBy": 4,
+          "streakDays": 3
+        },
+        {
+          "rank": 23,
+          "slug": "meta--astryx",
+          "gain": 4083,
+          "prevRank": 21,
+          "move": "down",
+          "moveBy": 2,
+          "streakDays": 3
+        },
+        {
+          "rank": 24,
+          "slug": "shinyobjectz--raea",
+          "gain": 3995,
+          "prevRank": 22,
+          "move": "down",
+          "moveBy": 2,
+          "streakDays": 2
+        },
+        {
+          "rank": 25,
+          "slug": "t8y2--motty",
+          "gain": 3837,
+          "prevRank": null,
+          "move": "new",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 26,
+          "slug": "ladybirdbrowser--ladybird",
+          "gain": 3694,
+          "prevRank": null,
+          "move": "new",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 27,
+          "slug": "sergebulaev--linkedin-skills",
+          "gain": 3638,
+          "prevRank": 24,
+          "move": "down",
+          "moveBy": 3,
+          "streakDays": 3
+        },
+        {
+          "rank": 28,
+          "slug": "keygraphhq--shannon",
+          "gain": 3565,
+          "prevRank": 23,
+          "move": "down",
+          "moveBy": 5,
+          "streakDays": 2
+        },
+        {
+          "rank": 29,
+          "slug": "davidhdev--react-bits",
+          "gain": 3562,
+          "prevRank": null,
+          "move": "new",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 30,
+          "slug": "openbmb--voxcpm",
+          "gain": 3507,
+          "prevRank": 25,
+          "move": "down",
+          "moveBy": 5,
+          "streakDays": 3
+        },
+        {
+          "rank": 31,
+          "slug": "alexsjones--llmfit",
+          "gain": 3061,
+          "prevRank": null,
+          "move": "new",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 32,
+          "slug": "yushui2022--moltskin-browser",
+          "gain": 2953,
+          "prevRank": 27,
+          "move": "down",
+          "moveBy": 5,
+          "streakDays": 3
+        },
+        {
+          "rank": 33,
+          "slug": "google--or-tools",
+          "gain": 2653,
+          "prevRank": 28,
+          "move": "down",
+          "moveBy": 5,
+          "streakDays": 3
+        },
+        {
+          "rank": 34,
+          "slug": "bytedance--deer-flow",
+          "gain": 2436,
+          "prevRank": 29,
+          "move": "down",
+          "moveBy": 5,
+          "streakDays": 2
+        },
+        {
+          "rank": 35,
+          "slug": "infiniflow--ragflow",
+          "gain": 2397,
+          "prevRank": 30,
+          "move": "down",
+          "moveBy": 5,
+          "streakDays": 3
+        },
+        {
+          "rank": 36,
+          "slug": "soxoj--maigret",
+          "gain": 1530,
+          "prevRank": 31,
+          "move": "down",
+          "moveBy": 5,
+          "streakDays": 2
+        },
+        {
+          "rank": 37,
+          "slug": "agegr--pi-web",
+          "gain": 1528,
+          "prevRank": 32,
+          "move": "down",
+          "moveBy": 5,
+          "streakDays": 3
+        },
+        {
+          "rank": 38,
+          "slug": "anthropics--claude-code-action",
+          "gain": 1205,
+          "prevRank": 33,
+          "move": "down",
+          "moveBy": 5,
+          "streakDays": 3
+        },
+        {
+          "rank": 39,
+          "slug": "nvidia--skillevaluator",
+          "gain": 1147,
+          "prevRank": null,
+          "move": "new",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 40,
+          "slug": "google--osv-scanner",
+          "gain": 986,
+          "prevRank": null,
+          "move": "new",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 41,
+          "slug": "huggingface--speech-to-speech",
+          "gain": 901,
+          "prevRank": null,
+          "move": "new",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 42,
+          "slug": "openbmb--minicpm-o",
+          "gain": 888,
+          "prevRank": 34,
+          "move": "down",
+          "moveBy": 8,
+          "streakDays": 2
+        },
+        {
+          "rank": 43,
+          "slug": "hatchet-dev--hatchet",
+          "gain": 399,
+          "prevRank": 35,
+          "move": "down",
+          "moveBy": 8,
+          "streakDays": 2
+        }
+      ]
+    },
+    "quarter": {
+      "label": "분기",
+      "from": "2026-10-04",
+      "to": "2027-01-02",
+      "basis": "star-gain",
+      "coverage": "full",
+      "note": "개발자 관심(별) 이력의 날짜는 세계 표준시(UTC) 기준이라, 한국 날짜와 최대 하루 차이가 날 수 있습니다.",
+      "items": [
+        {
+          "rank": 1,
+          "slug": "mattpocock--skills",
+          "gain": 91016,
+          "prevRank": 1,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 3
+        },
+        {
+          "rank": 2,
+          "slug": "pbakaus--impeccable",
+          "gain": 59939,
+          "prevRank": 2,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 3
+        },
+        {
+          "rank": 3,
+          "slug": "obra--superpowers",
+          "gain": 54990,
+          "prevRank": 3,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 3
+        },
+        {
+          "rank": 4,
+          "slug": "nextlevelbuilder--ui-ux-pro-max-skill",
+          "gain": 46717,
+          "prevRank": 4,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 3
+        },
+        {
+          "rank": 5,
+          "slug": "firecrawl--firecrawl",
+          "gain": 41223,
+          "prevRank": 5,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 3
+        },
+        {
+          "rank": 6,
+          "slug": "togg53192-cmd--jailbreaks",
+          "gain": 30938,
+          "prevRank": 6,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 3
+        },
+        {
+          "rank": 7,
+          "slug": "nousresearch--hermes-agent",
+          "gain": 30707,
+          "prevRank": 7,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 3
+        },
+        {
+          "rank": 8,
+          "slug": "bittersecurity--decepticon",
+          "gain": 27668,
+          "prevRank": 8,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 3
+        },
+        {
+          "rank": 9,
+          "slug": "meta--astryx",
+          "gain": 25157,
+          "prevRank": 9,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 3
+        },
+        {
+          "rank": 10,
+          "slug": "cursor--plugins",
+          "gain": 23674,
+          "prevRank": 10,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 3
+        },
+        {
+          "rank": 11,
+          "slug": "thesysdev--openui",
+          "gain": 19629,
+          "prevRank": 12,
+          "move": "up",
+          "moveBy": 1,
+          "streakDays": 3
+        },
+        {
+          "rank": 12,
+          "slug": "alibaba--open-code-review",
+          "gain": 19571,
+          "prevRank": 11,
+          "move": "down",
+          "moveBy": 1,
+          "streakDays": 3
+        },
+        {
+          "rank": 13,
+          "slug": "coreyhaines31--marketingskills",
+          "gain": 17878,
+          "prevRank": 13,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 3
+        },
+        {
+          "rank": 14,
+          "slug": "kalil0321--reverse-api-engineer",
+          "gain": 17281,
+          "prevRank": 14,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 3
+        },
+        {
+          "rank": 15,
+          "slug": "thysrael--horizon",
+          "gain": 15938,
+          "prevRank": 15,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 3
+        },
+        {
+          "rank": 16,
+          "slug": "0x0funky--agent-sprite-forge",
+          "gain": 12541,
+          "prevRank": 17,
+          "move": "up",
+          "moveBy": 1,
+          "streakDays": 3
+        },
+        {
+          "rank": 17,
+          "slug": "google-gemini--demolab",
+          "gain": 12459,
+          "prevRank": 16,
+          "move": "down",
+          "moveBy": 1,
+          "streakDays": 3
+        },
+        {
+          "rank": 18,
+          "slug": "opendatalab--mineru",
+          "gain": 10524,
+          "prevRank": 18,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 3
+        },
+        {
+          "rank": 19,
+          "slug": "unslothai--unsloth",
+          "gain": 9975,
+          "prevRank": null,
+          "move": "new",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 20,
+          "slug": "physicsdolphin--nv-uefi-unlocker",
+          "gain": 9646,
+          "prevRank": 25,
+          "move": "up",
+          "moveBy": 5,
+          "streakDays": 3
+        },
+        {
+          "rank": 21,
+          "slug": "shinyobjectz--raea",
+          "gain": 9602,
+          "prevRank": 19,
+          "move": "down",
+          "moveBy": 2,
+          "streakDays": 2
+        },
+        {
+          "rank": 22,
+          "slug": "openbmb--voxcpm",
+          "gain": 9008,
+          "prevRank": 20,
+          "move": "down",
+          "moveBy": 2,
+          "streakDays": 3
+        },
+        {
+          "rank": 23,
+          "slug": "davidhdev--react-bits",
+          "gain": 8662,
+          "prevRank": null,
+          "move": "new",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 24,
+          "slug": "rxinnotrstar--rxinns-video-museum",
+          "gain": 8161,
+          "prevRank": 21,
+          "move": "down",
+          "moveBy": 3,
+          "streakDays": 3
+        },
+        {
+          "rank": 25,
+          "slug": "ladybirdbrowser--ladybird",
+          "gain": 7910,
+          "prevRank": null,
+          "move": "new",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 26,
+          "slug": "keygraphhq--shannon",
+          "gain": 7902,
+          "prevRank": 22,
+          "move": "down",
+          "moveBy": 4,
+          "streakDays": 2
+        },
+        {
+          "rank": 27,
+          "slug": "t8y2--motty",
+          "gain": 6933,
+          "prevRank": null,
+          "move": "new",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 28,
+          "slug": "future-agi--future-agi",
+          "gain": 6571,
+          "prevRank": 23,
+          "move": "down",
+          "moveBy": 5,
+          "streakDays": 3
+        },
+        {
+          "rank": 29,
+          "slug": "infiniflow--ragflow",
+          "gain": 6209,
+          "prevRank": 24,
+          "move": "down",
+          "moveBy": 5,
+          "streakDays": 3
+        },
+        {
+          "rank": 30,
+          "slug": "sergebulaev--linkedin-skills",
+          "gain": 6001,
+          "prevRank": 26,
+          "move": "down",
+          "moveBy": 4,
+          "streakDays": 3
+        },
+        {
+          "rank": 31,
+          "slug": "thisnick--agent-wechat",
+          "gain": 5630,
+          "prevRank": 27,
+          "move": "down",
+          "moveBy": 4,
+          "streakDays": 3
+        },
+        {
+          "rank": 32,
+          "slug": "bytedance--deer-flow",
+          "gain": 5581,
+          "prevRank": 28,
+          "move": "down",
+          "moveBy": 4,
+          "streakDays": 2
+        },
+        {
+          "rank": 33,
+          "slug": "nvidia--skillevaluator",
+          "gain": 5379,
+          "prevRank": null,
+          "move": "new",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 34,
+          "slug": "alexsjones--llmfit",
+          "gain": 5233,
+          "prevRank": null,
+          "move": "new",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 35,
+          "slug": "soxoj--maigret",
+          "gain": 5044,
+          "prevRank": 29,
+          "move": "down",
+          "moveBy": 6,
+          "streakDays": 2
+        },
+        {
+          "rank": 36,
+          "slug": "yushui2022--moltskin-browser",
+          "gain": 3350,
+          "prevRank": 32,
+          "move": "down",
+          "moveBy": 4,
+          "streakDays": 3
+        },
+        {
+          "rank": 37,
+          "slug": "agegr--pi-web",
+          "gain": 3114,
+          "prevRank": 30,
+          "move": "down",
+          "moveBy": 7,
+          "streakDays": 3
+        },
+        {
+          "rank": 38,
+          "slug": "google--or-tools",
+          "gain": 3011,
+          "prevRank": 31,
+          "move": "down",
+          "moveBy": 7,
+          "streakDays": 3
+        },
+        {
+          "rank": 39,
+          "slug": "anthropics--claude-code-action",
+          "gain": 2029,
+          "prevRank": 33,
+          "move": "down",
+          "moveBy": 6,
+          "streakDays": 3
+        },
+        {
+          "rank": 40,
+          "slug": "openbmb--minicpm-o",
+          "gain": 1690,
+          "prevRank": 34,
+          "move": "down",
+          "moveBy": 6,
+          "streakDays": 2
+        },
+        {
+          "rank": 41,
+          "slug": "google--osv-scanner",
+          "gain": 1576,
+          "prevRank": null,
+          "move": "new",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 42,
+          "slug": "huggingface--speech-to-speech",
+          "gain": 1557,
+          "prevRank": null,
+          "move": "new",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 43,
+          "slug": "hatchet-dev--hatchet",
+          "gain": 752,
+          "prevRank": 35,
+          "move": "down",
+          "moveBy": 8,
+          "streakDays": 2
+        }
+      ]
+    },
+    "half": {
+      "label": "반기",
+      "from": "2026-07-06",
+      "to": "2027-01-02",
+      "basis": "star-gain",
+      "coverage": "full",
+      "note": "개발자 관심(별) 이력의 날짜는 세계 표준시(UTC) 기준이라, 한국 날짜와 최대 하루 차이가 날 수 있습니다.",
+      "items": [
+        {
+          "rank": 1,
+          "slug": "mattpocock--skills",
+          "gain": 209135,
+          "prevRank": 1,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 3
+        },
+        {
+          "rank": 2,
+          "slug": "obra--superpowers",
+          "gain": 105114,
+          "prevRank": 2,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 3
+        },
+        {
+          "rank": 3,
+          "slug": "pbakaus--impeccable",
+          "gain": 91713,
+          "prevRank": 3,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 3
+        },
+        {
+          "rank": 4,
+          "slug": "firecrawl--firecrawl",
+          "gain": 84953,
+          "prevRank": 4,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 3
+        },
+        {
+          "rank": 5,
+          "slug": "nextlevelbuilder--ui-ux-pro-max-skill",
+          "gain": 78622,
+          "prevRank": 5,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 3
+        },
+        {
+          "rank": 6,
+          "slug": "nousresearch--hermes-agent",
+          "gain": 73439,
+          "prevRank": 6,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 3
+        },
+        {
+          "rank": 7,
+          "slug": "alibaba--open-code-review",
+          "gain": 52807,
+          "prevRank": 7,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 3
+        },
+        {
+          "rank": 8,
+          "slug": "coreyhaines31--marketingskills",
+          "gain": 34123,
+          "prevRank": 8,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 3
+        },
+        {
+          "rank": 9,
+          "slug": "togg53192-cmd--jailbreaks",
+          "gain": 33195,
+          "prevRank": 10,
+          "move": "up",
+          "moveBy": 1,
+          "streakDays": 3
+        },
+        {
+          "rank": 10,
+          "slug": "meta--astryx",
+          "gain": 32565,
+          "prevRank": 9,
+          "move": "down",
+          "moveBy": 1,
+          "streakDays": 3
+        },
+        {
+          "rank": 11,
+          "slug": "cursor--plugins",
+          "gain": 31037,
+          "prevRank": 11,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 3
+        },
+        {
+          "rank": 12,
+          "slug": "bittersecurity--decepticon",
+          "gain": 28753,
+          "prevRank": 12,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 3
+        },
+        {
+          "rank": 13,
+          "slug": "thesysdev--openui",
+          "gain": 21870,
+          "prevRank": 13,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 3
+        },
+        {
+          "rank": 14,
+          "slug": "unslothai--unsloth",
+          "gain": 19625,
+          "prevRank": null,
+          "move": "new",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 15,
+          "slug": "opendatalab--mineru",
+          "gain": 18473,
+          "prevRank": 14,
+          "move": "down",
+          "moveBy": 1,
+          "streakDays": 3
+        },
+        {
+          "rank": 16,
+          "slug": "thysrael--horizon",
+          "gain": 17692,
+          "prevRank": 15,
+          "move": "down",
+          "moveBy": 1,
+          "streakDays": 3
+        },
+        {
+          "rank": 17,
+          "slug": "kalil0321--reverse-api-engineer",
+          "gain": 17644,
+          "prevRank": 16,
+          "move": "down",
+          "moveBy": 1,
+          "streakDays": 3
+        },
+        {
+          "rank": 18,
+          "slug": "openbmb--voxcpm",
+          "gain": 14969,
+          "prevRank": 17,
+          "move": "down",
+          "moveBy": 1,
+          "streakDays": 3
+        },
+        {
+          "rank": 19,
+          "slug": "davidhdev--react-bits",
+          "gain": 14543,
+          "prevRank": null,
+          "move": "new",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 20,
+          "slug": "infiniflow--ragflow",
+          "gain": 13885,
+          "prevRank": 18,
+          "move": "down",
+          "moveBy": 2,
+          "streakDays": 3
+        },
+        {
+          "rank": 21,
+          "slug": "alexsjones--llmfit",
+          "gain": 13802,
+          "prevRank": null,
+          "move": "new",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 22,
+          "slug": "0x0funky--agent-sprite-forge",
+          "gain": 13669,
+          "prevRank": 20,
+          "move": "down",
+          "moveBy": 2,
+          "streakDays": 3
+        },
+        {
+          "rank": 23,
+          "slug": "bytedance--deer-flow",
+          "gain": 13356,
+          "prevRank": 19,
+          "move": "down",
+          "moveBy": 4,
+          "streakDays": 2
+        },
+        {
+          "rank": 24,
+          "slug": "google-gemini--demolab",
+          "gain": 12459,
+          "prevRank": 21,
+          "move": "down",
+          "moveBy": 3,
+          "streakDays": 3
+        },
+        {
+          "rank": 25,
+          "slug": "keygraphhq--shannon",
+          "gain": 11381,
+          "prevRank": 22,
+          "move": "down",
+          "moveBy": 3,
+          "streakDays": 2
+        },
+        {
+          "rank": 26,
+          "slug": "ladybirdbrowser--ladybird",
+          "gain": 10243,
+          "prevRank": null,
+          "move": "new",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 27,
+          "slug": "sergebulaev--linkedin-skills",
+          "gain": 9710,
+          "prevRank": 24,
+          "move": "down",
+          "moveBy": 3,
+          "streakDays": 3
+        },
+        {
+          "rank": 28,
+          "slug": "physicsdolphin--nv-uefi-unlocker",
+          "gain": 9646,
+          "prevRank": 29,
+          "move": "up",
+          "moveBy": 1,
+          "streakDays": 3
+        },
+        {
+          "rank": 29,
+          "slug": "shinyobjectz--raea",
+          "gain": 9602,
+          "prevRank": 23,
+          "move": "down",
+          "moveBy": 6,
+          "streakDays": 2
+        },
+        {
+          "rank": 30,
+          "slug": "huggingface--speech-to-speech",
+          "gain": 9446,
+          "prevRank": null,
+          "move": "new",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 31,
+          "slug": "agegr--pi-web",
+          "gain": 9021,
+          "prevRank": 25,
+          "move": "down",
+          "moveBy": 6,
+          "streakDays": 3
+        },
+        {
+          "rank": 32,
+          "slug": "soxoj--maigret",
+          "gain": 8559,
+          "prevRank": 26,
+          "move": "down",
+          "moveBy": 6,
+          "streakDays": 2
+        },
+        {
+          "rank": 33,
+          "slug": "rxinnotrstar--rxinns-video-museum",
+          "gain": 8163,
+          "prevRank": 27,
+          "move": "down",
+          "moveBy": 6,
+          "streakDays": 3
+        },
+        {
+          "rank": 34,
+          "slug": "future-agi--future-agi",
+          "gain": 7378,
+          "prevRank": 28,
+          "move": "down",
+          "moveBy": 6,
+          "streakDays": 3
+        },
+        {
+          "rank": 35,
+          "slug": "t8y2--motty",
+          "gain": 6933,
+          "prevRank": null,
+          "move": "new",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 36,
+          "slug": "nvidia--skillevaluator",
+          "gain": 5908,
+          "prevRank": null,
+          "move": "new",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 37,
+          "slug": "thisnick--agent-wechat",
+          "gain": 5680,
+          "prevRank": 30,
+          "move": "down",
+          "moveBy": 7,
+          "streakDays": 3
+        },
+        {
+          "rank": 38,
+          "slug": "google--or-tools",
+          "gain": 3453,
+          "prevRank": 31,
+          "move": "down",
+          "moveBy": 7,
+          "streakDays": 3
+        },
+        {
+          "rank": 39,
+          "slug": "yushui2022--moltskin-browser",
+          "gain": 3350,
+          "prevRank": 33,
+          "move": "down",
+          "moveBy": 6,
+          "streakDays": 3
+        },
+        {
+          "rank": 40,
+          "slug": "anthropics--claude-code-action",
+          "gain": 3212,
+          "prevRank": 32,
+          "move": "down",
+          "moveBy": 8,
+          "streakDays": 3
+        },
+        {
+          "rank": 41,
+          "slug": "openbmb--minicpm-o",
+          "gain": 2486,
+          "prevRank": 34,
+          "move": "down",
+          "moveBy": 7,
+          "streakDays": 2
+        },
+        {
+          "rank": 42,
+          "slug": "google--osv-scanner",
+          "gain": 2136,
+          "prevRank": null,
+          "move": "new",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 43,
+          "slug": "hatchet-dev--hatchet",
+          "gain": 1357,
+          "prevRank": 35,
+          "move": "down",
+          "moveBy": 8,
+          "streakDays": 2
+        }
+      ]
+    },
+    "year": {
+      "label": "올해",
+      "from": "2026-01-02",
+      "to": "2027-01-02",
+      "basis": "star-gain",
+      "coverage": "full",
+      "note": "개발자 관심(별) 이력의 날짜는 세계 표준시(UTC) 기준이라, 한국 날짜와 최대 하루 차이가 날 수 있습니다.",
+      "items": [
+        {
+          "rank": 1,
+          "slug": "mattpocock--skills",
+          "gain": 364892,
+          "prevRank": 1,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 3
+        },
+        {
+          "rank": 2,
+          "slug": "obra--superpowers",
+          "gain": 333940,
+          "prevRank": 2,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 3
+        },
+        {
+          "rank": 3,
+          "slug": "nousresearch--hermes-agent",
+          "gain": 278468,
+          "prevRank": 3,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 3
+        },
+        {
+          "rank": 4,
+          "slug": "nextlevelbuilder--ui-ux-pro-max-skill",
+          "gain": 174601,
+          "prevRank": 4,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 3
+        },
+        {
+          "rank": 5,
+          "slug": "firecrawl--firecrawl",
+          "gain": 157526,
+          "prevRank": 5,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 3
+        },
+        {
+          "rank": 6,
+          "slug": "pbakaus--impeccable",
+          "gain": 134464,
+          "prevRank": 6,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 3
+        },
+        {
+          "rank": 7,
+          "slug": "coreyhaines31--marketingskills",
+          "gain": 70602,
+          "prevRank": 8,
+          "move": "up",
+          "moveBy": 1,
+          "streakDays": 3
+        },
+        {
+          "rank": 8,
+          "slug": "bytedance--deer-flow",
+          "gain": 70044,
+          "prevRank": 7,
+          "move": "down",
+          "moveBy": 1,
+          "streakDays": 2
+        },
+        {
+          "rank": 9,
+          "slug": "alibaba--open-code-review",
+          "gain": 62485,
+          "prevRank": 9,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 3
+        },
+        {
+          "rank": 10,
+          "slug": "keygraphhq--shannon",
+          "gain": 52946,
+          "prevRank": 10,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 2
+        },
+        {
+          "rank": 11,
+          "slug": "openbmb--voxcpm",
+          "gain": 43763,
+          "prevRank": 11,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 3
+        },
+        {
+          "rank": 12,
+          "slug": "alexsjones--llmfit",
+          "gain": 42491,
+          "prevRank": null,
+          "move": "new",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 13,
+          "slug": "opendatalab--mineru",
+          "gain": 40928,
+          "prevRank": 12,
+          "move": "down",
+          "moveBy": 1,
+          "streakDays": 3
+        },
+        {
+          "rank": 14,
+          "slug": "meta--astryx",
+          "gain": 38472,
+          "prevRank": 13,
+          "move": "down",
+          "moveBy": 1,
+          "streakDays": 3
+        },
+        {
+          "rank": 15,
+          "slug": "unslothai--unsloth",
+          "gain": 37521,
+          "prevRank": null,
+          "move": "new",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 16,
+          "slug": "cursor--plugins",
+          "gain": 34409,
+          "prevRank": 15,
+          "move": "down",
+          "moveBy": 1,
+          "streakDays": 3
+        },
+        {
+          "rank": 17,
+          "slug": "togg53192-cmd--jailbreaks",
+          "gain": 33854,
+          "prevRank": 14,
+          "move": "down",
+          "moveBy": 3,
+          "streakDays": 3
+        },
+        {
+          "rank": 18,
+          "slug": "bittersecurity--decepticon",
+          "gain": 32854,
+          "prevRank": 16,
+          "move": "down",
+          "moveBy": 2,
+          "streakDays": 3
+        },
+        {
+          "rank": 19,
+          "slug": "thesysdev--openui",
+          "gain": 29296,
+          "prevRank": 17,
+          "move": "down",
+          "moveBy": 2,
+          "streakDays": 3
+        },
+        {
+          "rank": 20,
+          "slug": "infiniflow--ragflow",
+          "gain": 28156,
+          "prevRank": 18,
+          "move": "down",
+          "moveBy": 2,
+          "streakDays": 3
+        },
+        {
+          "rank": 21,
+          "slug": "thysrael--horizon",
+          "gain": 25285,
+          "prevRank": 20,
+          "move": "down",
+          "moveBy": 1,
+          "streakDays": 3
+        },
+        {
+          "rank": 22,
+          "slug": "soxoj--maigret",
+          "gain": 25105,
+          "prevRank": 19,
+          "move": "down",
+          "moveBy": 3,
+          "streakDays": 2
+        },
+        {
+          "rank": 23,
+          "slug": "davidhdev--react-bits",
+          "gain": 24642,
+          "prevRank": null,
+          "move": "new",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 24,
+          "slug": "kalil0321--reverse-api-engineer",
+          "gain": 18294,
+          "prevRank": 21,
+          "move": "down",
+          "moveBy": 3,
+          "streakDays": 3
+        },
+        {
+          "rank": 25,
+          "slug": "ladybirdbrowser--ladybird",
+          "gain": 18118,
+          "prevRank": null,
+          "move": "new",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 26,
+          "slug": "0x0funky--agent-sprite-forge",
+          "gain": 16726,
+          "prevRank": 22,
+          "move": "down",
+          "moveBy": 4,
+          "streakDays": 3
+        },
+        {
+          "rank": 27,
+          "slug": "google-gemini--demolab",
+          "gain": 12459,
+          "prevRank": 23,
+          "move": "down",
+          "moveBy": 4,
+          "streakDays": 3
+        },
+        {
+          "rank": 28,
+          "slug": "huggingface--speech-to-speech",
+          "gain": 10593,
+          "prevRank": null,
+          "move": "new",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 29,
+          "slug": "agegr--pi-web",
+          "gain": 9976,
+          "prevRank": 24,
+          "move": "down",
+          "moveBy": 5,
+          "streakDays": 3
+        },
+        {
+          "rank": 30,
+          "slug": "sergebulaev--linkedin-skills",
+          "gain": 9968,
+          "prevRank": 25,
+          "move": "down",
+          "moveBy": 5,
+          "streakDays": 3
+        },
+        {
+          "rank": 31,
+          "slug": "physicsdolphin--nv-uefi-unlocker",
+          "gain": 9646,
+          "prevRank": 31,
+          "move": "same",
+          "moveBy": 0,
+          "streakDays": 3
+        },
+        {
+          "rank": 32,
+          "slug": "shinyobjectz--raea",
+          "gain": 9602,
+          "prevRank": 26,
+          "move": "down",
+          "moveBy": 6,
+          "streakDays": 2
+        },
+        {
+          "rank": 33,
+          "slug": "future-agi--future-agi",
+          "gain": 8626,
+          "prevRank": 27,
+          "move": "down",
+          "moveBy": 6,
+          "streakDays": 3
+        },
+        {
+          "rank": 34,
+          "slug": "rxinnotrstar--rxinns-video-museum",
+          "gain": 8168,
+          "prevRank": 28,
+          "move": "down",
+          "moveBy": 6,
+          "streakDays": 3
+        },
+        {
+          "rank": 35,
+          "slug": "anthropics--claude-code-action",
+          "gain": 6966,
+          "prevRank": 29,
+          "move": "down",
+          "moveBy": 6,
+          "streakDays": 3
+        },
+        {
+          "rank": 36,
+          "slug": "t8y2--motty",
+          "gain": 6933,
+          "prevRank": null,
+          "move": "new",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 37,
+          "slug": "openbmb--minicpm-o",
+          "gain": 5926,
+          "prevRank": 30,
+          "move": "down",
+          "moveBy": 7,
+          "streakDays": 2
+        },
+        {
+          "rank": 38,
+          "slug": "nvidia--skillevaluator",
+          "gain": 5908,
+          "prevRank": null,
+          "move": "new",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 39,
+          "slug": "thisnick--agent-wechat",
+          "gain": 5856,
+          "prevRank": 32,
+          "move": "down",
+          "moveBy": 7,
+          "streakDays": 3
+        },
+        {
+          "rank": 40,
+          "slug": "google--osv-scanner",
+          "gain": 4478,
+          "prevRank": null,
+          "move": "new",
+          "moveBy": 0,
+          "streakDays": 1
+        },
+        {
+          "rank": 41,
+          "slug": "google--or-tools",
+          "gain": 4324,
+          "prevRank": 33,
+          "move": "down",
+          "moveBy": 8,
+          "streakDays": 3
+        },
+        {
+          "rank": 42,
+          "slug": "yushui2022--moltskin-browser",
+          "gain": 3350,
+          "prevRank": 34,
+          "move": "down",
+          "moveBy": 8,
+          "streakDays": 3
+        },
+        {
+          "rank": 43,
+          "slug": "hatchet-dev--hatchet",
+          "gain": 2486,
+          "prevRank": 35,
+          "move": "down",
+          "moveBy": 8,
+          "streakDays": 2
+        }
+      ]
+    }
+  }
+}

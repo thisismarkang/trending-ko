@@ -1,0 +1,104 @@
+{
+  "slug": "t8y2--motty",
+  "fullName": "t8y2/motty",
+  "url": "https://github.com/t8y2/motty",
+  "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+  "homepage": "https://motty.page",
+  "topics": [
+    "ai-assistant",
+    "docker",
+    "golang",
+    "homelab",
+    "nas",
+    "native",
+    "port-forwarding",
+    "rdp",
+    "self-hosted",
+    "sftp",
+    "ssh",
+    "ssh-client",
+    "terminal",
+    "viva",
+    "vnc",
+    "web-terminal"
+  ],
+  "language": "Go",
+  "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache License 2.0",
+    "translateAllowed": true,
+    "reason": "",
+    "plain": "누구나 자유롭게 쓰고 고치고 나눌 수 있습니다. 나눌 때는 이용 조건 글과 저작권 표시, 알림 글(NOTICE 파일이 있을 때)을 함께 넣고, 고쳤으면 고쳤다고 밝혀야 합니다."
+  },
+  "createdAt": "2026-10-22T09:56:24Z",
+  "pushedAt": "2027-01-01T15:49:42Z",
+  "ageDays": 72,
+  "isFork": false,
+  "parentFullName": null,
+  "ownerType": "User",
+  "ownerLogin": "t8y2",
+  "repoId": 1429553852,
+  "archived": false,
+  "defaultBranch": "main",
+  "starsTotal": 6933,
+  "forks": 626,
+  "readme": {
+    "found": true,
+    "path": "README.md",
+    "bytes": 36322,
+    "sha256": "bd2f7b51f4e080e7c1e26cf880c4938d8c71b54e11f09c38ee82423a20c16b6f",
+    "fetchedAt": "2027-01-02T10:40:51+09:00"
+  },
+  "signals": {
+    "kind": "cli",
+    "hasSkillMd": false,
+    "hasPluginManifest": false,
+    "webDemoUrl": "",
+    "installers": [
+      "exe",
+      "dmg",
+      "appimage",
+      "deb"
+    ],
+    "executableFiles": [
+      "internal/localshell/conpty/arm64/arm64/OpenConsole.exe",
+      "internal/localshell/conpty/x64/arm64/OpenConsole.exe",
+      "internal/localshell/conpty/x64/x64/OpenConsole.exe"
+    ],
+    "commandBlocks": 10,
+    "pipeToShell": false,
+    "requiresApiKey": false,
+    "mentionsPaidPlan": false,
+    "needsCoding": false
+  },
+  "ease": {
+    "level": "paste",
+    "ruleIds": [
+      "E3-4"
+    ],
+    "candidateReady": false
+  },
+  "prerequisites": [
+    "terminal",
+    "other-account-optional"
+  ],
+  "checks": [
+    {
+      "id": "executables",
+      "text": "설치 파일(.exe, .dmg, .appimage, .deb)을 내려받아 실행하는 방식입니다."
+    }
+  ],
+  "trending": {
+    "firstSeen": "2027-01-02",
+    "lastSeen": "2027-01-02",
+    "daysSeen": 1,
+    "streak": 1
+  },
+  "status": {
+    "exists": true,
+    "lastCheckedAt": "2027-01-02T10:40:19+09:00",
+    "installGuideHidden": false,
+    "hideReason": ""
+  },
+  "updatedAt": "2027-01-02T10:40:51+09:00"
+}

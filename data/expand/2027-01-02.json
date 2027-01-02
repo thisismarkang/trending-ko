@@ -1,0 +1,27 @@
+{
+  "date": "2027-01-02",
+  "added": [
+    {
+      "slug": "leaperone--multipost-extension",
+      "topic": "marketing",
+      "label": "마케팅·홍보"
+    },
+    {
+      "slug": "twentyhq--twenty",
+      "topic": "crm",
+      "label": "고객 관리"
+    },
+    {
+      "slug": "mifi--lossless-cut",
+      "topic": "video-editor",
+      "label": "영상 편집·화면 녹화"
+    }
+  ],
+  "passed": [
+    {
+      "slug": "excalidraw--excalidraw",
+      "topic": "whiteboard",
+      "reason": "개발자용으로 판정됨"
+    }
+  ]
+}

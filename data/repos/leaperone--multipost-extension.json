@@ -1,0 +1,84 @@
+{
+  "slug": "leaperone--multipost-extension",
+  "fullName": "leaperone/MultiPost-Extension",
+  "url": "https://github.com/leaperone/MultiPost-Extension",
+  "description": "A browser extension that helps users publish content to multiple social media platforms with one click.",
+  "homepage": "https://multipost.app",
+  "topics": [
+    "article",
+    "automation",
+    "content-platform",
+    "marketing",
+    "marketing-automation",
+    "social-media"
+  ],
+  "language": "TypeScript",
+  "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache License 2.0",
+    "translateAllowed": true,
+    "reason": "",
+    "plain": "누구나 자유롭게 쓰고 고치고 나눌 수 있습니다. 나눌 때는 이용 조건 글과 저작권 표시, 알림 글(NOTICE 파일이 있을 때)을 함께 넣고, 고쳤으면 고쳤다고 밝혀야 합니다."
+  },
+  "createdAt": "2024-11-12T03:35:15Z",
+  "pushedAt": "2026-12-31T08:03:20Z",
+  "ageDays": 781,
+  "isFork": false,
+  "parentFullName": null,
+  "ownerType": "Organization",
+  "ownerLogin": "leaperone",
+  "repoId": 887031138,
+  "archived": false,
+  "defaultBranch": "main",
+  "starsTotal": 4046,
+  "forks": 477,
+  "readme": {
+    "found": true,
+    "path": "README.md",
+    "bytes": 5886,
+    "sha256": "fb11d895a7c97f76fb4247315157bc1ba97ddf8e02b5ffb3f6d1917e5b2e11a2",
+    "fetchedAt": "2027-01-02T10:40:48+09:00"
+  },
+  "signals": {
+    "kind": "unknown",
+    "hasSkillMd": false,
+    "hasPluginManifest": false,
+    "webDemoUrl": "",
+    "installers": [],
+    "executableFiles": [],
+    "commandBlocks": 0,
+    "pipeToShell": false,
+    "requiresApiKey": false,
+    "mentionsPaidPlan": false,
+    "needsCoding": false
+  },
+  "ease": {
+    "level": "unknown",
+    "ruleIds": [
+      "E5-3"
+    ],
+    "candidateReady": false
+  },
+  "prerequisites": [
+    "api-key-optional"
+  ],
+  "checks": [],
+  "trending": {
+    "firstSeen": null,
+    "lastSeen": null,
+    "daysSeen": 0,
+    "streak": 0
+  },
+  "status": {
+    "exists": true,
+    "lastCheckedAt": "2027-01-02T10:40:48+09:00",
+    "installGuideHidden": false,
+    "hideReason": ""
+  },
+  "updatedAt": "2027-01-02T10:40:48+09:00",
+  "expand": {
+    "topic": "marketing",
+    "label": "마케팅·홍보",
+    "addedAt": "2027-01-02"
+  }
+}
